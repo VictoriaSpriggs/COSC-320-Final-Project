@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T03:46:42.318279+00:00",
+  "generated_at_utc": "2026-12-04T04:07:48.346336+00:00",
   "service_date": "2026-12-03",
   "study_area_bbox": {
     "min_lat": 39.27,
@@ -81,8 +81,8 @@
       "sha256": "117991dc45dc0f190a909fc78ceb9949e51e5ed5e5f589919f6a159e45885a98"
     },
     "report/FINAL_REPORT.pdf": {
-      "bytes": 23925,
-      "sha256": "42fcac177752e89775151749fcff7d5631446608878d8e1c1fd22c30af585812"
+      "bytes": 24196,
+      "sha256": "caa99091a969c301ddf8838be9eb19a98da63c393b5d924b0a20c99488395e3f"
     },
     "VIDEO_WALKTHROUGH.md": {
       "bytes": 1906,
