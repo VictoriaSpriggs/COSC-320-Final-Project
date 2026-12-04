@@ -1,0 +1,3145 @@
+{
+  "vertex_count": 1087,
+  "directed_arc_record_count": 1980,
+  "physical_connection_count": 1296,
+  "unique_directed_endpoint_pair_count": 1297,
+  "weak_component_count": 7,
+  "weak_component_sizes_descending": [
+    1043,
+    21,
+    15,
+    2,
+    2,
+    2,
+    2
+  ],
+  "weak_component_sizes_by_mode": {
+    "LIGHT_RAIL": [
+      21
+    ],
+    "LOCAL_BUS": [
+      1043,
+      2,
+      2
+    ],
+    "MARC": [
+      2,
+      2
+    ],
+    "METRO": [
+      15
+    ]
+  },
+  "directed_reachable_ordered_pair_count": 640446,
+  "bridge_count": 305,
+  "bridges": [
+    [
+      "LIGHT_RAIL:7639",
+      "LIGHT_RAIL:7640"
+    ],
+    [
+      "LIGHT_RAIL:7640",
+      "LIGHT_RAIL:7641"
+    ],
+    [
+      "LIGHT_RAIL:7641",
+      "LIGHT_RAIL:7642"
+    ],
+    [
+      "LIGHT_RAIL:7642",
+      "LIGHT_RAIL:7643"
+    ],
+    [
+      "LIGHT_RAIL:7643",
+      "LIGHT_RAIL:7644"
+    ],
+    [
+      "LIGHT_RAIL:7644",
+      "LIGHT_RAIL:7645"
+    ],
+    [
+      "LIGHT_RAIL:7645",
+      "LIGHT_RAIL:7646"
+    ],
+    [
+      "LIGHT_RAIL:7646",
+      "LIGHT_RAIL:7647"
+    ],
+    [
+      "LIGHT_RAIL:7646",
+      "LIGHT_RAIL:7648"
+    ],
+    [
+      "LIGHT_RAIL:7648",
+      "LIGHT_RAIL:7649"
+    ],
+    [
+      "LIGHT_RAIL:7649",
+      "LIGHT_RAIL:7676"
+    ],
+    [
+      "LIGHT_RAIL:7678",
+      "LIGHT_RAIL:7679"
+    ],
+    [
+      "LIGHT_RAIL:7679",
+      "LIGHT_RAIL:7680"
+    ],
+    [
+      "LIGHT_RAIL:7680",
+      "LIGHT_RAIL:7681"
+    ],
+    [
+      "LIGHT_RAIL:7681",
+      "LIGHT_RAIL:7682"
+    ],
+    [
+      "LIGHT_RAIL:7682",
+      "LIGHT_RAIL:7683"
+    ],
+    [
+      "LIGHT_RAIL:7683",
+      "LIGHT_RAIL:7684"
+    ],
+    [
+      "LIGHT_RAIL:7684",
+      "LIGHT_RAIL:7685"
+    ],
+    [
+      "LOCAL_BUS:10028",
+      "LOCAL_BUS:1064"
+    ],
+    [
+      "LOCAL_BUS:10028",
+      "LOCAL_BUS:168"
+    ],
+    [
+      "LOCAL_BUS:104",
+      "LOCAL_BUS:105"
+    ],
+    [
+      "LOCAL_BUS:10403",
+      "LOCAL_BUS:3724"
+    ],
+    [
+      "LOCAL_BUS:10431",
+      "LOCAL_BUS:10432"
+    ],
+    [
+      "LOCAL_BUS:10431",
+      "LOCAL_BUS:11414"
+    ],
+    [
+      "LOCAL_BUS:10432",
+      "LOCAL_BUS:10433"
+    ],
+    [
+      "LOCAL_BUS:10433",
+      "LOCAL_BUS:10434"
+    ],
+    [
+      "LOCAL_BUS:10439",
+      "LOCAL_BUS:12405"
+    ],
+    [
+      "LOCAL_BUS:10439",
+      "LOCAL_BUS:2427"
+    ],
+    [
+      "LOCAL_BUS:10446",
+      "LOCAL_BUS:10447"
+    ],
+    [
+      "LOCAL_BUS:10447",
+      "LOCAL_BUS:10448"
+    ],
+    [
+      "LOCAL_BUS:10448",
+      "LOCAL_BUS:12309"
+    ],
+    [
+      "LOCAL_BUS:105",
+      "LOCAL_BUS:108"
+    ],
+    [
+      "LOCAL_BUS:10508",
+      "LOCAL_BUS:10510"
+    ],
+    [
+      "LOCAL_BUS:10508",
+      "LOCAL_BUS:5013"
+    ],
+    [
+      "LOCAL_BUS:10510",
+      "LOCAL_BUS:10511"
+    ],
+    [
+      "LOCAL_BUS:10511",
+      "LOCAL_BUS:10512"
+    ],
+    [
+      "LOCAL_BUS:10512",
+      "LOCAL_BUS:10513"
+    ],
+    [
+      "LOCAL_BUS:10513",
+      "LOCAL_BUS:5019"
+    ],
+    [
+      "LOCAL_BUS:10533",
+      "LOCAL_BUS:1259"
+    ],
+    [
+      "LOCAL_BUS:10544",
+      "LOCAL_BUS:10545"
+    ],
+    [
+      "LOCAL_BUS:10571",
+      "LOCAL_BUS:2465"
+    ],
+    [
+      "LOCAL_BUS:10571",
+      "LOCAL_BUS:2468"
+    ],
+    [
+      "LOCAL_BUS:10573",
+      "LOCAL_BUS:2470"
+    ],
+    [
+      "LOCAL_BUS:10577",
+      "LOCAL_BUS:2666"
+    ],
+    [
+      "LOCAL_BUS:10577",
+      "LOCAL_BUS:2669"
+    ],
+    [
+      "LOCAL_BUS:10579",
+      "LOCAL_BUS:14194"
+    ],
+    [
+      "LOCAL_BUS:10579",
+      "LOCAL_BUS:2697"
+    ],
+    [
+      "LOCAL_BUS:10698",
+      "LOCAL_BUS:1579"
+    ],
+    [
+      "LOCAL_BUS:10698",
+      "LOCAL_BUS:1582"
+    ],
+    [
+      "LOCAL_BUS:10704",
+      "LOCAL_BUS:1620"
+    ],
+    [
+      "LOCAL_BUS:10704",
+      "LOCAL_BUS:1624"
+    ],
+    [
+      "LOCAL_BUS:10751",
+      "LOCAL_BUS:4300"
+    ],
+    [
+      "LOCAL_BUS:108",
+      "LOCAL_BUS:110"
+    ],
+    [
+      "LOCAL_BUS:10887",
+      "LOCAL_BUS:6813"
+    ],
+    [
+      "LOCAL_BUS:10887",
+      "LOCAL_BUS:6817"
+    ],
+    [
+      "LOCAL_BUS:10888",
+      "LOCAL_BUS:6433"
+    ],
+    [
+      "LOCAL_BUS:10888",
+      "LOCAL_BUS:6438"
+    ],
+    [
+      "LOCAL_BUS:10897",
+      "LOCAL_BUS:4996"
+    ],
+    [
+      "LOCAL_BUS:10899",
+      "LOCAL_BUS:4477"
+    ],
+    [
+      "LOCAL_BUS:10899",
+      "LOCAL_BUS:4481"
+    ],
+    [
+      "LOCAL_BUS:10966",
+      "LOCAL_BUS:6813"
+    ],
+    [
+      "LOCAL_BUS:10994",
+      "LOCAL_BUS:10996"
+    ],
+    [
+      "LOCAL_BUS:10994",
+      "LOCAL_BUS:5421"
+    ],
+    [
+      "LOCAL_BUS:10996",
+      "LOCAL_BUS:12503"
+    ],
+    [
+      "LOCAL_BUS:10998",
+      "LOCAL_BUS:10999"
+    ],
+    [
+      "LOCAL_BUS:10998",
+      "LOCAL_BUS:12503"
+    ],
+    [
+      "LOCAL_BUS:10999",
+      "LOCAL_BUS:11000"
+    ],
+    [
+      "LOCAL_BUS:110",
+      "LOCAL_BUS:112"
+    ],
+    [
+      "LOCAL_BUS:11000",
+      "LOCAL_BUS:11002"
+    ],
+    [
+      "LOCAL_BUS:11002",
+      "LOCAL_BUS:11003"
+    ],
+    [
+      "LOCAL_BUS:11003",
+      "LOCAL_BUS:11005"
+    ],
+    [
+      "LOCAL_BUS:11104",
+      "LOCAL_BUS:11106"
+    ],
+    [
+      "LOCAL_BUS:11106",
+      "LOCAL_BUS:11107"
+    ],
+    [
+      "LOCAL_BUS:11107",
+      "LOCAL_BUS:11110"
+    ],
+    [
+      "LOCAL_BUS:11110",
+      "LOCAL_BUS:5563"
+    ],
+    [
+      "LOCAL_BUS:112",
+      "LOCAL_BUS:113"
+    ],
+    [
+      "LOCAL_BUS:11337",
+      "LOCAL_BUS:2186"
+    ],
+    [
+      "LOCAL_BUS:11337",
+      "LOCAL_BUS:5196"
+    ],
+    [
+      "LOCAL_BUS:11414",
+      "LOCAL_BUS:11418"
+    ],
+    [
+      "LOCAL_BUS:11415",
+      "LOCAL_BUS:12308"
+    ],
+    [
+      "LOCAL_BUS:11415",
+      "LOCAL_BUS:2435"
+    ],
+    [
+      "LOCAL_BUS:11418",
+      "LOCAL_BUS:2674"
+    ],
+    [
+      "LOCAL_BUS:12085",
+      "LOCAL_BUS:12691"
+    ],
+    [
+      "LOCAL_BUS:12220",
+      "LOCAL_BUS:1893"
+    ],
+    [
+      "LOCAL_BUS:12220",
+      "LOCAL_BUS:1896"
+    ],
+    [
+      "LOCAL_BUS:12221",
+      "LOCAL_BUS:12222"
+    ],
+    [
+      "LOCAL_BUS:12221",
+      "LOCAL_BUS:1897"
+    ],
+    [
+      "LOCAL_BUS:12237",
+      "LOCAL_BUS:2047"
+    ],
+    [
+      "LOCAL_BUS:12237",
+      "LOCAL_BUS:2049"
+    ],
+    [
+      "LOCAL_BUS:12273",
+      "LOCAL_BUS:3912"
+    ],
+    [
+      "LOCAL_BUS:12273",
+      "LOCAL_BUS:3918"
+    ],
+    [
+      "LOCAL_BUS:12295",
+      "LOCAL_BUS:543"
+    ],
+    [
+      "LOCAL_BUS:12308",
+      "LOCAL_BUS:12309"
+    ],
+    [
+      "LOCAL_BUS:1231",
+      "LOCAL_BUS:23"
+    ],
+    [
+      "LOCAL_BUS:12310",
+      "LOCAL_BUS:2468"
+    ],
+    [
+      "LOCAL_BUS:12310",
+      "LOCAL_BUS:2470"
+    ],
+    [
+      "LOCAL_BUS:12397",
+      "LOCAL_BUS:1261"
+    ],
+    [
+      "LOCAL_BUS:12397",
+      "LOCAL_BUS:4909"
+    ],
+    [
+      "LOCAL_BUS:12405",
+      "LOCAL_BUS:8601"
+    ],
+    [
+      "LOCAL_BUS:12576",
+      "LOCAL_BUS:2157"
+    ],
+    [
+      "LOCAL_BUS:12576",
+      "LOCAL_BUS:2160"
+    ],
+    [
+      "LOCAL_BUS:12579",
+      "LOCAL_BUS:1292"
+    ],
+    [
+      "LOCAL_BUS:12579",
+      "LOCAL_BUS:1295"
+    ],
+    [
+      "LOCAL_BUS:12592",
+      "LOCAL_BUS:4909"
+    ],
+    [
+      "LOCAL_BUS:12634",
+      "LOCAL_BUS:23"
+    ],
+    [
+      "LOCAL_BUS:12634",
+      "LOCAL_BUS:24"
+    ],
+    [
+      "LOCAL_BUS:1271",
+      "LOCAL_BUS:13814"
+    ],
+    [
+      "LOCAL_BUS:12714",
+      "LOCAL_BUS:2169"
+    ],
+    [
+      "LOCAL_BUS:12714",
+      "LOCAL_BUS:2172"
+    ],
+    [
+      "LOCAL_BUS:1277",
+      "LOCAL_BUS:1278"
+    ],
+    [
+      "LOCAL_BUS:1278",
+      "LOCAL_BUS:1280"
+    ],
+    [
+      "LOCAL_BUS:1280",
+      "LOCAL_BUS:1281"
+    ],
+    [
+      "LOCAL_BUS:1281",
+      "LOCAL_BUS:1282"
+    ],
+    [
+      "LOCAL_BUS:1282",
+      "LOCAL_BUS:1284"
+    ],
+    [
+      "LOCAL_BUS:1284",
+      "LOCAL_BUS:1287"
+    ],
+    [
+      "LOCAL_BUS:1287",
+      "LOCAL_BUS:1289"
+    ],
+    [
+      "LOCAL_BUS:1289",
+      "LOCAL_BUS:1291"
+    ],
+    [
+      "LOCAL_BUS:1291",
+      "LOCAL_BUS:1292"
+    ],
+    [
+      "LOCAL_BUS:1295",
+      "LOCAL_BUS:1297"
+    ],
+    [
+      "LOCAL_BUS:1311",
+      "LOCAL_BUS:1313"
+    ],
+    [
+      "LOCAL_BUS:1313",
+      "LOCAL_BUS:1315"
+    ],
+    [
+      "LOCAL_BUS:1315",
+      "LOCAL_BUS:1316"
+    ],
+    [
+      "LOCAL_BUS:1316",
+      "LOCAL_BUS:1317"
+    ],
+    [
+      "LOCAL_BUS:1317",
+      "LOCAL_BUS:1319"
+    ],
+    [
+      "LOCAL_BUS:1319",
+      "LOCAL_BUS:1322"
+    ],
+    [
+      "LOCAL_BUS:1322",
+      "LOCAL_BUS:1325"
+    ],
+    [
+      "LOCAL_BUS:1325",
+      "LOCAL_BUS:1326"
+    ],
+    [
+      "LOCAL_BUS:1326",
+      "LOCAL_BUS:1328"
+    ],
+    [
+      "LOCAL_BUS:1328",
+      "LOCAL_BUS:1329"
+    ],
+    [
+      "LOCAL_BUS:1329",
+      "LOCAL_BUS:1331"
+    ],
+    [
+      "LOCAL_BUS:13589",
+      "LOCAL_BUS:2445"
+    ],
+    [
+      "LOCAL_BUS:13589",
+      "LOCAL_BUS:2450"
+    ],
+    [
+      "LOCAL_BUS:1367",
+      "LOCAL_BUS:8554"
+    ],
+    [
+      "LOCAL_BUS:13699",
+      "LOCAL_BUS:13767"
+    ],
+    [
+      "LOCAL_BUS:13702",
+      "LOCAL_BUS:13767"
+    ],
+    [
+      "LOCAL_BUS:13702",
+      "LOCAL_BUS:6438"
+    ],
+    [
+      "LOCAL_BUS:1372",
+      "LOCAL_BUS:167"
+    ],
+    [
+      "LOCAL_BUS:13805",
+      "LOCAL_BUS:13814"
+    ],
+    [
+      "LOCAL_BUS:13805",
+      "LOCAL_BUS:1888"
+    ],
+    [
+      "LOCAL_BUS:13949",
+      "LOCAL_BUS:14070"
+    ],
+    [
+      "LOCAL_BUS:14070",
+      "LOCAL_BUS:14071"
+    ],
+    [
+      "LOCAL_BUS:14071",
+      "LOCAL_BUS:14072"
+    ],
+    [
+      "LOCAL_BUS:14072",
+      "LOCAL_BUS:14073"
+    ],
+    [
+      "LOCAL_BUS:14073",
+      "LOCAL_BUS:14074"
+    ],
+    [
+      "LOCAL_BUS:14074",
+      "LOCAL_BUS:1604"
+    ],
+    [
+      "LOCAL_BUS:14077",
+      "LOCAL_BUS:14078"
+    ],
+    [
+      "LOCAL_BUS:14078",
+      "LOCAL_BUS:14079"
+    ],
+    [
+      "LOCAL_BUS:14079",
+      "LOCAL_BUS:14164"
+    ],
+    [
+      "LOCAL_BUS:14108",
+      "LOCAL_BUS:4681"
+    ],
+    [
+      "LOCAL_BUS:14142",
+      "LOCAL_BUS:2659"
+    ],
+    [
+      "LOCAL_BUS:14142",
+      "LOCAL_BUS:2662"
+    ],
+    [
+      "LOCAL_BUS:14157",
+      "LOCAL_BUS:2708"
+    ],
+    [
+      "LOCAL_BUS:14157",
+      "LOCAL_BUS:2714"
+    ],
+    [
+      "LOCAL_BUS:14158",
+      "LOCAL_BUS:2422"
+    ],
+    [
+      "LOCAL_BUS:14158",
+      "LOCAL_BUS:2425"
+    ],
+    [
+      "LOCAL_BUS:14194",
+      "LOCAL_BUS:8924"
+    ],
+    [
+      "LOCAL_BUS:14203",
+      "LOCAL_BUS:3627"
+    ],
+    [
+      "LOCAL_BUS:14295",
+      "LOCAL_BUS:156"
+    ],
+    [
+      "LOCAL_BUS:14296",
+      "LOCAL_BUS:2315"
+    ],
+    [
+      "LOCAL_BUS:1573",
+      "LOCAL_BUS:1574"
+    ],
+    [
+      "LOCAL_BUS:1574",
+      "LOCAL_BUS:1576"
+    ],
+    [
+      "LOCAL_BUS:1576",
+      "LOCAL_BUS:1578"
+    ],
+    [
+      "LOCAL_BUS:1578",
+      "LOCAL_BUS:1579"
+    ],
+    [
+      "LOCAL_BUS:1582",
+      "LOCAL_BUS:1584"
+    ],
+    [
+      "LOCAL_BUS:1604",
+      "LOCAL_BUS:1605"
+    ],
+    [
+      "LOCAL_BUS:1605",
+      "LOCAL_BUS:285"
+    ],
+    [
+      "LOCAL_BUS:161",
+      "LOCAL_BUS:4288"
+    ],
+    [
+      "LOCAL_BUS:1624",
+      "LOCAL_BUS:1626"
+    ],
+    [
+      "LOCAL_BUS:1626",
+      "LOCAL_BUS:1627"
+    ],
+    [
+      "LOCAL_BUS:1627",
+      "LOCAL_BUS:1629"
+    ],
+    [
+      "LOCAL_BUS:1629",
+      "LOCAL_BUS:1631"
+    ],
+    [
+      "LOCAL_BUS:167",
+      "LOCAL_BUS:168"
+    ],
+    [
+      "LOCAL_BUS:1888",
+      "LOCAL_BUS:1891"
+    ],
+    [
+      "LOCAL_BUS:1891",
+      "LOCAL_BUS:1892"
+    ],
+    [
+      "LOCAL_BUS:1892",
+      "LOCAL_BUS:1893"
+    ],
+    [
+      "LOCAL_BUS:1896",
+      "LOCAL_BUS:1897"
+    ],
+    [
+      "LOCAL_BUS:2039",
+      "LOCAL_BUS:2042"
+    ],
+    [
+      "LOCAL_BUS:2042",
+      "LOCAL_BUS:2045"
+    ],
+    [
+      "LOCAL_BUS:2045",
+      "LOCAL_BUS:2047"
+    ],
+    [
+      "LOCAL_BUS:2049",
+      "LOCAL_BUS:2050"
+    ],
+    [
+      "LOCAL_BUS:2155",
+      "LOCAL_BUS:2156"
+    ],
+    [
+      "LOCAL_BUS:2156",
+      "LOCAL_BUS:2157"
+    ],
+    [
+      "LOCAL_BUS:2160",
+      "LOCAL_BUS:2162"
+    ],
+    [
+      "LOCAL_BUS:2162",
+      "LOCAL_BUS:2165"
+    ],
+    [
+      "LOCAL_BUS:2165",
+      "LOCAL_BUS:2167"
+    ],
+    [
+      "LOCAL_BUS:2167",
+      "LOCAL_BUS:2169"
+    ],
+    [
+      "LOCAL_BUS:2172",
+      "LOCAL_BUS:2174"
+    ],
+    [
+      "LOCAL_BUS:2174",
+      "LOCAL_BUS:2175"
+    ],
+    [
+      "LOCAL_BUS:2175",
+      "LOCAL_BUS:497"
+    ],
+    [
+      "LOCAL_BUS:2186",
+      "LOCAL_BUS:2187"
+    ],
+    [
+      "LOCAL_BUS:2187",
+      "LOCAL_BUS:2191"
+    ],
+    [
+      "LOCAL_BUS:2191",
+      "LOCAL_BUS:2193"
+    ],
+    [
+      "LOCAL_BUS:2193",
+      "LOCAL_BUS:2198"
+    ],
+    [
+      "LOCAL_BUS:2198",
+      "LOCAL_BUS:2202"
+    ],
+    [
+      "LOCAL_BUS:2202",
+      "LOCAL_BUS:2205"
+    ],
+    [
+      "LOCAL_BUS:2205",
+      "LOCAL_BUS:2206"
+    ],
+    [
+      "LOCAL_BUS:2206",
+      "LOCAL_BUS:2209"
+    ],
+    [
+      "LOCAL_BUS:2297",
+      "LOCAL_BUS:2302"
+    ],
+    [
+      "LOCAL_BUS:23",
+      "LOCAL_BUS:750"
+    ],
+    [
+      "LOCAL_BUS:2302",
+      "LOCAL_BUS:2303"
+    ],
+    [
+      "LOCAL_BUS:2303",
+      "LOCAL_BUS:2307"
+    ],
+    [
+      "LOCAL_BUS:2307",
+      "LOCAL_BUS:2311"
+    ],
+    [
+      "LOCAL_BUS:2311",
+      "LOCAL_BUS:2312"
+    ],
+    [
+      "LOCAL_BUS:2312",
+      "LOCAL_BUS:2315"
+    ],
+    [
+      "LOCAL_BUS:24",
+      "LOCAL_BUS:25"
+    ],
+    [
+      "LOCAL_BUS:2420",
+      "LOCAL_BUS:2422"
+    ],
+    [
+      "LOCAL_BUS:2425",
+      "LOCAL_BUS:2427"
+    ],
+    [
+      "LOCAL_BUS:2435",
+      "LOCAL_BUS:2464"
+    ],
+    [
+      "LOCAL_BUS:2439",
+      "LOCAL_BUS:3186"
+    ],
+    [
+      "LOCAL_BUS:2444",
+      "LOCAL_BUS:2445"
+    ],
+    [
+      "LOCAL_BUS:2444",
+      "LOCAL_BUS:8601"
+    ],
+    [
+      "LOCAL_BUS:2450",
+      "LOCAL_BUS:8355"
+    ],
+    [
+      "LOCAL_BUS:2464",
+      "LOCAL_BUS:2465"
+    ],
+    [
+      "LOCAL_BUS:2615",
+      "LOCAL_BUS:2618"
+    ],
+    [
+      "LOCAL_BUS:264",
+      "LOCAL_BUS:265"
+    ],
+    [
+      "LOCAL_BUS:265",
+      "LOCAL_BUS:267"
+    ],
+    [
+      "LOCAL_BUS:2661",
+      "LOCAL_BUS:3071"
+    ],
+    [
+      "LOCAL_BUS:2662",
+      "LOCAL_BUS:2666"
+    ],
+    [
+      "LOCAL_BUS:2669",
+      "LOCAL_BUS:2670"
+    ],
+    [
+      "LOCAL_BUS:267",
+      "LOCAL_BUS:269"
+    ],
+    [
+      "LOCAL_BUS:2670",
+      "LOCAL_BUS:2671"
+    ],
+    [
+      "LOCAL_BUS:2671",
+      "LOCAL_BUS:2672"
+    ],
+    [
+      "LOCAL_BUS:2672",
+      "LOCAL_BUS:2674"
+    ],
+    [
+      "LOCAL_BUS:269",
+      "LOCAL_BUS:272"
+    ],
+    [
+      "LOCAL_BUS:2693",
+      "LOCAL_BUS:2695"
+    ],
+    [
+      "LOCAL_BUS:2693",
+      "LOCAL_BUS:6768"
+    ],
+    [
+      "LOCAL_BUS:2695",
+      "LOCAL_BUS:2697"
+    ],
+    [
+      "LOCAL_BUS:2706",
+      "LOCAL_BUS:2708"
+    ],
+    [
+      "LOCAL_BUS:2706",
+      "LOCAL_BUS:8924"
+    ],
+    [
+      "LOCAL_BUS:2714",
+      "LOCAL_BUS:2715"
+    ],
+    [
+      "LOCAL_BUS:297",
+      "LOCAL_BUS:298"
+    ],
+    [
+      "LOCAL_BUS:298",
+      "LOCAL_BUS:300"
+    ],
+    [
+      "LOCAL_BUS:300",
+      "LOCAL_BUS:302"
+    ],
+    [
+      "LOCAL_BUS:3007",
+      "LOCAL_BUS:3009"
+    ],
+    [
+      "LOCAL_BUS:3009",
+      "LOCAL_BUS:3010"
+    ],
+    [
+      "LOCAL_BUS:3010",
+      "LOCAL_BUS:3011"
+    ],
+    [
+      "LOCAL_BUS:302",
+      "LOCAL_BUS:303"
+    ],
+    [
+      "LOCAL_BUS:303",
+      "LOCAL_BUS:8431"
+    ],
+    [
+      "LOCAL_BUS:3078",
+      "LOCAL_BUS:3080"
+    ],
+    [
+      "LOCAL_BUS:31",
+      "LOCAL_BUS:8554"
+    ],
+    [
+      "LOCAL_BUS:3176",
+      "LOCAL_BUS:3179"
+    ],
+    [
+      "LOCAL_BUS:3238",
+      "LOCAL_BUS:3240"
+    ],
+    [
+      "LOCAL_BUS:3238",
+      "LOCAL_BUS:6476"
+    ],
+    [
+      "LOCAL_BUS:327",
+      "LOCAL_BUS:4299"
+    ],
+    [
+      "LOCAL_BUS:3413",
+      "LOCAL_BUS:891"
+    ],
+    [
+      "LOCAL_BUS:3724",
+      "LOCAL_BUS:3725"
+    ],
+    [
+      "LOCAL_BUS:3725",
+      "LOCAL_BUS:3726"
+    ],
+    [
+      "LOCAL_BUS:3726",
+      "LOCAL_BUS:3728"
+    ],
+    [
+      "LOCAL_BUS:3728",
+      "LOCAL_BUS:3731"
+    ],
+    [
+      "LOCAL_BUS:3731",
+      "LOCAL_BUS:3733"
+    ],
+    [
+      "LOCAL_BUS:3910",
+      "LOCAL_BUS:3912"
+    ],
+    [
+      "LOCAL_BUS:3918",
+      "LOCAL_BUS:3919"
+    ],
+    [
+      "LOCAL_BUS:3919",
+      "LOCAL_BUS:3921"
+    ],
+    [
+      "LOCAL_BUS:3921",
+      "LOCAL_BUS:3922"
+    ],
+    [
+      "LOCAL_BUS:3922",
+      "LOCAL_BUS:3923"
+    ],
+    [
+      "LOCAL_BUS:4321",
+      "LOCAL_BUS:4322"
+    ],
+    [
+      "LOCAL_BUS:4322",
+      "LOCAL_BUS:548"
+    ],
+    [
+      "LOCAL_BUS:4641",
+      "LOCAL_BUS:4643"
+    ],
+    [
+      "LOCAL_BUS:4643",
+      "LOCAL_BUS:4645"
+    ],
+    [
+      "LOCAL_BUS:4884",
+      "LOCAL_BUS:4885"
+    ],
+    [
+      "LOCAL_BUS:4885",
+      "LOCAL_BUS:4886"
+    ],
+    [
+      "LOCAL_BUS:4886",
+      "LOCAL_BUS:4887"
+    ],
+    [
+      "LOCAL_BUS:4887",
+      "LOCAL_BUS:4888"
+    ],
+    [
+      "LOCAL_BUS:4888",
+      "LOCAL_BUS:4890"
+    ],
+    [
+      "LOCAL_BUS:4890",
+      "LOCAL_BUS:4893"
+    ],
+    [
+      "LOCAL_BUS:497",
+      "LOCAL_BUS:499"
+    ],
+    [
+      "LOCAL_BUS:499",
+      "LOCAL_BUS:500"
+    ],
+    [
+      "LOCAL_BUS:500",
+      "LOCAL_BUS:501"
+    ],
+    [
+      "LOCAL_BUS:501",
+      "LOCAL_BUS:502"
+    ],
+    [
+      "LOCAL_BUS:5012",
+      "LOCAL_BUS:5013"
+    ],
+    [
+      "LOCAL_BUS:502",
+      "LOCAL_BUS:503"
+    ],
+    [
+      "LOCAL_BUS:503",
+      "LOCAL_BUS:504"
+    ],
+    [
+      "LOCAL_BUS:5245",
+      "LOCAL_BUS:7277"
+    ],
+    [
+      "LOCAL_BUS:5417",
+      "LOCAL_BUS:5419"
+    ],
+    [
+      "LOCAL_BUS:5419",
+      "LOCAL_BUS:5421"
+    ],
+    [
+      "LOCAL_BUS:5563",
+      "LOCAL_BUS:6433"
+    ],
+    [
+      "LOCAL_BUS:6811",
+      "LOCAL_BUS:74"
+    ],
+    [
+      "LOCAL_BUS:6817",
+      "LOCAL_BUS:6818"
+    ],
+    [
+      "LOCAL_BUS:6818",
+      "LOCAL_BUS:6820"
+    ],
+    [
+      "LOCAL_BUS:74",
+      "LOCAL_BUS:75"
+    ],
+    [
+      "LOCAL_BUS:75",
+      "LOCAL_BUS:77"
+    ],
+    [
+      "LOCAL_BUS:77",
+      "LOCAL_BUS:79"
+    ],
+    [
+      "LOCAL_BUS:79",
+      "LOCAL_BUS:80"
+    ],
+    [
+      "LOCAL_BUS:80",
+      "LOCAL_BUS:81"
+    ],
+    [
+      "LOCAL_BUS:81",
+      "LOCAL_BUS:82"
+    ],
+    [
+      "LOCAL_BUS:82",
+      "LOCAL_BUS:84"
+    ],
+    [
+      "LOCAL_BUS:84",
+      "LOCAL_BUS:86"
+    ],
+    [
+      "LOCAL_BUS:86",
+      "LOCAL_BUS:89"
+    ],
+    [
+      "LOCAL_BUS:89",
+      "LOCAL_BUS:91"
+    ],
+    [
+      "MARC:11980",
+      "MARC:11981"
+    ],
+    [
+      "MARC:11995",
+      "MARC:12002"
+    ],
+    [
+      "METRO:7503",
+      "METRO:7504"
+    ],
+    [
+      "METRO:7504",
+      "METRO:7505"
+    ],
+    [
+      "METRO:7505",
+      "METRO:7506"
+    ],
+    [
+      "METRO:7506",
+      "METRO:7507"
+    ],
+    [
+      "METRO:7507",
+      "METRO:7508"
+    ],
+    [
+      "METRO:7508",
+      "METRO:7509"
+    ],
+    [
+      "METRO:7509",
+      "METRO:7510"
+    ],
+    [
+      "METRO:7510",
+      "METRO:7511"
+    ],
+    [
+      "METRO:7511",
+      "METRO:7512"
+    ],
+    [
+      "METRO:7512",
+      "METRO:7513"
+    ],
+    [
+      "METRO:7513",
+      "METRO:7514"
+    ],
+    [
+      "METRO:7514",
+      "METRO:7515"
+    ],
+    [
+      "METRO:7515",
+      "METRO:7516"
+    ],
+    [
+      "METRO:7516",
+      "METRO:7517"
+    ]
+  ],
+  "articulation_point_count": 304,
+  "articulation_points": [
+    "LIGHT_RAIL:7640",
+    "LIGHT_RAIL:7641",
+    "LIGHT_RAIL:7642",
+    "LIGHT_RAIL:7643",
+    "LIGHT_RAIL:7644",
+    "LIGHT_RAIL:7645",
+    "LIGHT_RAIL:7646",
+    "LIGHT_RAIL:7648",
+    "LIGHT_RAIL:7649",
+    "LIGHT_RAIL:7676",
+    "LIGHT_RAIL:7678",
+    "LIGHT_RAIL:7679",
+    "LIGHT_RAIL:7680",
+    "LIGHT_RAIL:7681",
+    "LIGHT_RAIL:7682",
+    "LIGHT_RAIL:7683",
+    "LIGHT_RAIL:7684",
+    "LOCAL_BUS:10028",
+    "LOCAL_BUS:10431",
+    "LOCAL_BUS:10432",
+    "LOCAL_BUS:10433",
+    "LOCAL_BUS:10439",
+    "LOCAL_BUS:10447",
+    "LOCAL_BUS:10448",
+    "LOCAL_BUS:105",
+    "LOCAL_BUS:10508",
+    "LOCAL_BUS:10510",
+    "LOCAL_BUS:10511",
+    "LOCAL_BUS:10512",
+    "LOCAL_BUS:10513",
+    "LOCAL_BUS:10545",
+    "LOCAL_BUS:10571",
+    "LOCAL_BUS:10573",
+    "LOCAL_BUS:10577",
+    "LOCAL_BUS:10579",
+    "LOCAL_BUS:10698",
+    "LOCAL_BUS:10704",
+    "LOCAL_BUS:108",
+    "LOCAL_BUS:10887",
+    "LOCAL_BUS:10888",
+    "LOCAL_BUS:10897",
+    "LOCAL_BUS:10899",
+    "LOCAL_BUS:10966",
+    "LOCAL_BUS:10994",
+    "LOCAL_BUS:10996",
+    "LOCAL_BUS:10998",
+    "LOCAL_BUS:10999",
+    "LOCAL_BUS:110",
+    "LOCAL_BUS:11000",
+    "LOCAL_BUS:11002",
+    "LOCAL_BUS:11003",
+    "LOCAL_BUS:11106",
+    "LOCAL_BUS:11107",
+    "LOCAL_BUS:11110",
+    "LOCAL_BUS:112",
+    "LOCAL_BUS:113",
+    "LOCAL_BUS:11337",
+    "LOCAL_BUS:11414",
+    "LOCAL_BUS:11415",
+    "LOCAL_BUS:11418",
+    "LOCAL_BUS:12220",
+    "LOCAL_BUS:12221",
+    "LOCAL_BUS:12237",
+    "LOCAL_BUS:12273",
+    "LOCAL_BUS:12308",
+    "LOCAL_BUS:12309",
+    "LOCAL_BUS:12310",
+    "LOCAL_BUS:12397",
+    "LOCAL_BUS:12405",
+    "LOCAL_BUS:12503",
+    "LOCAL_BUS:12576",
+    "LOCAL_BUS:12579",
+    "LOCAL_BUS:1259",
+    "LOCAL_BUS:12592",
+    "LOCAL_BUS:1261",
+    "LOCAL_BUS:12634",
+    "LOCAL_BUS:12691",
+    "LOCAL_BUS:1271",
+    "LOCAL_BUS:12714",
+    "LOCAL_BUS:1277",
+    "LOCAL_BUS:1278",
+    "LOCAL_BUS:1280",
+    "LOCAL_BUS:1281",
+    "LOCAL_BUS:1282",
+    "LOCAL_BUS:1284",
+    "LOCAL_BUS:1287",
+    "LOCAL_BUS:1289",
+    "LOCAL_BUS:1291",
+    "LOCAL_BUS:1292",
+    "LOCAL_BUS:1295",
+    "LOCAL_BUS:1313",
+    "LOCAL_BUS:1315",
+    "LOCAL_BUS:1316",
+    "LOCAL_BUS:1317",
+    "LOCAL_BUS:1319",
+    "LOCAL_BUS:1322",
+    "LOCAL_BUS:1325",
+    "LOCAL_BUS:1326",
+    "LOCAL_BUS:1328",
+    "LOCAL_BUS:1329",
+    "LOCAL_BUS:1331",
+    "LOCAL_BUS:13589",
+    "LOCAL_BUS:13702",
+    "LOCAL_BUS:13748",
+    "LOCAL_BUS:13767",
+    "LOCAL_BUS:13805",
+    "LOCAL_BUS:13814",
+    "LOCAL_BUS:14070",
+    "LOCAL_BUS:14071",
+    "LOCAL_BUS:14072",
+    "LOCAL_BUS:14073",
+    "LOCAL_BUS:14074",
+    "LOCAL_BUS:14077",
+    "LOCAL_BUS:14078",
+    "LOCAL_BUS:14079",
+    "LOCAL_BUS:14108",
+    "LOCAL_BUS:14142",
+    "LOCAL_BUS:14157",
+    "LOCAL_BUS:14158",
+    "LOCAL_BUS:14194",
+    "LOCAL_BUS:14296",
+    "LOCAL_BUS:156",
+    "LOCAL_BUS:1574",
+    "LOCAL_BUS:1576",
+    "LOCAL_BUS:1578",
+    "LOCAL_BUS:1579",
+    "LOCAL_BUS:1582",
+    "LOCAL_BUS:1584",
+    "LOCAL_BUS:1604",
+    "LOCAL_BUS:1605",
+    "LOCAL_BUS:161",
+    "LOCAL_BUS:1620",
+    "LOCAL_BUS:1624",
+    "LOCAL_BUS:1626",
+    "LOCAL_BUS:1627",
+    "LOCAL_BUS:1629",
+    "LOCAL_BUS:167",
+    "LOCAL_BUS:168",
+    "LOCAL_BUS:1888",
+    "LOCAL_BUS:1891",
+    "LOCAL_BUS:1892",
+    "LOCAL_BUS:1893",
+    "LOCAL_BUS:1896",
+    "LOCAL_BUS:1897",
+    "LOCAL_BUS:2042",
+    "LOCAL_BUS:2045",
+    "LOCAL_BUS:2047",
+    "LOCAL_BUS:2049",
+    "LOCAL_BUS:2050",
+    "LOCAL_BUS:2156",
+    "LOCAL_BUS:2157",
+    "LOCAL_BUS:2160",
+    "LOCAL_BUS:2162",
+    "LOCAL_BUS:2165",
+    "LOCAL_BUS:2167",
+    "LOCAL_BUS:2169",
+    "LOCAL_BUS:2172",
+    "LOCAL_BUS:2174",
+    "LOCAL_BUS:2175",
+    "LOCAL_BUS:2186",
+    "LOCAL_BUS:2187",
+    "LOCAL_BUS:2191",
+    "LOCAL_BUS:2193",
+    "LOCAL_BUS:2198",
+    "LOCAL_BUS:2202",
+    "LOCAL_BUS:2205",
+    "LOCAL_BUS:2206",
+    "LOCAL_BUS:23",
+    "LOCAL_BUS:2302",
+    "LOCAL_BUS:2303",
+    "LOCAL_BUS:2307",
+    "LOCAL_BUS:2311",
+    "LOCAL_BUS:2312",
+    "LOCAL_BUS:2315",
+    "LOCAL_BUS:24",
+    "LOCAL_BUS:2422",
+    "LOCAL_BUS:2425",
+    "LOCAL_BUS:2427",
+    "LOCAL_BUS:2435",
+    "LOCAL_BUS:2444",
+    "LOCAL_BUS:2445",
+    "LOCAL_BUS:2450",
+    "LOCAL_BUS:2464",
+    "LOCAL_BUS:2465",
+    "LOCAL_BUS:2468",
+    "LOCAL_BUS:2470",
+    "LOCAL_BUS:25",
+    "LOCAL_BUS:2618",
+    "LOCAL_BUS:265",
+    "LOCAL_BUS:2659",
+    "LOCAL_BUS:2662",
+    "LOCAL_BUS:2666",
+    "LOCAL_BUS:2669",
+    "LOCAL_BUS:267",
+    "LOCAL_BUS:2670",
+    "LOCAL_BUS:2671",
+    "LOCAL_BUS:2672",
+    "LOCAL_BUS:2674",
+    "LOCAL_BUS:269",
+    "LOCAL_BUS:2693",
+    "LOCAL_BUS:2695",
+    "LOCAL_BUS:2697",
+    "LOCAL_BUS:2706",
+    "LOCAL_BUS:2708",
+    "LOCAL_BUS:2714",
+    "LOCAL_BUS:272",
+    "LOCAL_BUS:285",
+    "LOCAL_BUS:297",
+    "LOCAL_BUS:298",
+    "LOCAL_BUS:300",
+    "LOCAL_BUS:3009",
+    "LOCAL_BUS:3010",
+    "LOCAL_BUS:3011",
+    "LOCAL_BUS:302",
+    "LOCAL_BUS:303",
+    "LOCAL_BUS:3071",
+    "LOCAL_BUS:3078",
+    "LOCAL_BUS:31",
+    "LOCAL_BUS:3179",
+    "LOCAL_BUS:3186",
+    "LOCAL_BUS:3238",
+    "LOCAL_BUS:3413",
+    "LOCAL_BUS:3627",
+    "LOCAL_BUS:3724",
+    "LOCAL_BUS:3725",
+    "LOCAL_BUS:3726",
+    "LOCAL_BUS:3728",
+    "LOCAL_BUS:3731",
+    "LOCAL_BUS:3733",
+    "LOCAL_BUS:3910",
+    "LOCAL_BUS:3912",
+    "LOCAL_BUS:3918",
+    "LOCAL_BUS:3919",
+    "LOCAL_BUS:3921",
+    "LOCAL_BUS:3922",
+    "LOCAL_BUS:4288",
+    "LOCAL_BUS:4322",
+    "LOCAL_BUS:4467",
+    "LOCAL_BUS:4471",
+    "LOCAL_BUS:4477",
+    "LOCAL_BUS:4643",
+    "LOCAL_BUS:4645",
+    "LOCAL_BUS:4650",
+    "LOCAL_BUS:4885",
+    "LOCAL_BUS:4886",
+    "LOCAL_BUS:4887",
+    "LOCAL_BUS:4888",
+    "LOCAL_BUS:4890",
+    "LOCAL_BUS:4893",
+    "LOCAL_BUS:4909",
+    "LOCAL_BUS:497",
+    "LOCAL_BUS:499",
+    "LOCAL_BUS:500",
+    "LOCAL_BUS:501",
+    "LOCAL_BUS:5012",
+    "LOCAL_BUS:5013",
+    "LOCAL_BUS:502",
+    "LOCAL_BUS:503",
+    "LOCAL_BUS:504",
+    "LOCAL_BUS:5196",
+    "LOCAL_BUS:5245",
+    "LOCAL_BUS:5417",
+    "LOCAL_BUS:5419",
+    "LOCAL_BUS:5421",
+    "LOCAL_BUS:543",
+    "LOCAL_BUS:548",
+    "LOCAL_BUS:5563",
+    "LOCAL_BUS:6326",
+    "LOCAL_BUS:6393",
+    "LOCAL_BUS:6433",
+    "LOCAL_BUS:6438",
+    "LOCAL_BUS:6476",
+    "LOCAL_BUS:6768",
+    "LOCAL_BUS:6811",
+    "LOCAL_BUS:6813",
+    "LOCAL_BUS:6817",
+    "LOCAL_BUS:6818",
+    "LOCAL_BUS:74",
+    "LOCAL_BUS:75",
+    "LOCAL_BUS:77",
+    "LOCAL_BUS:79",
+    "LOCAL_BUS:80",
+    "LOCAL_BUS:81",
+    "LOCAL_BUS:82",
+    "LOCAL_BUS:8355",
+    "LOCAL_BUS:84",
+    "LOCAL_BUS:8554",
+    "LOCAL_BUS:86",
+    "LOCAL_BUS:8601",
+    "LOCAL_BUS:89",
+    "LOCAL_BUS:8924",
+    "METRO:7504",
+    "METRO:7505",
+    "METRO:7506",
+    "METRO:7507",
+    "METRO:7508",
+    "METRO:7509",
+    "METRO:7510",
+    "METRO:7511",
+    "METRO:7512",
+    "METRO:7513",
+    "METRO:7514",
+    "METRO:7515",
+    "METRO:7516"
+  ],
+  "routing_investigations": [
+    {
+      "mode": "LIGHT_RAIL",
+      "origin": "LIGHT_RAIL:7646",
+      "origin_name": "Mt. Royal / MICA (Northbound)",
+      "destination": "LIGHT_RAIL:7685",
+      "destination_name": "Hamburg Street (Southbound)",
+      "selection_rule": "highest outgoing service-record degree origin; farthest finite shortest-time destination with a distinct normalized stop name",
+      "cost_min": 23.0,
+      "independently_recomputed_cost_min": 23.0,
+      "path": [
+        "LIGHT_RAIL:7646",
+        "LIGHT_RAIL:7648",
+        "LIGHT_RAIL:7649",
+        "LIGHT_RAIL:7676",
+        "LIGHT_RAIL:7678",
+        "LIGHT_RAIL:7679",
+        "LIGHT_RAIL:7680",
+        "LIGHT_RAIL:7681",
+        "LIGHT_RAIL:7682",
+        "LIGHT_RAIL:7683",
+        "LIGHT_RAIL:7684",
+        "LIGHT_RAIL:7685"
+      ],
+      "path_stop_names": [
+        "Mt. Royal / MICA (Northbound)",
+        "North Avenue (Northbound)",
+        "MTA Light Rail Division",
+        "North Avenue (Southbound)",
+        "Mt. Royal / MICA (Southbound)",
+        "Cultural Center / State Center (Southbound)",
+        "Mt. Vernon (Centre Street) (Southbound)",
+        "Lexington Market (Southbound)",
+        "Baltimore Arena (University Center) (Southbound)",
+        "Convention Center (Southbound)",
+        "Camden Station / Camden Yards (Southbound)",
+        "Hamburg Street (Southbound)"
+      ],
+      "intermediate_stop_names": [
+        "North Avenue (Northbound)",
+        "MTA Light Rail Division",
+        "North Avenue (Southbound)",
+        "Mt. Royal / MICA (Southbound)",
+        "Cultural Center / State Center (Southbound)",
+        "Mt. Vernon (Centre Street) (Southbound)",
+        "Lexington Market (Southbound)",
+        "Baltimore Arena (University Center) (Southbound)",
+        "Convention Center (Southbound)",
+        "Camden Station / Camden Yards (Southbound)"
+      ]
+    },
+    {
+      "mode": "LOCAL_BUS",
+      "origin": "LOCAL_BUS:283",
+      "origin_name": "FAYETTE ST & GAY ST wb",
+      "destination": "LOCAL_BUS:13699",
+      "destination_name": "BUSH ST & RUSSELL ST eb",
+      "selection_rule": "highest outgoing service-record degree origin; farthest finite shortest-time destination with a distinct normalized stop name",
+      "cost_min": 41.908333999999996,
+      "independently_recomputed_cost_min": 41.908334,
+      "path": [
+        "LOCAL_BUS:283",
+        "LOCAL_BUS:3208",
+        "LOCAL_BUS:3210",
+        "LOCAL_BUS:3211",
+        "LOCAL_BUS:3213",
+        "LOCAL_BUS:3215",
+        "LOCAL_BUS:8444",
+        "LOCAL_BUS:3218",
+        "LOCAL_BUS:3220",
+        "LOCAL_BUS:3222",
+        "LOCAL_BUS:3223",
+        "LOCAL_BUS:3224",
+        "LOCAL_BUS:3225",
+        "LOCAL_BUS:3227",
+        "LOCAL_BUS:10467",
+        "LOCAL_BUS:3229",
+        "LOCAL_BUS:3231",
+        "LOCAL_BUS:3233",
+        "LOCAL_BUS:3235",
+        "LOCAL_BUS:6476",
+        "LOCAL_BUS:8959",
+        "LOCAL_BUS:4277",
+        "LOCAL_BUS:4279",
+        "LOCAL_BUS:10808",
+        "LOCAL_BUS:6406",
+        "LOCAL_BUS:6408",
+        "LOCAL_BUS:6412",
+        "LOCAL_BUS:6414",
+        "LOCAL_BUS:3011",
+        "LOCAL_BUS:14152",
+        "LOCAL_BUS:6418",
+        "LOCAL_BUS:6420",
+        "LOCAL_BUS:9004",
+        "LOCAL_BUS:6423",
+        "LOCAL_BUS:6425",
+        "LOCAL_BUS:6426",
+        "LOCAL_BUS:6427",
+        "LOCAL_BUS:6429",
+        "LOCAL_BUS:5563",
+        "LOCAL_BUS:6433",
+        "LOCAL_BUS:10888",
+        "LOCAL_BUS:6438",
+        "LOCAL_BUS:13702",
+        "LOCAL_BUS:13767",
+        "LOCAL_BUS:13699"
+      ],
+      "path_stop_names": [
+        "FAYETTE ST & GAY ST wb",
+        "SARATOGA ST & GUILFORD AVE wb",
+        "SARATOGA ST & CALVERT ST wb",
+        "SARATOGA ST & SAINT PAUL ST mb wb",
+        "SARATOGA ST & CATHEDRAL ST wb",
+        "SARATOGA ST & HOWARD ST wb",
+        "SARATOGA ST & EUTAW ST wb",
+        "SARATOGA ST & PACA ST wb",
+        "SARATOGA ST & GREENE ST wb",
+        "SARATOGA ST & MLK BLVD fs wb",
+        "SARATOGA ST & FREMONT AVE wb",
+        "SARATOGA ST & SCHRODER ST wb",
+        "ARLINGTON AVE & MULBERRY ST nb",
+        "EDMONDSON AVE & ARLINGTON AVE fs nb",
+        "EDMONDSON AVE & CAREY ST wb",
+        "EDMONDSON AVE & STRICKER ST wb",
+        "EDMONDSON AVE & FULTON AVE wb",
+        "EDMONDSON AVE & MONROE ST",
+        "EDMONDSON AVE & PULASKI ST fs wb",
+        "EDMONDSON AVE & BENTALOU ST wb",
+        "BENTALOU ST & LAFAYETTE AVE nb",
+        "BENTALOU ST & MOSHER ST nb",
+        "BENTALOU ST & WINCHESTER ST nb",
+        "BENTALOU ST & PRESSTMAN ST nb",
+        "BENTALOU ST & WINCHESTER ST sb",
+        "BENTALOU ST & MOSHER ST sb",
+        "BENTALOU ST & LAFAYETTE AVE sb",
+        "BENTALOU ST & ARUNAH AVE fs sb",
+        "EDMONDSON AVE & PULASKI ST eb",
+        "SMALLWOOD ST & W MULBERRY ST sb ns",
+        "PULASKI ST & SARATOGA ST sb",
+        "PULASKI ST & FAYETTE ST fs sb",
+        "PULASKI ST & BALTIMORE ST sb",
+        "PULASKI ST & HOLLINS ST fs sb",
+        "PULASKI ST & FREDERICK AVE sb",
+        "PULASKI ST & PRATT ST sb",
+        "PULASKI ST & MCHENRY ST fs sb",
+        "PULASKI ST & CHRISTIAN ST sb",
+        "WILKENS AVE & PAYSON ST eb",
+        "MONROE ST & MONTGOMERY PARK fs sb",
+        "MONROE ST & WASHINGTON BLVD sb",
+        "MONROE ST & CARROLL ST opp sb",
+        "WICOMICO ST & MONROE ST nb",
+        "WICOMICO ST & BUSH ST nb",
+        "BUSH ST & RUSSELL ST eb"
+      ],
+      "intermediate_stop_names": [
+        "SARATOGA ST & GUILFORD AVE wb",
+        "SARATOGA ST & CALVERT ST wb",
+        "SARATOGA ST & SAINT PAUL ST mb wb",
+        "SARATOGA ST & CATHEDRAL ST wb",
+        "SARATOGA ST & HOWARD ST wb",
+        "SARATOGA ST & EUTAW ST wb",
+        "SARATOGA ST & PACA ST wb",
+        "SARATOGA ST & GREENE ST wb",
+        "SARATOGA ST & MLK BLVD fs wb",
+        "SARATOGA ST & FREMONT AVE wb",
+        "SARATOGA ST & SCHRODER ST wb",
+        "ARLINGTON AVE & MULBERRY ST nb",
+        "EDMONDSON AVE & ARLINGTON AVE fs nb",
+        "EDMONDSON AVE & CAREY ST wb",
+        "EDMONDSON AVE & STRICKER ST wb",
+        "EDMONDSON AVE & FULTON AVE wb",
+        "EDMONDSON AVE & MONROE ST",
+        "EDMONDSON AVE & PULASKI ST fs wb",
+        "EDMONDSON AVE & BENTALOU ST wb",
+        "BENTALOU ST & LAFAYETTE AVE nb",
+        "BENTALOU ST & MOSHER ST nb",
+        "BENTALOU ST & WINCHESTER ST nb",
+        "BENTALOU ST & PRESSTMAN ST nb",
+        "BENTALOU ST & WINCHESTER ST sb",
+        "BENTALOU ST & MOSHER ST sb",
+        "BENTALOU ST & LAFAYETTE AVE sb",
+        "BENTALOU ST & ARUNAH AVE fs sb",
+        "EDMONDSON AVE & PULASKI ST eb",
+        "SMALLWOOD ST & W MULBERRY ST sb ns",
+        "PULASKI ST & SARATOGA ST sb",
+        "PULASKI ST & FAYETTE ST fs sb",
+        "PULASKI ST & BALTIMORE ST sb",
+        "PULASKI ST & HOLLINS ST fs sb",
+        "PULASKI ST & FREDERICK AVE sb",
+        "PULASKI ST & PRATT ST sb",
+        "PULASKI ST & MCHENRY ST fs sb",
+        "PULASKI ST & CHRISTIAN ST sb",
+        "WILKENS AVE & PAYSON ST eb",
+        "MONROE ST & MONTGOMERY PARK fs sb",
+        "MONROE ST & WASHINGTON BLVD sb",
+        "MONROE ST & CARROLL ST opp sb",
+        "WICOMICO ST & MONROE ST nb",
+        "WICOMICO ST & BUSH ST nb"
+      ]
+    },
+    {
+      "mode": "MARC",
+      "origin": "MARC:11980",
+      "origin_name": "PENN STATION MARC sb",
+      "destination": "MARC:11981",
+      "destination_name": "WEST BALTIMORE MARC sb",
+      "selection_rule": "highest outgoing service-record degree origin; farthest finite shortest-time destination with a distinct normalized stop name",
+      "cost_min": 8.0,
+      "independently_recomputed_cost_min": 8.0,
+      "path": [
+        "MARC:11980",
+        "MARC:11981"
+      ],
+      "path_stop_names": [
+        "PENN STATION MARC sb",
+        "WEST BALTIMORE MARC sb"
+      ],
+      "intermediate_stop_names": []
+    },
+    {
+      "mode": "METRO",
+      "origin": "METRO:7503",
+      "origin_name": "MONDAWMIN STATION (METRO) sb",
+      "destination": "METRO:7516",
+      "destination_name": "PENN NORTH STATION (METRO) nb",
+      "selection_rule": "highest outgoing service-record degree origin; farthest finite shortest-time destination with a distinct normalized stop name",
+      "cost_min": 20.999996,
+      "independently_recomputed_cost_min": 20.999996,
+      "path": [
+        "METRO:7503",
+        "METRO:7504",
+        "METRO:7505",
+        "METRO:7506",
+        "METRO:7507",
+        "METRO:7508",
+        "METRO:7509",
+        "METRO:7510",
+        "METRO:7511",
+        "METRO:7512",
+        "METRO:7513",
+        "METRO:7514",
+        "METRO:7515",
+        "METRO:7516"
+      ],
+      "path_stop_names": [
+        "MONDAWMIN STATION (METRO) sb",
+        "PENN NORTH STATION (METRO) sb",
+        "UPTON STATION (METRO) sb",
+        "STATE CENTER (METRO) sb",
+        "LEXINGTON MARKET (METRO) sb",
+        "CHARLES CENTER (METRO) sb",
+        "SHOT TOWER STATION (METRO) sb",
+        "JOHNS HOPKINS STATION (METRO)",
+        "SHOT TOWER STATION (METRO) nb",
+        "CHARLES CENTER (METRO) nb",
+        "LEXINGTON MARKET (METRO) nb",
+        "STATE CENTER (METRO) nb",
+        "UPTON STATION (METRO) nb",
+        "PENN NORTH STATION (METRO) nb"
+      ],
+      "intermediate_stop_names": [
+        "PENN NORTH STATION (METRO) sb",
+        "UPTON STATION (METRO) sb",
+        "STATE CENTER (METRO) sb",
+        "LEXINGTON MARKET (METRO) sb",
+        "CHARLES CENTER (METRO) sb",
+        "SHOT TOWER STATION (METRO) sb",
+        "JOHNS HOPKINS STATION (METRO)",
+        "SHOT TOWER STATION (METRO) nb",
+        "CHARLES CENTER (METRO) nb",
+        "LEXINGTON MARKET (METRO) nb",
+        "STATE CENTER (METRO) nb",
+        "UPTON STATION (METRO) nb"
+      ]
+    }
+  ],
+  "routing_pair_selection": [
+    {
+      "mode": "LIGHT_RAIL",
+      "origin": "LIGHT_RAIL:7646",
+      "origin_name": "Mt. Royal / MICA (Northbound)",
+      "destination": "LIGHT_RAIL:7685",
+      "destination_name": "Hamburg Street (Southbound)",
+      "selection_rule": "highest outgoing service-record degree origin; farthest finite shortest-time destination with a distinct normalized stop name"
+    },
+    {
+      "mode": "LOCAL_BUS",
+      "origin": "LOCAL_BUS:283",
+      "origin_name": "FAYETTE ST & GAY ST wb",
+      "destination": "LOCAL_BUS:13699",
+      "destination_name": "BUSH ST & RUSSELL ST eb",
+      "selection_rule": "highest outgoing service-record degree origin; farthest finite shortest-time destination with a distinct normalized stop name"
+    },
+    {
+      "mode": "MARC",
+      "origin": "MARC:11980",
+      "origin_name": "PENN STATION MARC sb",
+      "destination": "MARC:11981",
+      "destination_name": "WEST BALTIMORE MARC sb",
+      "selection_rule": "highest outgoing service-record degree origin; farthest finite shortest-time destination with a distinct normalized stop name"
+    },
+    {
+      "mode": "METRO",
+      "origin": "METRO:7503",
+      "origin_name": "MONDAWMIN STATION (METRO) sb",
+      "destination": "METRO:7516",
+      "destination_name": "PENN NORTH STATION (METRO) nb",
+      "selection_rule": "highest outgoing service-record degree origin; farthest finite shortest-time destination with a distinct normalized stop name"
+    }
+  ],
+  "constrained_routing_investigations": [
+    {
+      "mode": "LIGHT_RAIL",
+      "origin": "LIGHT_RAIL:7646",
+      "destination": "LIGHT_RAIL:7685",
+      "maximum_transfers": 0,
+      "total_cost_min_including_assumed_wait": 23.0,
+      "path": [
+        "LIGHT_RAIL:7646",
+        "LIGHT_RAIL:7648",
+        "LIGHT_RAIL:7649",
+        "LIGHT_RAIL:7676",
+        "LIGHT_RAIL:7678",
+        "LIGHT_RAIL:7679",
+        "LIGHT_RAIL:7680",
+        "LIGHT_RAIL:7681",
+        "LIGHT_RAIL:7682",
+        "LIGHT_RAIL:7683",
+        "LIGHT_RAIL:7684",
+        "LIGHT_RAIL:7685"
+      ],
+      "transfers_used": 0
+    },
+    {
+      "mode": "LIGHT_RAIL",
+      "origin": "LIGHT_RAIL:7646",
+      "destination": "LIGHT_RAIL:7685",
+      "maximum_transfers": 1,
+      "total_cost_min_including_assumed_wait": 23.0,
+      "path": [
+        "LIGHT_RAIL:7646",
+        "LIGHT_RAIL:7648",
+        "LIGHT_RAIL:7649",
+        "LIGHT_RAIL:7676",
+        "LIGHT_RAIL:7678",
+        "LIGHT_RAIL:7679",
+        "LIGHT_RAIL:7680",
+        "LIGHT_RAIL:7681",
+        "LIGHT_RAIL:7682",
+        "LIGHT_RAIL:7683",
+        "LIGHT_RAIL:7684",
+        "LIGHT_RAIL:7685"
+      ],
+      "transfers_used": 0
+    },
+    {
+      "mode": "LIGHT_RAIL",
+      "origin": "LIGHT_RAIL:7646",
+      "destination": "LIGHT_RAIL:7685",
+      "maximum_transfers": 2,
+      "total_cost_min_including_assumed_wait": 23.0,
+      "path": [
+        "LIGHT_RAIL:7646",
+        "LIGHT_RAIL:7648",
+        "LIGHT_RAIL:7649",
+        "LIGHT_RAIL:7676",
+        "LIGHT_RAIL:7678",
+        "LIGHT_RAIL:7679",
+        "LIGHT_RAIL:7680",
+        "LIGHT_RAIL:7681",
+        "LIGHT_RAIL:7682",
+        "LIGHT_RAIL:7683",
+        "LIGHT_RAIL:7684",
+        "LIGHT_RAIL:7685"
+      ],
+      "transfers_used": 0
+    },
+    {
+      "mode": "LOCAL_BUS",
+      "origin": "LOCAL_BUS:283",
+      "destination": "LOCAL_BUS:13699",
+      "maximum_transfers": 0,
+      "total_cost_min_including_assumed_wait": null,
+      "path": [],
+      "transfers_used": null
+    },
+    {
+      "mode": "LOCAL_BUS",
+      "origin": "LOCAL_BUS:283",
+      "destination": "LOCAL_BUS:13699",
+      "maximum_transfers": 1,
+      "total_cost_min_including_assumed_wait": 42.375001,
+      "path": [
+        "LOCAL_BUS:283",
+        "LOCAL_BUS:3208",
+        "LOCAL_BUS:3210",
+        "LOCAL_BUS:3211",
+        "LOCAL_BUS:3213",
+        "LOCAL_BUS:3215",
+        "LOCAL_BUS:8444",
+        "LOCAL_BUS:3218",
+        "LOCAL_BUS:3220",
+        "LOCAL_BUS:3222",
+        "LOCAL_BUS:3223",
+        "LOCAL_BUS:3224",
+        "LOCAL_BUS:3225",
+        "LOCAL_BUS:3227",
+        "LOCAL_BUS:10467",
+        "LOCAL_BUS:3229",
+        "LOCAL_BUS:3231",
+        "LOCAL_BUS:3233",
+        "LOCAL_BUS:3235",
+        "LOCAL_BUS:6476",
+        "LOCAL_BUS:8959",
+        "LOCAL_BUS:4277",
+        "LOCAL_BUS:4279",
+        "LOCAL_BUS:10808",
+        "LOCAL_BUS:6406",
+        "LOCAL_BUS:6408",
+        "LOCAL_BUS:6412",
+        "LOCAL_BUS:6414",
+        "LOCAL_BUS:3011",
+        "LOCAL_BUS:14152",
+        "LOCAL_BUS:6418",
+        "LOCAL_BUS:6420",
+        "LOCAL_BUS:9004",
+        "LOCAL_BUS:6423",
+        "LOCAL_BUS:6425",
+        "LOCAL_BUS:6426",
+        "LOCAL_BUS:6427",
+        "LOCAL_BUS:6429",
+        "LOCAL_BUS:5563",
+        "LOCAL_BUS:6433",
+        "LOCAL_BUS:10888",
+        "LOCAL_BUS:6438",
+        "LOCAL_BUS:13702",
+        "LOCAL_BUS:13767",
+        "LOCAL_BUS:13699"
+      ],
+      "transfers_used": 1
+    },
+    {
+      "mode": "LOCAL_BUS",
+      "origin": "LOCAL_BUS:283",
+      "destination": "LOCAL_BUS:13699",
+      "maximum_transfers": 2,
+      "total_cost_min_including_assumed_wait": 42.375001,
+      "path": [
+        "LOCAL_BUS:283",
+        "LOCAL_BUS:3208",
+        "LOCAL_BUS:3210",
+        "LOCAL_BUS:3211",
+        "LOCAL_BUS:3213",
+        "LOCAL_BUS:3215",
+        "LOCAL_BUS:8444",
+        "LOCAL_BUS:3218",
+        "LOCAL_BUS:3220",
+        "LOCAL_BUS:3222",
+        "LOCAL_BUS:3223",
+        "LOCAL_BUS:3224",
+        "LOCAL_BUS:3225",
+        "LOCAL_BUS:3227",
+        "LOCAL_BUS:10467",
+        "LOCAL_BUS:3229",
+        "LOCAL_BUS:3231",
+        "LOCAL_BUS:3233",
+        "LOCAL_BUS:3235",
+        "LOCAL_BUS:6476",
+        "LOCAL_BUS:8959",
+        "LOCAL_BUS:4277",
+        "LOCAL_BUS:4279",
+        "LOCAL_BUS:10808",
+        "LOCAL_BUS:6406",
+        "LOCAL_BUS:6408",
+        "LOCAL_BUS:6412",
+        "LOCAL_BUS:6414",
+        "LOCAL_BUS:3011",
+        "LOCAL_BUS:14152",
+        "LOCAL_BUS:6418",
+        "LOCAL_BUS:6420",
+        "LOCAL_BUS:9004",
+        "LOCAL_BUS:6423",
+        "LOCAL_BUS:6425",
+        "LOCAL_BUS:6426",
+        "LOCAL_BUS:6427",
+        "LOCAL_BUS:6429",
+        "LOCAL_BUS:5563",
+        "LOCAL_BUS:6433",
+        "LOCAL_BUS:10888",
+        "LOCAL_BUS:6438",
+        "LOCAL_BUS:13702",
+        "LOCAL_BUS:13767",
+        "LOCAL_BUS:13699"
+      ],
+      "transfers_used": 1
+    },
+    {
+      "mode": "MARC",
+      "origin": "MARC:11980",
+      "destination": "MARC:11981",
+      "maximum_transfers": 0,
+      "total_cost_min_including_assumed_wait": 8.0,
+      "path": [
+        "MARC:11980",
+        "MARC:11981"
+      ],
+      "transfers_used": 0
+    },
+    {
+      "mode": "MARC",
+      "origin": "MARC:11980",
+      "destination": "MARC:11981",
+      "maximum_transfers": 1,
+      "total_cost_min_including_assumed_wait": 8.0,
+      "path": [
+        "MARC:11980",
+        "MARC:11981"
+      ],
+      "transfers_used": 0
+    },
+    {
+      "mode": "MARC",
+      "origin": "MARC:11980",
+      "destination": "MARC:11981",
+      "maximum_transfers": 2,
+      "total_cost_min_including_assumed_wait": 8.0,
+      "path": [
+        "MARC:11980",
+        "MARC:11981"
+      ],
+      "transfers_used": 0
+    },
+    {
+      "mode": "METRO",
+      "origin": "METRO:7503",
+      "destination": "METRO:7516",
+      "maximum_transfers": 0,
+      "total_cost_min_including_assumed_wait": 20.999996,
+      "path": [
+        "METRO:7503",
+        "METRO:7504",
+        "METRO:7505",
+        "METRO:7506",
+        "METRO:7507",
+        "METRO:7508",
+        "METRO:7509",
+        "METRO:7510",
+        "METRO:7511",
+        "METRO:7512",
+        "METRO:7513",
+        "METRO:7514",
+        "METRO:7515",
+        "METRO:7516"
+      ],
+      "transfers_used": 0
+    },
+    {
+      "mode": "METRO",
+      "origin": "METRO:7503",
+      "destination": "METRO:7516",
+      "maximum_transfers": 1,
+      "total_cost_min_including_assumed_wait": 20.999996,
+      "path": [
+        "METRO:7503",
+        "METRO:7504",
+        "METRO:7505",
+        "METRO:7506",
+        "METRO:7507",
+        "METRO:7508",
+        "METRO:7509",
+        "METRO:7510",
+        "METRO:7511",
+        "METRO:7512",
+        "METRO:7513",
+        "METRO:7514",
+        "METRO:7515",
+        "METRO:7516"
+      ],
+      "transfers_used": 0
+    },
+    {
+      "mode": "METRO",
+      "origin": "METRO:7503",
+      "destination": "METRO:7516",
+      "maximum_transfers": 2,
+      "total_cost_min_including_assumed_wait": 20.999996,
+      "path": [
+        "METRO:7503",
+        "METRO:7504",
+        "METRO:7505",
+        "METRO:7506",
+        "METRO:7507",
+        "METRO:7508",
+        "METRO:7509",
+        "METRO:7510",
+        "METRO:7511",
+        "METRO:7512",
+        "METRO:7513",
+        "METRO:7514",
+        "METRO:7515",
+        "METRO:7516"
+      ],
+      "transfers_used": 0
+    }
+  ],
+  "transfer_wait_sensitivity_scenarios": [
+    {
+      "mode": "LIGHT_RAIL",
+      "origin": "LIGHT_RAIL:7646",
+      "destination": "LIGHT_RAIL:7685",
+      "assumed_wait_penalty_per_transfer_min": 0.0,
+      "maximum_transfers": 2,
+      "total_cost_min_including_assumed_wait": 23.0,
+      "path": [
+        "LIGHT_RAIL:7646",
+        "LIGHT_RAIL:7648",
+        "LIGHT_RAIL:7649",
+        "LIGHT_RAIL:7676",
+        "LIGHT_RAIL:7678",
+        "LIGHT_RAIL:7679",
+        "LIGHT_RAIL:7680",
+        "LIGHT_RAIL:7681",
+        "LIGHT_RAIL:7682",
+        "LIGHT_RAIL:7683",
+        "LIGHT_RAIL:7684",
+        "LIGHT_RAIL:7685"
+      ],
+      "transfers_used": 0
+    },
+    {
+      "mode": "LIGHT_RAIL",
+      "origin": "LIGHT_RAIL:7646",
+      "destination": "LIGHT_RAIL:7685",
+      "assumed_wait_penalty_per_transfer_min": 5.0,
+      "maximum_transfers": 2,
+      "total_cost_min_including_assumed_wait": 23.0,
+      "path": [
+        "LIGHT_RAIL:7646",
+        "LIGHT_RAIL:7648",
+        "LIGHT_RAIL:7649",
+        "LIGHT_RAIL:7676",
+        "LIGHT_RAIL:7678",
+        "LIGHT_RAIL:7679",
+        "LIGHT_RAIL:7680",
+        "LIGHT_RAIL:7681",
+        "LIGHT_RAIL:7682",
+        "LIGHT_RAIL:7683",
+        "LIGHT_RAIL:7684",
+        "LIGHT_RAIL:7685"
+      ],
+      "transfers_used": 0
+    },
+    {
+      "mode": "LIGHT_RAIL",
+      "origin": "LIGHT_RAIL:7646",
+      "destination": "LIGHT_RAIL:7685",
+      "assumed_wait_penalty_per_transfer_min": 10.0,
+      "maximum_transfers": 2,
+      "total_cost_min_including_assumed_wait": 23.0,
+      "path": [
+        "LIGHT_RAIL:7646",
+        "LIGHT_RAIL:7648",
+        "LIGHT_RAIL:7649",
+        "LIGHT_RAIL:7676",
+        "LIGHT_RAIL:7678",
+        "LIGHT_RAIL:7679",
+        "LIGHT_RAIL:7680",
+        "LIGHT_RAIL:7681",
+        "LIGHT_RAIL:7682",
+        "LIGHT_RAIL:7683",
+        "LIGHT_RAIL:7684",
+        "LIGHT_RAIL:7685"
+      ],
+      "transfers_used": 0
+    },
+    {
+      "mode": "LOCAL_BUS",
+      "origin": "LOCAL_BUS:283",
+      "destination": "LOCAL_BUS:13699",
+      "assumed_wait_penalty_per_transfer_min": 0.0,
+      "maximum_transfers": 2,
+      "total_cost_min_including_assumed_wait": 42.375001,
+      "path": [
+        "LOCAL_BUS:283",
+        "LOCAL_BUS:3208",
+        "LOCAL_BUS:3210",
+        "LOCAL_BUS:3211",
+        "LOCAL_BUS:3213",
+        "LOCAL_BUS:3215",
+        "LOCAL_BUS:8444",
+        "LOCAL_BUS:3218",
+        "LOCAL_BUS:3220",
+        "LOCAL_BUS:3222",
+        "LOCAL_BUS:3223",
+        "LOCAL_BUS:3224",
+        "LOCAL_BUS:3225",
+        "LOCAL_BUS:3227",
+        "LOCAL_BUS:10467",
+        "LOCAL_BUS:3229",
+        "LOCAL_BUS:3231",
+        "LOCAL_BUS:3233",
+        "LOCAL_BUS:3235",
+        "LOCAL_BUS:6476",
+        "LOCAL_BUS:8959",
+        "LOCAL_BUS:4277",
+        "LOCAL_BUS:4279",
+        "LOCAL_BUS:10808",
+        "LOCAL_BUS:6406",
+        "LOCAL_BUS:6408",
+        "LOCAL_BUS:6412",
+        "LOCAL_BUS:6414",
+        "LOCAL_BUS:3011",
+        "LOCAL_BUS:14152",
+        "LOCAL_BUS:6418",
+        "LOCAL_BUS:6420",
+        "LOCAL_BUS:9004",
+        "LOCAL_BUS:6423",
+        "LOCAL_BUS:6425",
+        "LOCAL_BUS:6426",
+        "LOCAL_BUS:6427",
+        "LOCAL_BUS:6429",
+        "LOCAL_BUS:5563",
+        "LOCAL_BUS:6433",
+        "LOCAL_BUS:10888",
+        "LOCAL_BUS:6438",
+        "LOCAL_BUS:13702",
+        "LOCAL_BUS:13767",
+        "LOCAL_BUS:13699"
+      ],
+      "transfers_used": 1
+    },
+    {
+      "mode": "LOCAL_BUS",
+      "origin": "LOCAL_BUS:283",
+      "destination": "LOCAL_BUS:13699",
+      "assumed_wait_penalty_per_transfer_min": 5.0,
+      "maximum_transfers": 2,
+      "total_cost_min_including_assumed_wait": 47.375001,
+      "path": [
+        "LOCAL_BUS:283",
+        "LOCAL_BUS:3208",
+        "LOCAL_BUS:3210",
+        "LOCAL_BUS:3211",
+        "LOCAL_BUS:3213",
+        "LOCAL_BUS:3215",
+        "LOCAL_BUS:8444",
+        "LOCAL_BUS:3218",
+        "LOCAL_BUS:3220",
+        "LOCAL_BUS:3222",
+        "LOCAL_BUS:3223",
+        "LOCAL_BUS:3224",
+        "LOCAL_BUS:3225",
+        "LOCAL_BUS:3227",
+        "LOCAL_BUS:10467",
+        "LOCAL_BUS:3229",
+        "LOCAL_BUS:3231",
+        "LOCAL_BUS:3233",
+        "LOCAL_BUS:3235",
+        "LOCAL_BUS:6476",
+        "LOCAL_BUS:8959",
+        "LOCAL_BUS:4277",
+        "LOCAL_BUS:4279",
+        "LOCAL_BUS:10808",
+        "LOCAL_BUS:6406",
+        "LOCAL_BUS:6408",
+        "LOCAL_BUS:6412",
+        "LOCAL_BUS:6414",
+        "LOCAL_BUS:3011",
+        "LOCAL_BUS:14152",
+        "LOCAL_BUS:6418",
+        "LOCAL_BUS:6420",
+        "LOCAL_BUS:9004",
+        "LOCAL_BUS:6423",
+        "LOCAL_BUS:6425",
+        "LOCAL_BUS:6426",
+        "LOCAL_BUS:6427",
+        "LOCAL_BUS:6429",
+        "LOCAL_BUS:5563",
+        "LOCAL_BUS:6433",
+        "LOCAL_BUS:10888",
+        "LOCAL_BUS:6438",
+        "LOCAL_BUS:13702",
+        "LOCAL_BUS:13767",
+        "LOCAL_BUS:13699"
+      ],
+      "transfers_used": 1
+    },
+    {
+      "mode": "LOCAL_BUS",
+      "origin": "LOCAL_BUS:283",
+      "destination": "LOCAL_BUS:13699",
+      "assumed_wait_penalty_per_transfer_min": 10.0,
+      "maximum_transfers": 2,
+      "total_cost_min_including_assumed_wait": 52.37500099999999,
+      "path": [
+        "LOCAL_BUS:283",
+        "LOCAL_BUS:3208",
+        "LOCAL_BUS:3210",
+        "LOCAL_BUS:3211",
+        "LOCAL_BUS:3213",
+        "LOCAL_BUS:3215",
+        "LOCAL_BUS:8444",
+        "LOCAL_BUS:3218",
+        "LOCAL_BUS:3220",
+        "LOCAL_BUS:3222",
+        "LOCAL_BUS:3223",
+        "LOCAL_BUS:3224",
+        "LOCAL_BUS:3225",
+        "LOCAL_BUS:3227",
+        "LOCAL_BUS:10467",
+        "LOCAL_BUS:3229",
+        "LOCAL_BUS:3231",
+        "LOCAL_BUS:3233",
+        "LOCAL_BUS:3235",
+        "LOCAL_BUS:6476",
+        "LOCAL_BUS:8959",
+        "LOCAL_BUS:4277",
+        "LOCAL_BUS:4279",
+        "LOCAL_BUS:10808",
+        "LOCAL_BUS:6406",
+        "LOCAL_BUS:6408",
+        "LOCAL_BUS:6412",
+        "LOCAL_BUS:6414",
+        "LOCAL_BUS:3011",
+        "LOCAL_BUS:14152",
+        "LOCAL_BUS:6418",
+        "LOCAL_BUS:6420",
+        "LOCAL_BUS:9004",
+        "LOCAL_BUS:6423",
+        "LOCAL_BUS:6425",
+        "LOCAL_BUS:6426",
+        "LOCAL_BUS:6427",
+        "LOCAL_BUS:6429",
+        "LOCAL_BUS:5563",
+        "LOCAL_BUS:6433",
+        "LOCAL_BUS:10888",
+        "LOCAL_BUS:6438",
+        "LOCAL_BUS:13702",
+        "LOCAL_BUS:13767",
+        "LOCAL_BUS:13699"
+      ],
+      "transfers_used": 1
+    },
+    {
+      "mode": "MARC",
+      "origin": "MARC:11980",
+      "destination": "MARC:11981",
+      "assumed_wait_penalty_per_transfer_min": 0.0,
+      "maximum_transfers": 2,
+      "total_cost_min_including_assumed_wait": 8.0,
+      "path": [
+        "MARC:11980",
+        "MARC:11981"
+      ],
+      "transfers_used": 0
+    },
+    {
+      "mode": "MARC",
+      "origin": "MARC:11980",
+      "destination": "MARC:11981",
+      "assumed_wait_penalty_per_transfer_min": 5.0,
+      "maximum_transfers": 2,
+      "total_cost_min_including_assumed_wait": 8.0,
+      "path": [
+        "MARC:11980",
+        "MARC:11981"
+      ],
+      "transfers_used": 0
+    },
+    {
+      "mode": "MARC",
+      "origin": "MARC:11980",
+      "destination": "MARC:11981",
+      "assumed_wait_penalty_per_transfer_min": 10.0,
+      "maximum_transfers": 2,
+      "total_cost_min_including_assumed_wait": 8.0,
+      "path": [
+        "MARC:11980",
+        "MARC:11981"
+      ],
+      "transfers_used": 0
+    },
+    {
+      "mode": "METRO",
+      "origin": "METRO:7503",
+      "destination": "METRO:7516",
+      "assumed_wait_penalty_per_transfer_min": 0.0,
+      "maximum_transfers": 2,
+      "total_cost_min_including_assumed_wait": 20.999996,
+      "path": [
+        "METRO:7503",
+        "METRO:7504",
+        "METRO:7505",
+        "METRO:7506",
+        "METRO:7507",
+        "METRO:7508",
+        "METRO:7509",
+        "METRO:7510",
+        "METRO:7511",
+        "METRO:7512",
+        "METRO:7513",
+        "METRO:7514",
+        "METRO:7515",
+        "METRO:7516"
+      ],
+      "transfers_used": 0
+    },
+    {
+      "mode": "METRO",
+      "origin": "METRO:7503",
+      "destination": "METRO:7516",
+      "assumed_wait_penalty_per_transfer_min": 5.0,
+      "maximum_transfers": 2,
+      "total_cost_min_including_assumed_wait": 20.999996,
+      "path": [
+        "METRO:7503",
+        "METRO:7504",
+        "METRO:7505",
+        "METRO:7506",
+        "METRO:7507",
+        "METRO:7508",
+        "METRO:7509",
+        "METRO:7510",
+        "METRO:7511",
+        "METRO:7512",
+        "METRO:7513",
+        "METRO:7514",
+        "METRO:7515",
+        "METRO:7516"
+      ],
+      "transfers_used": 0
+    },
+    {
+      "mode": "METRO",
+      "origin": "METRO:7503",
+      "destination": "METRO:7516",
+      "assumed_wait_penalty_per_transfer_min": 10.0,
+      "maximum_transfers": 2,
+      "total_cost_min_including_assumed_wait": 20.999996,
+      "path": [
+        "METRO:7503",
+        "METRO:7504",
+        "METRO:7505",
+        "METRO:7506",
+        "METRO:7507",
+        "METRO:7508",
+        "METRO:7509",
+        "METRO:7510",
+        "METRO:7511",
+        "METRO:7512",
+        "METRO:7513",
+        "METRO:7514",
+        "METRO:7515",
+        "METRO:7516"
+      ],
+      "transfers_used": 0
+    }
+  ],
+  "weight_scenarios": {
+    "baseline": [
+      23.0,
+      41.908333999999996,
+      8.0,
+      20.999996
+    ],
+    "scheduled_plus_10_percent": [
+      25.3,
+      46.099167400000006,
+      8.8,
+      23.099995600000003
+    ],
+    "scheduled_plus_25_percent": [
+      28.75,
+      52.3854175,
+      10.0,
+      26.249994999999995
+    ]
+  },
+  "five_interventions": [
+    {
+      "name": "direction_specific_arc_closure",
+      "description": "Remove direction LOCAL_BUS:14086 -> LOCAL_BUS:1601 while preserving the observed reverse direction LOCAL_BUS:1601 -> LOCAL_BUS:14086.",
+      "weak_components_before": 7,
+      "weak_components_after": 7,
+      "directed_reachable_ordered_pairs_before": 640446,
+      "directed_reachable_ordered_pairs_after": 640446,
+      "newly_unreachable_ordered_pairs": 0,
+      "newly_unreachable_pair_examples": [],
+      "selected_od_travel_time_effects": [
+        {
+          "origin": "LIGHT_RAIL:7646",
+          "destination": "LIGHT_RAIL:7685",
+          "baseline_min": 23.0,
+          "modified_min": 23.0,
+          "change_min": 0.0,
+          "newly_unreachable": false
+        },
+        {
+          "origin": "LOCAL_BUS:283",
+          "destination": "LOCAL_BUS:13699",
+          "baseline_min": 41.908333999999996,
+          "modified_min": 41.908333999999996,
+          "change_min": 0.0,
+          "newly_unreachable": false
+        },
+        {
+          "origin": "MARC:11980",
+          "destination": "MARC:11981",
+          "baseline_min": 8.0,
+          "modified_min": 8.0,
+          "change_min": 0.0,
+          "newly_unreachable": false
+        },
+        {
+          "origin": "METRO:7503",
+          "destination": "METRO:7516",
+          "baseline_min": 20.999996,
+          "modified_min": 20.999996,
+          "change_min": 0.0,
+          "newly_unreachable": false
+        }
+      ]
+    },
+    {
+      "name": "critical_bridge_physical_closure",
+      "description": "Remove bridge endpoint pair LIGHT_RAIL:7639 -- LIGHT_RAIL:7640, including all service records and directions.",
+      "weak_components_before": 7,
+      "weak_components_after": 8,
+      "directed_reachable_ordered_pairs_before": 640446,
+      "directed_reachable_ordered_pairs_after": 640426,
+      "newly_unreachable_ordered_pairs": 20,
+      "newly_unreachable_pair_examples": [
+        [
+          "LIGHT_RAIL:7639",
+          "LIGHT_RAIL:7640"
+        ],
+        [
+          "LIGHT_RAIL:7639",
+          "LIGHT_RAIL:7641"
+        ],
+        [
+          "LIGHT_RAIL:7639",
+          "LIGHT_RAIL:7642"
+        ],
+        [
+          "LIGHT_RAIL:7639",
+          "LIGHT_RAIL:7643"
+        ],
+        [
+          "LIGHT_RAIL:7639",
+          "LIGHT_RAIL:7644"
+        ],
+        [
+          "LIGHT_RAIL:7639",
+          "LIGHT_RAIL:7645"
+        ],
+        [
+          "LIGHT_RAIL:7639",
+          "LIGHT_RAIL:7646"
+        ],
+        [
+          "LIGHT_RAIL:7639",
+          "LIGHT_RAIL:7647"
+        ],
+        [
+          "LIGHT_RAIL:7639",
+          "LIGHT_RAIL:7648"
+        ],
+        [
+          "LIGHT_RAIL:7639",
+          "LIGHT_RAIL:7649"
+        ],
+        [
+          "LIGHT_RAIL:7639",
+          "LIGHT_RAIL:7676"
+        ],
+        [
+          "LIGHT_RAIL:7639",
+          "LIGHT_RAIL:7677"
+        ],
+        [
+          "LIGHT_RAIL:7639",
+          "LIGHT_RAIL:7678"
+        ],
+        [
+          "LIGHT_RAIL:7639",
+          "LIGHT_RAIL:7679"
+        ],
+        [
+          "LIGHT_RAIL:7639",
+          "LIGHT_RAIL:7680"
+        ],
+        [
+          "LIGHT_RAIL:7639",
+          "LIGHT_RAIL:7681"
+        ],
+        [
+          "LIGHT_RAIL:7639",
+          "LIGHT_RAIL:7682"
+        ],
+        [
+          "LIGHT_RAIL:7639",
+          "LIGHT_RAIL:7683"
+        ],
+        [
+          "LIGHT_RAIL:7639",
+          "LIGHT_RAIL:7684"
+        ],
+        [
+          "LIGHT_RAIL:7639",
+          "LIGHT_RAIL:7685"
+        ]
+      ],
+      "selected_od_travel_time_effects": [
+        {
+          "origin": "LIGHT_RAIL:7646",
+          "destination": "LIGHT_RAIL:7685",
+          "baseline_min": 23.0,
+          "modified_min": 23.0,
+          "change_min": 0.0,
+          "newly_unreachable": false
+        },
+        {
+          "origin": "LOCAL_BUS:283",
+          "destination": "LOCAL_BUS:13699",
+          "baseline_min": 41.908333999999996,
+          "modified_min": 41.908333999999996,
+          "change_min": 0.0,
+          "newly_unreachable": false
+        },
+        {
+          "origin": "MARC:11980",
+          "destination": "MARC:11981",
+          "baseline_min": 8.0,
+          "modified_min": 8.0,
+          "change_min": 0.0,
+          "newly_unreachable": false
+        },
+        {
+          "origin": "METRO:7503",
+          "destination": "METRO:7516",
+          "baseline_min": 20.999996,
+          "modified_min": 20.999996,
+          "change_min": 0.0,
+          "newly_unreachable": false
+        }
+      ]
+    },
+    {
+      "name": "noncritical_nonbridge_physical_closure",
+      "description": "Remove non-bridge endpoint pair LIGHT_RAIL:7676 -- LIGHT_RAIL:7677; the weak-component count should not increase.",
+      "weak_components_before": 7,
+      "weak_components_after": 7,
+      "directed_reachable_ordered_pairs_before": 640446,
+      "directed_reachable_ordered_pairs_after": 640435,
+      "newly_unreachable_ordered_pairs": 11,
+      "newly_unreachable_pair_examples": [
+        [
+          "LIGHT_RAIL:7639",
+          "LIGHT_RAIL:7677"
+        ],
+        [
+          "LIGHT_RAIL:7640",
+          "LIGHT_RAIL:7677"
+        ],
+        [
+          "LIGHT_RAIL:7641",
+          "LIGHT_RAIL:7677"
+        ],
+        [
+          "LIGHT_RAIL:7642",
+          "LIGHT_RAIL:7677"
+        ],
+        [
+          "LIGHT_RAIL:7643",
+          "LIGHT_RAIL:7677"
+        ],
+        [
+          "LIGHT_RAIL:7644",
+          "LIGHT_RAIL:7677"
+        ],
+        [
+          "LIGHT_RAIL:7645",
+          "LIGHT_RAIL:7677"
+        ],
+        [
+          "LIGHT_RAIL:7646",
+          "LIGHT_RAIL:7677"
+        ],
+        [
+          "LIGHT_RAIL:7648",
+          "LIGHT_RAIL:7677"
+        ],
+        [
+          "LIGHT_RAIL:7649",
+          "LIGHT_RAIL:7677"
+        ],
+        [
+          "LIGHT_RAIL:7676",
+          "LIGHT_RAIL:7677"
+        ]
+      ],
+      "selected_od_travel_time_effects": [
+        {
+          "origin": "LIGHT_RAIL:7646",
+          "destination": "LIGHT_RAIL:7685",
+          "baseline_min": 23.0,
+          "modified_min": 23.0,
+          "change_min": 0.0,
+          "newly_unreachable": false
+        },
+        {
+          "origin": "LOCAL_BUS:283",
+          "destination": "LOCAL_BUS:13699",
+          "baseline_min": 41.908333999999996,
+          "modified_min": 41.908333999999996,
+          "change_min": 0.0,
+          "newly_unreachable": false
+        },
+        {
+          "origin": "MARC:11980",
+          "destination": "MARC:11981",
+          "baseline_min": 8.0,
+          "modified_min": 8.0,
+          "change_min": 0.0,
+          "newly_unreachable": false
+        },
+        {
+          "origin": "METRO:7503",
+          "destination": "METRO:7516",
+          "baseline_min": 20.999996,
+          "modified_min": 20.999996,
+          "change_min": 0.0,
+          "newly_unreachable": false
+        }
+      ]
+    },
+    {
+      "name": "second_bridge_physical_closure",
+      "description": "Remove a second real bridge endpoint pair LOCAL_BUS:10028 -- LOCAL_BUS:1064.",
+      "weak_components_before": 7,
+      "weak_components_after": 8,
+      "directed_reachable_ordered_pairs_before": 640446,
+      "directed_reachable_ordered_pairs_after": 639636,
+      "newly_unreachable_ordered_pairs": 810,
+      "newly_unreachable_pair_examples": [
+        [
+          "LOCAL_BUS:1002",
+          "LOCAL_BUS:1064"
+        ],
+        [
+          "LOCAL_BUS:10024",
+          "LOCAL_BUS:1064"
+        ],
+        [
+          "LOCAL_BUS:10028",
+          "LOCAL_BUS:1064"
+        ],
+        [
+          "LOCAL_BUS:1003",
+          "LOCAL_BUS:1064"
+        ],
+        [
+          "LOCAL_BUS:1004",
+          "LOCAL_BUS:1064"
+        ],
+        [
+          "LOCAL_BUS:1006",
+          "LOCAL_BUS:1064"
+        ],
+        [
+          "LOCAL_BUS:1009",
+          "LOCAL_BUS:1064"
+        ],
+        [
+          "LOCAL_BUS:1013",
+          "LOCAL_BUS:1064"
+        ],
+        [
+          "LOCAL_BUS:1014",
+          "LOCAL_BUS:1064"
+        ],
+        [
+          "LOCAL_BUS:1017",
+          "LOCAL_BUS:1064"
+        ],
+        [
+          "LOCAL_BUS:1021",
+          "LOCAL_BUS:1064"
+        ],
+        [
+          "LOCAL_BUS:10251",
+          "LOCAL_BUS:1064"
+        ],
+        [
+          "LOCAL_BUS:10315",
+          "LOCAL_BUS:1064"
+        ],
+        [
+          "LOCAL_BUS:104",
+          "LOCAL_BUS:1064"
+        ],
+        [
+          "LOCAL_BUS:1040",
+          "LOCAL_BUS:1064"
+        ],
+        [
+          "LOCAL_BUS:10403",
+          "LOCAL_BUS:1064"
+        ],
+        [
+          "LOCAL_BUS:10439",
+          "LOCAL_BUS:1064"
+        ],
+        [
+          "LOCAL_BUS:10446",
+          "LOCAL_BUS:1064"
+        ],
+        [
+          "LOCAL_BUS:10447",
+          "LOCAL_BUS:1064"
+        ],
+        [
+          "LOCAL_BUS:10448",
+          "LOCAL_BUS:1064"
+        ],
+        [
+          "LOCAL_BUS:1046",
+          "LOCAL_BUS:1064"
+        ],
+        [
+          "LOCAL_BUS:10463",
+          "LOCAL_BUS:1064"
+        ],
+        [
+          "LOCAL_BUS:10467",
+          "LOCAL_BUS:1064"
+        ],
+        [
+          "LOCAL_BUS:10477",
+          "LOCAL_BUS:1064"
+        ],
+        [
+          "LOCAL_BUS:1048",
+          "LOCAL_BUS:1064"
+        ]
+      ],
+      "selected_od_travel_time_effects": [
+        {
+          "origin": "LIGHT_RAIL:7646",
+          "destination": "LIGHT_RAIL:7685",
+          "baseline_min": 23.0,
+          "modified_min": 23.0,
+          "change_min": 0.0,
+          "newly_unreachable": false
+        },
+        {
+          "origin": "LOCAL_BUS:283",
+          "destination": "LOCAL_BUS:13699",
+          "baseline_min": 41.908333999999996,
+          "modified_min": 41.908333999999996,
+          "change_min": 0.0,
+          "newly_unreachable": false
+        },
+        {
+          "origin": "MARC:11980",
+          "destination": "MARC:11981",
+          "baseline_min": 8.0,
+          "modified_min": 8.0,
+          "change_min": 0.0,
+          "newly_unreachable": false
+        },
+        {
+          "origin": "METRO:7503",
+          "destination": "METRO:7516",
+          "baseline_min": 20.999996,
+          "modified_min": 20.999996,
+          "change_min": 0.0,
+          "newly_unreachable": false
+        }
+      ]
+    },
+    {
+      "name": "selected_route_edge_weight_increase_50_percent",
+      "description": "Increase every parallel service weight on selected OD path edge LIGHT_RAIL:7646 -> LIGHT_RAIL:7648 by 50%; this is an assumed disruption, not an observed delay.",
+      "weak_components_before": 7,
+      "weak_components_after": 7,
+      "directed_reachable_ordered_pairs_before": 640446,
+      "directed_reachable_ordered_pairs_after": 640446,
+      "newly_unreachable_ordered_pairs": 0,
+      "newly_unreachable_pair_examples": [],
+      "selected_od_travel_time_effects": [
+        {
+          "origin": "LIGHT_RAIL:7646",
+          "destination": "LIGHT_RAIL:7685",
+          "baseline_min": 23.0,
+          "modified_min": 24.0,
+          "change_min": 1.0,
+          "newly_unreachable": false
+        },
+        {
+          "origin": "LOCAL_BUS:283",
+          "destination": "LOCAL_BUS:13699",
+          "baseline_min": 41.908333999999996,
+          "modified_min": 41.908333999999996,
+          "change_min": 0.0,
+          "newly_unreachable": false
+        },
+        {
+          "origin": "MARC:11980",
+          "destination": "MARC:11981",
+          "baseline_min": 8.0,
+          "modified_min": 8.0,
+          "change_min": 0.0,
+          "newly_unreachable": false
+        },
+        {
+          "origin": "METRO:7503",
+          "destination": "METRO:7516",
+          "baseline_min": 20.999996,
+          "modified_min": 20.999996,
+          "change_min": 0.0,
+          "newly_unreachable": false
+        }
+      ]
+    }
+  ],
+  "three_disruption_magnitudes": [
+    {
+      "edge": [
+        "LIGHT_RAIL:7646",
+        "LIGHT_RAIL:7648"
+      ],
+      "origin": "LIGHT_RAIL:7646",
+      "destination": "LIGHT_RAIL:7685",
+      "multiplier": 1.25,
+      "baseline_route_cost_min": 23.0,
+      "modified_route_cost_min": 23.5,
+      "change_min": 0.5,
+      "modified_path": [
+        "LIGHT_RAIL:7646",
+        "LIGHT_RAIL:7648",
+        "LIGHT_RAIL:7649",
+        "LIGHT_RAIL:7676",
+        "LIGHT_RAIL:7678",
+        "LIGHT_RAIL:7679",
+        "LIGHT_RAIL:7680",
+        "LIGHT_RAIL:7681",
+        "LIGHT_RAIL:7682",
+        "LIGHT_RAIL:7683",
+        "LIGHT_RAIL:7684",
+        "LIGHT_RAIL:7685"
+      ]
+    },
+    {
+      "edge": [
+        "LIGHT_RAIL:7646",
+        "LIGHT_RAIL:7648"
+      ],
+      "origin": "LIGHT_RAIL:7646",
+      "destination": "LIGHT_RAIL:7685",
+      "multiplier": 1.5,
+      "baseline_route_cost_min": 23.0,
+      "modified_route_cost_min": 24.0,
+      "change_min": 1.0,
+      "modified_path": [
+        "LIGHT_RAIL:7646",
+        "LIGHT_RAIL:7648",
+        "LIGHT_RAIL:7649",
+        "LIGHT_RAIL:7676",
+        "LIGHT_RAIL:7678",
+        "LIGHT_RAIL:7679",
+        "LIGHT_RAIL:7680",
+        "LIGHT_RAIL:7681",
+        "LIGHT_RAIL:7682",
+        "LIGHT_RAIL:7683",
+        "LIGHT_RAIL:7684",
+        "LIGHT_RAIL:7685"
+      ]
+    },
+    {
+      "edge": [
+        "LIGHT_RAIL:7646",
+        "LIGHT_RAIL:7648"
+      ],
+      "origin": "LIGHT_RAIL:7646",
+      "destination": "LIGHT_RAIL:7685",
+      "multiplier": 2.0,
+      "baseline_route_cost_min": 23.0,
+      "modified_route_cost_min": 25.0,
+      "change_min": 2.0,
+      "modified_path": [
+        "LIGHT_RAIL:7646",
+        "LIGHT_RAIL:7648",
+        "LIGHT_RAIL:7649",
+        "LIGHT_RAIL:7676",
+        "LIGHT_RAIL:7678",
+        "LIGHT_RAIL:7679",
+        "LIGHT_RAIL:7680",
+        "LIGHT_RAIL:7681",
+        "LIGHT_RAIL:7682",
+        "LIGHT_RAIL:7683",
+        "LIGHT_RAIL:7684",
+        "LIGHT_RAIL:7685"
+      ]
+    }
+  ],
+  "clearly_labeled_synthetic_cut_demonstration": {
+    "is_real_transit_data": false,
+    "purpose": "A separate synthetic example showing how bridge and articulation-point detection works.",
+    "vertices": [
+      "S0",
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "edges": [
+      {
+        "from_stop_id": "S0",
+        "to_stop_id": "S1",
+        "travel_time_min": 1,
+        "mode": "SYNTHETIC"
+      },
+      {
+        "from_stop_id": "S1",
+        "to_stop_id": "S0",
+        "travel_time_min": 1,
+        "mode": "SYNTHETIC"
+      },
+      {
+        "from_stop_id": "S1",
+        "to_stop_id": "S2",
+        "travel_time_min": 1,
+        "mode": "SYNTHETIC"
+      },
+      {
+        "from_stop_id": "S2",
+        "to_stop_id": "S1",
+        "travel_time_min": 1,
+        "mode": "SYNTHETIC"
+      },
+      {
+        "from_stop_id": "S1",
+        "to_stop_id": "S3",
+        "travel_time_min": 1,
+        "mode": "SYNTHETIC"
+      },
+      {
+        "from_stop_id": "S3",
+        "to_stop_id": "S1",
+        "travel_time_min": 1,
+        "mode": "SYNTHETIC"
+      }
+    ],
+    "bridges": [
+      [
+        "S0",
+        "S1"
+      ],
+      [
+        "S1",
+        "S2"
+      ],
+      [
+        "S1",
+        "S3"
+      ]
+    ],
+    "articulation_points": [
+      "S1"
+    ],
+    "closure_example": "Removing S0-S1 isolates S0; removing S1 separates S0, S2, and S3."
+  },
+  "notes": [
+    "OD pairs are deterministic coverage examples, not claims about passenger demand or importance.",
+    "Directed reachability counts ordered pairs (u,v), u != v, in the directed graph.",
+    "Global weight multipliers and edge disruptions are assumptions, not observed delays.",
+    "Transfer waits of 0, 5, and 10 minutes are assumed; the selected route may use fewer than two transfers.",
+    "A physical connection is one unordered endpoint pair, regardless of service records or direction.",
+    "No cross-feed/intermodal transfer edges are inferred because feed-specific stop IDs are not proven to identify the same physical platform or transfer path."
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "project_imported_at_utc": "2026-12-04T03:05:44.191920+00:00",
+  "student_upload_date": "2026-12-03 (conversation date; exact original feed download date is not encoded in the ZIP files)",
+  "source_download_timestamp": "Unknown; the uploaded GTFS ZIPs do not establish when they were originally downloaded.",
+  "feeds": {
+    "LOCAL_BUS": {
+      "url": "https://feeds.mta.maryland.gov/gtfs/local-bus",
+      "file": "data/raw/local_bus.zip",
+      "sha256": "249706d76e1e926a07905c7781226147c0b7950ff6812ad8d51187a5651bfb92",
+      "bytes": 6245627,
+      "acquisition_method": "GTFS ZIP uploaded by the student; copied unchanged into data/raw"
+    },
+    "LIGHT_RAIL": {
+      "url": "https://feeds.mta.maryland.gov/gtfs/light-rail",
+      "file": "data/raw/light_rail.zip",
+      "sha256": "b5882b14720f5014009f9864882653220f9aba579d484941a13f2e33d07a08af",
+      "bytes": 834082,
+      "acquisition_method": "GTFS ZIP uploaded by the student; copied unchanged into data/raw"
+    },
+    "METRO": {
+      "url": "https://feeds.mta.maryland.gov/gtfs/metro",
+      "file": "data/raw/metro.zip",
+      "sha256": "2b460ffab52a6a5e8a185094a7eac877740e23495507c8c0034cbf9b0ba3b4fb",
+      "bytes": 56255,
+      "acquisition_method": "GTFS ZIP uploaded by the student; copied unchanged into data/raw"
+    },
+    "MARC": {
+      "url": "https://feeds.mta.maryland.gov/gtfs/marc",
+      "file": "data/raw/marc.zip",
+      "sha256": "abfef0a980903baf55fad38d90f73a52615050745f2be0ff6e7129df949651e5",
+      "bytes": 263035,
+      "acquisition_method": "GTFS ZIP uploaded by the student; copied unchanged into data/raw"
+    }
+  }
+}

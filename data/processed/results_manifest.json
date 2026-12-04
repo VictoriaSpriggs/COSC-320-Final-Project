@@ -1,0 +1,110 @@
+{
+  "generated_at_utc": "2026-12-04T03:05:54.299697+00:00",
+  "service_date": "2026-12-03",
+  "study_area_bbox": {
+    "min_lat": 39.27,
+    "max_lat": 39.33,
+    "min_lon": -76.66,
+    "max_lon": -76.57
+  },
+  "counts": {
+    "vertices": 1087,
+    "directed_service_records": 1980,
+    "unique_directed_endpoint_pairs": 1297,
+    "physical_endpoint_pairs": 1296,
+    "modes": [
+      "LIGHT_RAIL",
+      "LOCAL_BUS",
+      "MARC",
+      "METRO"
+    ]
+  },
+  "artifacts": {
+    "data/processed/vertices.csv": {
+      "bytes": 142976,
+      "sha256": "9f8fc7631fa2fe46f80ff9cc0b92fb0133205fe0e7f69e230d5820cb3bf1fb03"
+    },
+    "data/processed/edges.csv": {
+      "bytes": 1254971,
+      "sha256": "855a1e04d43ca98b39b78e3ecc491ec45aeb6f29a1b3d4df327943368de6d818"
+    },
+    "data/processed/adjacency_list.json": {
+      "bytes": 230630,
+      "sha256": "7fde49e08d37a12735a94e016702102752448c670d7aaab05eca3dcc0602b3d6"
+    },
+    "data/processed/adjacency_matrix_min_minutes.csv": {
+      "bytes": 4763216,
+      "sha256": "a1a719217f2b2bb5944354968a0baf4b9450e767ec7191f112cbf85cfa87df47"
+    },
+    "data/processed/source_manifest.json": {
+      "bytes": 1627,
+      "sha256": "e12044e4a075d8faae6e3f9e2ac464fe67ec9936e64e8c474b7fee2150085008"
+    },
+    "data/processed/build_summary.json": {
+      "bytes": 4313,
+      "sha256": "05becfc482b043516f3950a2f02264d8a58e05b4311fbce2b55ca69f37c1eac2"
+    },
+    "data/processed/analysis_results.json": {
+      "bytes": 69375,
+      "sha256": "999f808eefffa8cb119a723a396c5dbd07bbf4ad01cd807a190714a6028959b5"
+    },
+    "README.md": {
+      "bytes": 5741,
+      "sha256": "728078e4580a7f8056ff5da030169d56b5636e1b591f1fa986c0996bd82ed583"
+    },
+    "app.py": {
+      "bytes": 9067,
+      "sha256": "cde16556a420a89f3e2bd1f466f4f743e1ca72807b724adaaeadd7ddf01bd7d7"
+    },
+    "src/transport_graph.py": {
+      "bytes": 8930,
+      "sha256": "99eb9c1cd6a6e2d09e9310f6bf746c46acc9a1c2b8f4cdf76201d720651f3481"
+    },
+    "src/build_dataset.py": {
+      "bytes": 14952,
+      "sha256": "f3649b0273cbe131da4e9cd88543418a8938d3849c028f743539ea2ef4a975e5"
+    },
+    "src/experiments.py": {
+      "bytes": 16830,
+      "sha256": "dc1367f1f86119404b989f5f6f4eb673295fd1e5e2c0928eafd26c91b0283887"
+    },
+    "tests/test_algorithms.py": {
+      "bytes": 6463,
+      "sha256": "1fa88bf11677570a42b9b0a3eb5560a3650c7967ac8d77a28429cb1e8a7f0c36"
+    },
+    "tests/TEST_RESULTS.txt": {
+      "bytes": 489,
+      "sha256": "1faf72d5c91f61d788f8e3cbdd0028db155be0d19205e07aa91bd20e023c4437"
+    },
+    "docs/PROOFS.md": {
+      "bytes": 4391,
+      "sha256": "117991dc45dc0f190a909fc78ceb9949e51e5ed5e5f589919f6a159e45885a98"
+    },
+    "report/FINAL_REPORT.pdf": {
+      "bytes": 23925,
+      "sha256": "42fcac177752e89775151749fcff7d5631446608878d8e1c1fd22c30af585812"
+    },
+    "VIDEO_WALKTHROUGH.md": {
+      "bytes": 1906,
+      "sha256": "a007c3fcba21a1383b4c2f380a52ced00f1a445872aeaa5120e7ab04b02654bd"
+    },
+    "CONTRIBUTIONS.md": {
+      "bytes": 2270,
+      "sha256": "2db039cf3dc01ea9b21bc2b7ac5e90b0e4a63061d8279718b2fa5304e4afa528"
+    },
+    "AI_USAGE.md": {
+      "bytes": 2236,
+      "sha256": "1ffc4eba09741b2f1cd1b0d823abd75b72d51c24745f1f5622ae65908b6ef7ed"
+    }
+  },
+  "tests": {
+    "command": "python -m pytest -q",
+    "result": "11 passed"
+  },
+  "notes": [
+    "Original GTFS ZIP retrieval timestamp is unknown; see source_manifest.json.",
+    "This graph does not infer cross-feed/intermodal transfer edges.",
+    "Edge weights are scheduled in-vehicle segment durations, not live observations.",
+    "Streamlit application runtime must be checked in the student's local environment after installing requirements."
+  ]
+}

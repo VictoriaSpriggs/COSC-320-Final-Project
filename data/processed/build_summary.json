@@ -1,0 +1,119 @@
+{
+  "study_area_bbox": {
+    "min_lat": 39.27,
+    "max_lat": 39.33,
+    "min_lon": -76.66,
+    "max_lon": -76.57
+  },
+  "service_date": "2026-12-03",
+  "vertex_count": 1087,
+  "directed_arc_record_count": 1980,
+  "physical_connection_count": 1296,
+  "unique_directed_endpoint_pairs": 1297,
+  "directed_simple_density": 0.0010987037498242243,
+  "adjacency_matrix_semantics": "minimum scheduled time among parallel mode/service records; INF means no observed directed arc",
+  "adjacency_matrix_cells": 1181569,
+  "adjacency_list_entry_count": 1980,
+  "weight_quality_by_mode": {
+    "LIGHT_RAIL": {
+      "edge_record_count": 21,
+      "minimum_scheduled_segment_min": 1.0,
+      "median_scheduled_segment_min": 2.0,
+      "maximum_scheduled_segment_min": 10.0,
+      "edge_records_under_0_5_min": 0,
+      "edge_records_under_1_min": 0
+    },
+    "LOCAL_BUS": {
+      "edge_record_count": 1943,
+      "minimum_scheduled_segment_min": 0.016667,
+      "median_scheduled_segment_min": 0.95,
+      "maximum_scheduled_segment_min": 29.0,
+      "edge_records_under_0_5_min": 211,
+      "edge_records_under_1_min": 1052
+    },
+    "MARC": {
+      "edge_record_count": 2,
+      "minimum_scheduled_segment_min": 8.0,
+      "median_scheduled_segment_min": 10.5,
+      "maximum_scheduled_segment_min": 13.0,
+      "edge_records_under_0_5_min": 0,
+      "edge_records_under_1_min": 0
+    },
+    "METRO": {
+      "edge_record_count": 14,
+      "minimum_scheduled_segment_min": 0.833333,
+      "median_scheduled_segment_min": 1.833333,
+      "maximum_scheduled_segment_min": 2.0,
+      "edge_records_under_0_5_min": 0,
+      "edge_records_under_1_min": 3
+    }
+  },
+  "adjacency_matrix_storage_complexity": "O(|V|^2) cells",
+  "adjacency_list_storage_complexity": "O(|V|+|A|)",
+  "modes": [
+    "LIGHT_RAIL",
+    "LOCAL_BUS",
+    "MARC",
+    "METRO"
+  ],
+  "meets_30_vertices": true,
+  "meets_50_physical_connections": true,
+  "meets_two_modes": true,
+  "source_feeds": {
+    "LOCAL_BUS": {
+      "url": "https://feeds.mta.maryland.gov/gtfs/local-bus",
+      "sha256": "249706d76e1e926a07905c7781226147c0b7950ff6812ad8d51187a5651bfb92"
+    },
+    "LIGHT_RAIL": {
+      "url": "https://feeds.mta.maryland.gov/gtfs/light-rail",
+      "sha256": "b5882b14720f5014009f9864882653220f9aba579d484941a13f2e33d07a08af"
+    },
+    "METRO": {
+      "url": "https://feeds.mta.maryland.gov/gtfs/metro",
+      "sha256": "2b460ffab52a6a5e8a185094a7eac877740e23495507c8c0034cbf9b0ba3b4fb"
+    },
+    "MARC": {
+      "url": "https://feeds.mta.maryland.gov/gtfs/marc",
+      "sha256": "abfef0a980903baf55fad38d90f73a52615050745f2be0ff6e7129df949651e5"
+    }
+  },
+  "feed_filter_statistics": {
+    "LOCAL_BUS": {
+      "stops_inside_study_bbox": 1065,
+      "active_service_ids": 1,
+      "active_trips": 6052,
+      "active_route_ids": 66,
+      "source_stop_time_rows_for_active_trips": 293481
+    },
+    "LIGHT_RAIL": {
+      "stops_inside_study_bbox": 51,
+      "active_service_ids": 1,
+      "active_trips": 304,
+      "active_route_ids": 1,
+      "source_stop_time_rows_for_active_trips": 6585
+    },
+    "METRO": {
+      "stops_inside_study_bbox": 160,
+      "active_service_ids": 1,
+      "active_trips": 247,
+      "active_route_ids": 1,
+      "source_stop_time_rows_for_active_trips": 3303
+    },
+    "MARC": {
+      "stops_inside_study_bbox": 5,
+      "active_service_ids": 4,
+      "active_trips": 96,
+      "active_route_ids": 3,
+      "source_stop_time_rows_for_active_trips": 894
+    }
+  },
+  "limitations": [
+    "Scheduled in-vehicle segment times are not door-to-door journey times.",
+    "Waiting and transfer penalties are not included in edge weights.",
+    "Only consecutive stops in trips active on the selected service date are used; edge records are kept separate by route_id so transfer-constrained routing can track route changes.",
+    "Stops outside the stated bounding rectangle are excluded.",
+    "Original GTFS download timestamps are not embedded in the supplied ZIPs; the student upload date is recorded separately and is not represented as the feed retrieval date.",
+    "Separate feed stop IDs are not assumed to be the same physical stop; no cross-feed transfer edges are inferred.",
+    "A physical connection is conservatively counted once per unordered endpoint pair across modes and route services."
+  ]
+}

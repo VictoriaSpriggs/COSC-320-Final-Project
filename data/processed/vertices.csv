@@ -1,0 +1,1088 @@
+stop_id,source_stop_id,stop_name,location_type,vertex_type,stop_lat,stop_lon,mode,source_feed
+LIGHT_RAIL:7639,7639,Hamburg Street (Northbound),0,stop,39.279297,-76.619682,LIGHT_RAIL,https://feeds.mta.maryland.gov/gtfs/light-rail
+LIGHT_RAIL:7640,7640,Camden Station / Camden Yards (Northbound),0,stop,39.283703,-76.619408,LIGHT_RAIL,https://feeds.mta.maryland.gov/gtfs/light-rail
+LIGHT_RAIL:7641,7641,Convention Center (Northbound),0,stop,39.28616,-76.619354,LIGHT_RAIL,https://feeds.mta.maryland.gov/gtfs/light-rail
+LIGHT_RAIL:7642,7642,Baltimore Arena (University Center) (Northbound),0,stop,39.289085,-76.619431,LIGHT_RAIL,https://feeds.mta.maryland.gov/gtfs/light-rail
+LIGHT_RAIL:7643,7643,Lexington Market (Northbound),0,stop,39.292568,-76.619576,LIGHT_RAIL,https://feeds.mta.maryland.gov/gtfs/light-rail
+LIGHT_RAIL:7644,7644,Mt. Vernon (Centre Street) (Northbound),0,stop,39.297176,-76.619934,LIGHT_RAIL,https://feeds.mta.maryland.gov/gtfs/light-rail
+LIGHT_RAIL:7645,7645,Cultural Center / State Center (Northbound),0,stop,39.304092,-76.620445,LIGHT_RAIL,https://feeds.mta.maryland.gov/gtfs/light-rail
+LIGHT_RAIL:7646,7646,Mt. Royal / MICA (Northbound),0,stop,39.307747,-76.619858,LIGHT_RAIL,https://feeds.mta.maryland.gov/gtfs/light-rail
+LIGHT_RAIL:7647,7647,Penn Station (Northbound),0,stop,39.307791,-76.616141,LIGHT_RAIL,https://feeds.mta.maryland.gov/gtfs/light-rail
+LIGHT_RAIL:7648,7648,North Avenue (Northbound),0,stop,39.312244,-76.622726,LIGHT_RAIL,https://feeds.mta.maryland.gov/gtfs/light-rail
+LIGHT_RAIL:7649,7649,MTA Light Rail Division,0,stop,39.315395,-76.625885,LIGHT_RAIL,https://feeds.mta.maryland.gov/gtfs/light-rail
+LIGHT_RAIL:7676,7676,North Avenue (Southbound),0,stop,39.311523,-76.622437,LIGHT_RAIL,https://feeds.mta.maryland.gov/gtfs/light-rail
+LIGHT_RAIL:7677,7677,Penn Station (Southbound),0,stop,39.307805,-76.61611,LIGHT_RAIL,https://feeds.mta.maryland.gov/gtfs/light-rail
+LIGHT_RAIL:7678,7678,Mt. Royal / MICA (Southbound),0,stop,39.307034,-76.619911,LIGHT_RAIL,https://feeds.mta.maryland.gov/gtfs/light-rail
+LIGHT_RAIL:7679,7679,Cultural Center / State Center (Southbound),0,stop,39.303329,-76.620453,LIGHT_RAIL,https://feeds.mta.maryland.gov/gtfs/light-rail
+LIGHT_RAIL:7680,7680,Mt. Vernon (Centre Street) (Southbound),0,stop,39.296509,-76.619995,LIGHT_RAIL,https://feeds.mta.maryland.gov/gtfs/light-rail
+LIGHT_RAIL:7681,7681,Lexington Market (Southbound),0,stop,39.291866,-76.619667,LIGHT_RAIL,https://feeds.mta.maryland.gov/gtfs/light-rail
+LIGHT_RAIL:7682,7682,Baltimore Arena (University Center) (Southbound),0,stop,39.288425,-76.619492,LIGHT_RAIL,https://feeds.mta.maryland.gov/gtfs/light-rail
+LIGHT_RAIL:7683,7683,Convention Center (Southbound),0,stop,39.285427,-76.619423,LIGHT_RAIL,https://feeds.mta.maryland.gov/gtfs/light-rail
+LIGHT_RAIL:7684,7684,Camden Station / Camden Yards (Southbound),0,stop,39.282791,-76.619484,LIGHT_RAIL,https://feeds.mta.maryland.gov/gtfs/light-rail
+LIGHT_RAIL:7685,7685,Hamburg Street (Southbound),0,stop,39.278622,-76.62014,LIGHT_RAIL,https://feeds.mta.maryland.gov/gtfs/light-rail
+LOCAL_BUS:1002,1002,MADISON ST & AISQUITH ST wb,0,stop,39.299208,-76.601637,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10024,10024,RIGGS & CALHOUN eb,0,stop,39.301095,-76.640279,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10028,10028,PARK HEIGHTS AVE & DRUID PARK DR fs nb,0,stop,39.326073,-76.657488,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1003,1003,ENSOR ST & MONUMENT ST sb,0,stop,39.298101,-76.604273,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1004,1004,HILLEN ST & COLVIN ST sb,0,stop,39.295974,-76.606864,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1006,1006,HILLEN ST & HIGH ST sb,0,stop,39.295009,-76.6082,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1009,1009,FAYETTE ST & CALVERT ST wb,0,stop,39.290479,-76.612064,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1013,1013,EUTAW ST & SARATOGA ST fs nb,0,stop,39.293244,-76.621085,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1014,1014,EUTAW ST & MULBERRY ST fs nb,0,stop,39.294172,-76.62113,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1017,1017,EUTAW ST & CENTRE ST nb,0,stop,39.296439,-76.621269,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1021,1021,MCCULLOH ST & PRESTON ST nb,0,stop,39.300138,-76.624652,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10251,10251,HARFORD RD & CLIFTVIEW AVE sb,0,stop,39.315924,-76.596325,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10315,10315,GILMOR ST & LOMBARD ST fs nb,0,stop,39.286512,-76.642188,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10325,10325,WARWICK AVE & GWYNNS FALLS PKWY fs,0,stop,39.315375,-76.656442,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:104,104,Fort Ave & Woodall St,0,stop,39.27082,-76.598674,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1040,1040,NORTH AVE & LINDEN AVE eb,0,stop,39.310334,-76.632272,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10403,10403,BALTIMORE ST & FRANKLINTOWN RD eb,0,stop,39.287568,-76.659168,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10431,10431,BOSTON ST & MONTFORD AVE eb,0,stop,39.282126,-76.583058,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10432,10432,BOSTON ST & O'DONNELL ST eb,0,stop,39.279616,-76.578831,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10433,10433,BOSTON ST & KENWOOD AVE eb,0,stop,39.278382,-76.576519,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10434,10434,BOSTON ST & ELLWOOD AVE eb,0,stop,39.277391,-76.571988,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10439,10439,EAST ST & LOMBARD ST nb,0,stop,39.291103,-76.571721,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10446,10446,BOSTON ST & ELLWOOD AVE wb,0,stop,39.277651,-76.572193,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10447,10447,BOSTON ST & KENWOOD AVE wb,0,stop,39.278595,-76.576478,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10448,10448,BOSTON ST & O'DONNELLST wb,0,stop,39.279602,-76.578279,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1046,1046,WHITELOCK ST & PARK AVE fs wb,0,stop,39.314729,-76.630372,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10463,10463,BELAIR RD & CLIFTMONT AVE opp sb,0,stop,39.319896,-76.575811,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10467,10467,EDMONDSON AVE & CAREY ST wb,0,stop,39.295521,-76.638138,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10477,10477,PENNSYLVANIA AVE & MOSHER ST sb,0,stop,39.302006,-76.632858,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1048,1048,WHITELOCK ST & CALLOW AVE fs wb,0,stop,39.314499,-76.631803,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:105,105,Fort Ave & Lawrence St,0,stop,39.271665,-76.601123,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10508,10508,REMINGTON AVE & 29TH ST nb,0,stop,39.322037,-76.621918,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1051,1051,WHITELOCK ST & BROOKFIELD AVE wb,0,stop,39.314478,-76.633559,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10510,10510,REMINGTON AVE & 31ST ST fs nb,0,stop,39.324224,-76.623701,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10511,10511,REMINGTON AVE & WYMAN PARK DR nb,0,stop,39.325595,-76.624721,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10512,10512,33RD ST & KESWICK RD wb,0,stop,39.327204,-76.627482,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10513,10513,33RD ST & CHESTNUT AVE wb,0,stop,39.327116,-76.628934,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1052,1052,WHITELOCK ST & EUTAW PL wb,0,stop,39.313473,-76.636343,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1053,1053,CLOVERDALE RD & MADISON AVE wb,0,stop,39.315306,-76.64014,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10533,10533,GREENE ST & SARATOGA ST sb,0,stop,39.293031,-76.624002,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10534,10534,Baltimore St & President St,0,stop,39.289975,-76.605435,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10544,10544,FRANKLIN ST & PULASKI ns wb,0,stop,39.293763,-76.650198,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10545,10545,PACA ST & SARATOGA ST fs nb,0,stop,39.293061,-76.622391,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10548,10548,CAROLINE ST & FAYETTE ST sb,0,stop,39.293404,-76.597381,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10550,10550,CAROLINE ST & FAYETTE ST fs nb,0,stop,39.293536,-76.597179,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10567,10567,FAYETTE ST PLAZA wb,0,stop,39.290515,-76.616287,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10571,10571,WASHINGTON ST & FAYETTE ST nb,0,stop,39.294017,-76.589202,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10573,10573,WASHINGTON ST & ASHLAND AVE nb,0,stop,39.300381,-76.589617,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10577,10577,WOLFE ST & FAYETTE ST sb,0,stop,39.293888,-76.59068,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10579,10579,LINWOOD AVE & FAYETTE ST sb,0,stop,39.294767,-76.576454,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1058,1058,REISTERSTOWN RD & GWYNNS FALLS PKWY fs nb,0,stop,39.317148,-76.650874,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1064,1064,PARK HEIGHTS AVE & HILLDALE AVE fs nb,0,stop,39.32863,-76.658166,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10674,10674,MULBERRY ST & MONROE ST eb,0,stop,39.292853,-76.647343,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10675,10675,FRANKLIN ST & FULTON AVE wb,0,stop,39.293971,-76.645233,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10698,10698,GREENMOUNT AVE & 25TH ST sb,0,stop,39.318284,-76.609518,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10700,10700,GREENMOUNT AVE & MADISON ST sb,0,stop,39.299395,-76.606798,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10704,10704,GREENMOUNT AVE & 25TH ST nb,0,stop,39.317747,-76.609377,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10736,10736,MADISON AVE & EDISON HWY wb,0,stop,39.300046,-76.571368,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10738,10738,EDISON HWY & EAST NORTH,0,stop,39.313115,-76.572884,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10739,10739,EDISON HWY & ELMORA AVE nb,0,stop,39.31583,-76.573086,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10740,10740,EDISON HWY & ELMLEY AVE nb,0,stop,39.316959,-76.572706,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10751,10751,DRUID PARK DR & REISTERSTOWN RD fs eb,0,stop,39.325645,-76.657192,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:108,108,Fort Ave & Jackson St,0,stop,39.273051,-76.605022,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10808,10808,BENTALOU ST & PRESSTMAN ST nb,0,stop,39.305012,-76.653882,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10818,10818,ENSOR ST & MONUMENT ST fs nb,0,stop,39.298386,-76.603826,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10867,10867,FRANKLIN & ARLINGTON AVE wb,0,stop,39.294375,-76.635322,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10868,10868,FRANKLIN ST & CAREY ST wb,0,stop,39.294265,-76.637998,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10869,10869,FRANKLIN ST & CALHOUN ST wb,0,stop,39.294171,-76.64022,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10887,10887,LIGHT ST & CROSS ST sb,0,stop,39.277244,-76.612453,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10888,10888,MONROE ST & WASHINGTON BLVD sb,0,stop,39.275753,-76.642809,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10897,10897,HAINES ST & WARNER ST eb,0,stop,39.272182,-76.628467,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10899,10899,FAYETTE ST & LINWOOD AVE eb,0,stop,39.294562,-76.576506,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10918,10918,ERDMAN AVE & PARKLAWN AVE wb,0,stop,39.323386,-76.576427,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10919,10919,ERDMAN AVE & CROSSLAND AVE wb,0,stop,39.324888,-76.578727,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10966,10966,LIGHT ST & LEE ST fs sb,0,stop,39.281947,-76.613219,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10985,10985,MADISON ST & ELLWOOD AVE wb,0,stop,39.300304,-76.573802,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10986,10986,MADISON ST & LAKEWOOD AVE wb,0,stop,39.300092,-76.57921,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10988,10988,MADISON ST & MILTON AVE wb,0,stop,39.29998,-76.582055,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10994,10994,GILMOR ST & PRATT ST sb,0,stop,39.285632,-76.642305,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10996,10996,WILKENS AVE & GILMOR ST fs wb,0,stop,39.28337,-76.643025,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10998,10998,WILKENS AVE & MONROE ST wb,0,stop,39.282335,-76.646235,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:10999,10999,WILKENS AVE & PAYSON ST wb,0,stop,39.281898,-76.647533,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:110,110,Fort Ave & Riverside Ave,0,stop,39.272943,-76.608225,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:11000,11000,WILKENS AVE & PULASKI ST wb,0,stop,39.281473,-76.64877,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:11002,11002,WILKENS AVE & CATHERINE ST wb,0,stop,39.279919,-76.6534,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:11003,11003,WILKENS AVE & MILLINGTON AVE wb,0,stop,39.279101,-76.655894,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:11005,11005,WILKENS AVE & BRUNSWICK ST wb,0,stop,39.278184,-76.658577,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:11104,11104,WILKENS AVE & BRUNSWICK ST eb,0,stop,39.277892,-76.658791,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:11106,11106,WILKENS AVE & MILLINGTON AVE eb,0,stop,39.279063,-76.655288,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:11107,11107,WILKENS AVE & CATHERINE ST eb,0,stop,39.279628,-76.653619,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:11110,11110,WILKENS AVE & PULASKI ST eb,0,stop,39.281049,-76.649293,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:11114,11114,GILMOR ST & McHENRY ST nb,0,stop,39.284178,-76.642025,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:11115,11115,PRATT ST & STRICKER ST eb,0,stop,39.28536,-76.640928,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:11117,11117,Pratt St & Arlington Ave,0,stop,39.285635,-76.635269,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:11119,11119,Pratt St & Poppleton St,0,stop,39.285809,-76.631667,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:11121,11121,Pratt St & MLK Blvd,0,stop,39.28598,-76.628176,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:11123,11123,Pratt St & Greene St,0,stop,39.286106,-76.623708,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:11127,11127,MONUMENT ST & GREENMOUNT AVE eb,0,stop,39.297849,-76.605992,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:11128,11128,MONUMENT ST & ENSOR ST eb,0,stop,39.297902,-76.604677,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:11133,11133,MONUMENT ST & LINWOOD AVE eb,0,stop,39.298994,-76.577046,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:11138,11138,MONUMENT ST & BOULDIN ST eb,0,stop,39.299232,-76.571125,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:11180,11180,Calhoun St & Edmondson Ave,0,stop,39.295693,-76.640021,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:112,112,Fort Ave & Light St,0,stop,39.272799,-76.611479,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:113,113,Fort Ave & Charles St,0,stop,39.27271,-76.613936,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:11337,11337,MLK BLVD & LOMBARD ST fs sb,0,stop,39.286811,-76.628306,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:11355,11355,SARATOGA ST & SCHROEDER ST eb,0,stop,39.29239,-76.634273,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:11356,11356,SARATOGA ST & FREMONT ST eb,0,stop,39.292531,-76.630482,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:114,114,Charles St & Ostend St,0,stop,39.27465,-76.614134,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:11408,11408,PRESIDENT ST & EASTERN AVE sb,0,stop,39.285332,-76.603207,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:11409,11409,FLEET ST & CAROLINE ST eb,0,stop,39.284365,-76.59629,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:11411,11411,FLEET ST & EXETER ST eb,0,stop,39.284171,-76.600524,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:11414,11414,BOSTON ST & ALICEANNA ST eb,0,stop,39.284027,-76.586111,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:11415,11415,FLEET ST & CHESTER ST fs wb,0,stop,39.284923,-76.587498,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:11418,11418,FLEET ST & WOLFE ST eb,0,stop,39.284643,-76.589771,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:11420,11420,President St & Fawn St,0,stop,39.285678,-76.602984,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:11472,11472,CENTRE ST & GUILFORD AVE eb,0,stop,39.296402,-76.612055,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:11511,11511,PRESTON ST & MARYLAND AVE wb,0,stop,39.304535,-76.617309,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:116,116,Charles St & Cross St,0,stop,39.276677,-76.614251,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:117,117,Charles St & Henrietta St,0,stop,39.278852,-76.614394,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:11837,11837,BIDDLE ST & MARYLAND AVE eb,0,stop,39.303316,-76.617545,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:119,119,Charles St & Lee St,0,stop,39.281921,-76.61464,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:120,120,Charles St & Conway St,0,stop,39.284007,-76.614593,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12064,12064,RUSSELL ST & HAMBURG ST fs nb,0,stop,39.280345,-76.62335,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12085,12085,ERDMAN AVE & EDISON HWY sb,0,stop,39.319801,-76.571341,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:121,121,Charles St & Pratt St,0,stop,39.286336,-76.614796,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12169,12169,NORTH AVE & THOMAS AVE eb,0,stop,39.309277,-76.658123,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12177,12177,MONUMENT ST & WOLFE ST eb,0,stop,39.298451,-76.591114,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12180,12180,Riggs Ave & Carey St,0,stop,39.301221,-76.639189,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:122,122,Charles St & Lombard St,0,stop,39.287551,-76.614881,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12207,12207,GREENMOUNT AVE & EAGER ST nb,0,stop,39.301127,-76.607129,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12220,12220,Eastern Ave & Patterson Park Ave,0,stop,39.285888,-76.584456,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12221,12221,Eastern Ave & Linwood Ave,0,stop,39.286202,-76.575984,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12222,12222,Eastern Ave & East Ave,0,stop,39.286381,-76.571665,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12237,12237,Eastern Ave & Chester St,0,stop,39.28592,-76.587323,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12273,12273,BALTIMORE ST & FULTON AVE wb,0,stop,39.288316,-76.644886,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12286,12286,AISQUITH ST & BIDDLE ST,0,stop,39.304184,-76.602276,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12295,12295,CHARLES ST & 33RD ST fs nb,0,stop,39.328287,-76.617578,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12301,12301,NORTH AVE & SAINT PAUL ST eb,0,stop,39.310997,-76.615111,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12302,12302,NORTH AVE & HOWARD ST fs eb,0,stop,39.310872,-76.618377,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12303,12303,WOLFE ST & LAFAYETTE AVE sb,0,stop,39.3109,-76.59174,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12308,12308,BOSTON ST & MONTFORD AVE wb,0,stop,39.28231,-76.582937,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12309,12309,BOSTON ST & THE CAN COwb,0,stop,39.280826,-76.58051,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1231,1231,REISTERSTOWN RD & HILLDALE AVE sb,0,stop,39.327691,-76.65941,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12310,12310,WASHINGTON ST & MONUMENT ST nb,0,stop,39.298438,-76.589484,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12320,12320,BALTIMORE ST & ARLINGTON AVE wb,0,stop,39.288761,-76.634963,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12332,12332,GUILFORD AVE & NORTH AVE fs sb,0,stop,39.311103,-76.612481,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12357,12357,FALLSWAY & GAY ST fs nb,0,stop,39.293208,-76.608967,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1237,1237,PENNSYLVANIA AVE & NORTH AVE sb,0,stop,39.310335,-76.642957,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12377,12377,FLEET ST & ALBEMARLE ST wb,0,stop,39.284311,-76.601341,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12397,12397,GREENE ST & PRATT ST sb,0,stop,39.285848,-76.623601,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12405,12405,BALTIMORE ST & ELLWOOD ST wb,0,stop,39.292422,-76.573155,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1244,1244,PENNSYLVANIA AVE & PRESSTMAN ST sb,0,stop,39.305917,-76.637635,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1245,1245,PENNSYLVANIA AVE & LAURENS ST fs sb,0,stop,39.304038,-76.635359,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1247,1247,PENNSYLVANIA AVE & MOSHER ST nb,0,stop,39.301805,-76.632384,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:125,125,Fayette St & Howard St,0,stop,39.290545,-76.619247,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1250,1250,PENNSYLVANIA & HOFFMAN opp sb,0,stop,39.298638,-76.628584,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12501,12501,NORTH AVE & HARFORD RD wb,0,stop,39.312038,-76.599013,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12503,12503,WILKENS AVE & FULTON AVE wb,0,stop,39.282862,-76.644592,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12504,12504,WILKENS AVE & FULTON AVE eb,0,stop,39.282672,-76.644509,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1251,1251,PENNSYLVANIA & PRESTON sb,0,stop,39.297911,-76.627677,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1252,1252,PENNSYLVANIA & MLK BLVD sb,0,stop,39.296789,-76.626282,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1253,1253,PENNSYLVANIA & SAINT MARY,0,stop,39.295671,-76.625039,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12557,12557,NORTH AVE & HOWARD ST wb,0,stop,39.311167,-76.619163,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1256,1256,GREENE & MULBERRY sb,0,stop,39.293945,-76.623988,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12570,12570,SARATOGA ST & MLK BLVD eb,0,stop,39.292625,-76.628409,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12571,12571,SARATOGA ST & SAINT PAUL PL eb,0,stop,39.292289,-76.614255,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12576,12576,MARYLAND AVE & 29TH ST fs sb,0,stop,39.322949,-76.618774,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12579,12579,FAIT ST & LINWOOD AVE eb,0,stop,39.283138,-76.575698,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1258,1258,GREENE ST & LEXINGTON ST fs sb,0,stop,39.292968,-76.623992,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1259,1259,GREENE ST & FAYETTE ST sb,0,stop,39.290394,-76.623813,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12592,12592,RUSSELL ST & LEE ST sb,0,stop,39.281536,-76.6234,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:126,126,Fayette St & Eutaw St,0,stop,39.290479,-76.620764,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1260,1260,GREENE & BALTIMORE sb,0,stop,39.289612,-76.623778,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1261,1261,GREENE ST & LOMBARD ST ns sb,0,stop,39.287024,-76.623649,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12623,12623,MULBERRY & ARLINGTON fs eb,0,stop,39.293263,-76.635088,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12624,12624,Baltimore St & Exeter St,0,stop,39.290343,-76.603267,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12634,12634,REISTERSTOWN RD & CHOWAN AVE sb,0,stop,39.323553,-76.656438,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1265,1265,Pratt St & Howard St,0,stop,39.286194,-76.619562,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12651,12651,EUTAW ST & MLK BLVD nb,0,stop,39.299926,-76.621484,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1266,1266,Pratt St & Sharp St,0,stop,39.286356,-76.616806,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1267,1267,Pratt St & Light St,0,stop,39.286447,-76.614044,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12670,12670,Pratt St & Parkin St,0,stop,39.285884,-76.630048,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12671,12671,RUSSELL ST & BUSH ST sb,0,stop,39.272878,-76.629637,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1268,1268,Pratt St & Calvert St,0,stop,39.286503,-76.612475,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12691,12691,ERDMAN AVE & ANNETTA AVE wb opp,0,stop,39.320816,-76.572205,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12693,12693,EUTAW PL & BROOKS LA,0,stop,39.314881,-76.638162,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:127,127,Fayette St & Paca St,0,stop,39.29046,-76.622005,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1270,1270,Pratt St & Gay St,0,stop,39.286624,-76.608375,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1271,1271,Pratt St & Market Pl,0,stop,39.286701,-76.606248,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12711,12711,HOMEWOOD AVE & NORTH AVE ns sb,0,stop,39.311686,-76.607195,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12713,12713,NORTH AVE & THOMAS AVE fs wb,0,stop,39.309502,-76.658325,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12714,12714,MARYLAND AVE & LANVALE & FALLS fs,0,stop,39.30879,-76.617876,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1272,1272,PRATT & ALBEMARLE eb,0,stop,39.287287,-76.603085,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:12728,12728,LIGHT ST & HEATH ST fs nb,0,stop,39.270696,-76.611361,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1276,1276,PRATT ST & LLOYD fs eb,0,stop,39.288291,-76.600423,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1277,1277,PRATT ST & CAROLINE ST eb,0,stop,39.289047,-76.59719,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1278,1278,PRATT ST & BROADWAY eb,0,stop,39.289173,-76.593975,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:128,128,Fayette St & Greene St,0,stop,39.29032,-76.624263,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1280,1280,PRATT ST & WOLFE ST eb,0,stop,39.289319,-76.590445,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1281,1281,PRATT ST & WASHINGTON ST eb,0,stop,39.28934,-76.589161,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1282,1282,PRATT ST & CHESTER ST eb,0,stop,39.289406,-76.58742,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1284,1284,PRATT ST & PATTERSON PARK AVE eb,0,stop,39.289545,-76.584748,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1287,1287,PATTERSON PARK & EASTERN fs sb,0,stop,39.285806,-76.584392,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1289,1289,ESSEX & MONTFORD eb,0,stop,39.283113,-76.582765,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1291,1291,FAIT & LUZERNE eb,0,stop,39.282999,-76.579876,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1292,1292,FAIT & LAKEWOOD eb,0,stop,39.283036,-76.578436,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1295,1295,HUDSON & POTOMAC eb,0,stop,39.282184,-76.57415,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1297,1297,HUDSON & EAST eb,0,stop,39.282293,-76.571396,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:130,130,Fayette St & Fremont Ave,0,stop,39.290135,-76.62916,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:131,131,Fayette St & Poppleton St,0,stop,39.290031,-76.631905,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1311,1311,HUDSON & EAST wb,0,stop,39.282474,-76.571093,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1313,1313,HUDSON & POTOMAC wb,0,stop,39.282263,-76.574044,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1315,1315,HUDSON & KENWOOD wb,0,stop,39.282154,-76.576888,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1316,1316,FAIT & KENWOOD fs wb,0,stop,39.283146,-76.577277,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1317,1317,FAIT & LUZERNE wb,0,stop,39.283079,-76.57977,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1319,1319,FAIT & MONTFORD wb,0,stop,39.282951,-76.582626,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:132,132,Fayette St & Schroeder St,0,stop,39.289976,-76.633462,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1322,1322,PATTERSON PARK & EASTERN nb,0,stop,39.28583,-76.5842,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1325,1325,PATTERSON PARK AVE & PRATT ST nb,0,stop,39.289399,-76.584445,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1326,1326,LOMBARD ST & COLLINGTON AVE wb,0,stop,39.290759,-76.58601,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1328,1328,Lombard St & Washington St,0,stop,39.290649,-76.588906,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1329,1329,LOMBARD ST & WOLFE ST wb,0,stop,39.290576,-76.590587,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1331,1331,LOMBARD ST & BROADWAY fs wb,0,stop,39.290427,-76.594159,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1332,1332,LOMBARD ST & CAROLINE ST fs wb,0,stop,39.290323,-76.597443,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1333,1333,LOMBARD ST & CENTRAL AVE wb,0,stop,39.290255,-76.599265,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13340,13340,BROADWAY & ASHLAND sb,0,stop,39.300812,-76.594569,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1335,1335,LOMBARD ST & ALBEMARLE ST wb,0,stop,39.288882,-76.603602,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1336,1336,Lombard St & Market Pl,0,stop,39.287992,-76.60743,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1337,1337,Lombard St & Commerce St,0,stop,39.287903,-76.609942,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1338,1338,Lombard St & Calvert St,0,stop,39.287923,-76.611768,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1339,1339,Lombard St & Light St,0,stop,39.28788,-76.613375,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1341,1341,Lombard St & Hopkins Pl,0,stop,39.287772,-76.617451,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1342,1342,Lombard St & Howard St,0,stop,39.287717,-76.618978,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1343,1343,Lombard St & Eutaw St,0,stop,39.287578,-76.621163,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1344,1344,PACA ST & BALTIMORE nb,0,stop,39.289143,-76.622155,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1345,1345,PACA ST & FAYETTE ST fs nb,0,stop,39.290535,-76.622242,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1351,1351,PENNSYLVANIA AVE & MLK BLVD fs nb,0,stop,39.296958,-76.626351,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1352,1352,PENNSYLVANIA AVE & HOFFMAN mb nb,0,stop,39.298951,-76.628827,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13521,13521,MONDAWMIN METRO STATION BAY 1,0,stop,39.3181,-76.652913,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13522,13522,Mondawmin Metro Station (Bus Bay 2),0,stop,39.317897,-76.652889,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13523,13523,MONDAWMIN METRO STATION BAY 3,0,stop,39.318167,-76.653472,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13524,13524,MONDAWMIN METRO STATION BAY 4,0,stop,39.31788,-76.652446,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13526,13526,MONDAWMIN METRO STATION BAY 6,0,stop,39.317777,-76.652235,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13527,13527,MONDAWMIN METRO STATION BAY 7,0,stop,39.317732,-76.652594,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13528,13528,Mondawmin Metro Station (Bus Bay 8),0,stop,39.317836,-76.652812,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13529,13529,MONDAWMIN METRO STATION BAY 9,0,stop,39.318036,-76.653213,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1357,1357,PENNSYLVANIA AVE& LAURENS ST nb,0,stop,39.304149,-76.635285,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13589,13589,MCELDERRY ST & GLOVER ST wb,0,stop,39.297781,-76.57979,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1359,1359,PENNSYLVANIA AVE & PRESSTMAN ST nb,0,stop,39.305683,-76.637146,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:136,136,Carey St & Mulberry St,0,stop,39.292984,-76.638307,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13615,13615,2419 LAKEVIEW AVE nb,0,stop,39.315251,-76.632525,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13624,13624,HILLEN ST & THE FALLSWAY sb,0,stop,39.294065,-76.609725,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1365,1365,PENNSYLVANIA AVE & NORTH AVE nb,0,stop,39.309852,-76.642136,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1366,1366,PENNSYLVANIA AVE & RETREAT ST nb,0,stop,39.31108,-76.643577,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1367,1367,PENNSYLVANIA AVE& CLIFTON AVE nb,0,stop,39.312326,-76.645063,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13686,13686,HAINES ST & WARNER ST wb,0,stop,39.27253,-76.62872,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1369,1369,PENNSYLVANIA AVE & CLIFTON AVE,0,stop,39.312737,-76.645569,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13699,13699,BUSH ST & RUSSELL ST eb,0,stop,39.272634,-76.630487,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:137,137,Carey St & Franklin St,0,stop,39.294051,-76.63834,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13702,13702,WICOMICO ST & MONROE ST nb,0,stop,39.272601,-76.637803,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13718,13718,ERDMAN AVE & EDISON HWY eb,0,stop,39.320333,-76.571853,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1372,1372,REISTERSTOWN RD & PARK HEIGHTS AVE fs nb,0,stop,39.326173,-76.658116,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13722,13722,CHARLES ST & CAMDEN,0,stop,39.285744,-76.614777,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13723,13723,HOPKINS PL & PRATT ST,0,stop,39.286555,-76.617701,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13735,13735,MLK BLVD & FAYETTE ST nb,0,stop,39.290356,-76.627339,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13748,13748,GAY ST & MONTFORD AVE nb,0,stop,39.311879,-76.584739,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13751,13751,BRADDISH AVE & MOSHER ST nb,0,stop,39.299193,-76.659933,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13767,13767,WICOMICO ST & BUSH ST nb,0,stop,39.275398,-76.634247,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13768,13768,WICOMICO ST & BUSH ST sb,0,stop,39.27566,-76.634123,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13794,13794,SCHROEDER ST & FAYETTE ST fs sb,0,stop,39.289864,-76.633852,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13795,13795,SCHROEDER ST & SARATOGA ST nb,0,stop,39.292411,-76.633967,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13797,13797,BROADWAY & MONUMENT ST nb,0,stop,39.298251,-76.594089,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13798,13798,BROADWAY & MADISON ST fs nb,0,stop,39.299508,-76.594177,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:138,138,Carey St & Edmondson Ave,0,stop,39.295252,-76.638429,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13800,13800,BROADWAY & FAYETTE fs nb,0,stop,39.294191,-76.59381,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13803,13803,BROADWAY & FAYETTE ST sb,0,stop,39.294171,-76.594182,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13805,13805,Eastern Ave & Caroline St,0,stop,39.285407,-76.596674,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13809,13809,FULTON AVE & EDMONDSON AVE fs nb,0,stop,39.295285,-76.645489,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13810,13810,FULTON AVE & LAFAYETTE AVE nb,0,stop,39.298714,-76.645627,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13811,13811,FORREST ST & GREENMOUNT AVE fs sb,0,stop,39.297337,-76.606148,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13814,13814,EASTERN AVE & PRESIDENT ST fs eb,0,stop,39.28514,-76.602312,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13815,13815,Eastern Ave & Caroline St,0,stop,39.285459,-76.596833,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13819,13819,MADISON ST & GUILFORD AVE wb,0,stop,39.298794,-76.61144,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13822,13822,MADISON ST & EUTAW ST wb,0,stop,39.29842,-76.621312,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13823,13823,LAFAYETTE AVE & FULTON AVE wb,0,stop,39.298836,-76.645645,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13824,13824,MONROE ST & EDMONDSON AVE sb,0,stop,39.295201,-76.647354,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13825,13825,CENTRE ST & EUTAW ST eb,0,stop,39.296627,-76.621473,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13826,13826,CENTRE ST & HOWARD ST eb,0,stop,39.29622,-76.619973,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13827,13827,CENTRE ST & CHARLES ST eb ns,0,stop,39.296304,-76.615806,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13828,13828,CENTRE ST & ST PAUL ST fs eb,0,stop,39.296376,-76.613894,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13833,13833,LIBERTY HEIGHTS AVE & REISTERSTOWN RD fs wb,0,stop,39.318711,-76.653418,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13834,13834,PRESTON ST & GUILFORD ST ns wb,0,stop,39.304738,-76.611711,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13839,13839,25TH ST & HARFORD RD wb fs,0,stop,39.316757,-76.595775,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13840,13840,25TH ST & AISQUITH ST wb ns,0,stop,39.317308,-76.597994,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13841,13841,25TH ST & KIRK AVE wb ns,0,stop,39.318212,-76.601986,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13843,13843,25TH ST & HOMEWOOD AVE opp wb,0,stop,39.318339,-76.60491,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13844,13844,25TH ST & GREENMOUNT AVE wb fs,0,stop,39.318139,-76.609579,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13846,13846,25TH ST & CHARLES ST wb fs,0,stop,39.317886,-76.617073,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13847,13847,25TH ST & MARYLAND AVE wb fs,0,stop,39.317818,-76.618448,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13850,13850,25TH ST & CHARLES ST eb fs,0,stop,39.31784,-76.617162,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13851,13851,25TH ST & ST PAUL ST eb ns,0,stop,39.317863,-76.615459,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13852,13852,25TH ST & GREENMOUNT AVE eb fs,0,stop,39.31802,-76.609617,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13853,13853,25TH ST & HOMEWOOD AVE eb ns,0,stop,39.31826,-76.605037,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13854,13854,25TH ST & KIRK AVE eb ns,0,stop,39.31821,-76.60214,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13855,13855,25TH ST & ROBB ST eb ns,0,stop,39.317509,-76.599115,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:13949,13949,KEY HWY & MCHENRY ROW ns nb,0,stop,39.270525,-76.599898,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:140,140,Carey St & Lanvale St,0,stop,39.297576,-76.638559,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14028,14028,N BROADWAY SB & MONUMENT STns,0,stop,39.298458,-76.59448,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14037,14037,HARFORD AVE & NORTH AVE nb ns,0,stop,39.311638,-76.599373,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14070,14070,KEY HWY & BOYLE ST opp fs wb,0,stop,39.273452,-76.601865,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14071,14071,KEY HWY & HARBORVIEW wb fs,0,stop,39.274857,-76.604495,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14072,14072,KEY HWY & PIERSIDE DR wb fs,0,stop,39.277551,-76.606243,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14073,14073,KEY HWY & BATTERY AVE wb opp,0,stop,39.280733,-76.610003,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14074,14074,LIGHT ST & BARRE ST fs opp,0,stop,39.283236,-76.612878,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14075,14075,KEY HWY & LIGHT ST fs eb,0,stop,39.280539,-76.612407,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14076,14076,KEY HWY & COVINGTON ns eb,0,stop,39.280684,-76.607251,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14077,14077,KEY HWY & CROSS ST ns sb,0,stop,39.277649,-76.606458,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14078,14078,KEY HWY & JACKSON ST sb ns,0,stop,39.275218,-76.605451,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14079,14079,KEY HWY & BOYLE ST sb mb,0,stop,39.27342,-76.60222,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14086,14086,BALTIMORE & ARCH,0,stop,39.289133,-76.623864,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14087,14087,UM MEDICAL CENTER BAY 1,0,stop,39.289085,-76.624884,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:141,141,Carey St & Lafayette Ave,0,stop,39.298759,-76.638624,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14107,14107,WEST BALTIMORE MARC STATION BAY 1,0,stop,39.293096,-76.652258,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14108,14108,WEST BALTIMORE MARC STATION BAY 2,0,stop,39.293025,-76.652256,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14109,14109,WEST BALTIMORE MARC STATION BAY 3,0,stop,39.293206,-76.65272,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14110,14110,WEST BALTIMORE MARC STATION BAY 4,0,stop,39.293022,-76.652146,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14132,14132,BALTIMORE ARENA BAY 1,0,stop,39.289291,-76.618961,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14133,14133,BALTIMORE ARENA BAY 2,0,stop,39.289304,-76.618702,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14134,14134,BALTIMORE ARENA BAY 3,0,stop,39.289315,-76.618343,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14142,14142,WOLFE ST & MADISON ST sb fs Bay 1,0,stop,39.299353,-76.591038,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14152,14152,SMALLWOOD ST & W MULBERRY ST sb ns,0,stop,39.292833,-76.651842,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14155,14155,PENNSYLVANIA & SAINT MARY ST,0,stop,39.295523,-76.624706,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14157,14157,S EAST AVE & HUDSON ST sb fs,0,stop,39.282151,-76.571325,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14158,14158,S EAST AVE & HUDSON ST nb fs,0,stop,39.282612,-76.571199,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14159,14159,BROADWAY & LOMBARD ST nb ns,0,stop,39.290441,-76.593581,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14160,14160,BROADWAY & BALTIMORE ST sb ns,0,stop,39.291653,-76.594051,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14161,14161,Eastern Ave & Albemarle St,0,stop,39.285266,-76.602169,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14162,14162,EUTAW ST & REDWOOD nb - Nearside at LR Shuttle Stop,0,stop,39.288598,-76.620791,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14164,14164,KEY HWY & KEY HWY E sb fs,0,stop,39.271241,-76.599748,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14165,14165,MADISON ST & CHARLES ST wb ns,0,stop,39.298656,-76.615344,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14168,14168,Presstman St & Mount St,0,stop,39.305287,-76.644373,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14193,14193,GAY ST & N WOLFE ST,0,stop,39.306291,-76.591436,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14194,14194,BALTIMORE ST & LINWOOD AVE,0,stop,39.292185,-76.575933,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14203,14203,DUE REACH HIGH,0,stop,39.317685,-76.594389,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14254,14254,KIRK AVE opp CURTAIN ST sb,0,stop,39.31612,-76.604306,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14266,14266,DUNBAR HIGH SCHOOL,0,stop,39.29519,-76.598694,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14283,14283,CAREY ST & HOLLINS SB ns,0,stop,39.2876,-76.638172,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14294,14294,PATTERSON PARK AVE & GAY ST SB FS,0,stop,39.31067,-76.585959,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14295,14295,DRUID HILL AVE & CLOVERDALE RD,0,stop,39.314403,-76.642297,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14296,14296,PRATT ST & PACA ST,0,stop,39.28619,-76.623008,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:14311,14311,VIVIEN THOMAS HIGH SCHOOL,0,stop,39.289787,-76.639721,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:145,145,Riggs Ave & Gilmor St,0,stop,39.30107,-76.642939,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:151,151,Fulton Ave & Baker St,0,stop,39.306352,-76.646083,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:152,152,Fulton Ave & Presbury St,0,stop,39.307833,-76.64617,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:153,153,Fulton Ave & North Ave,0,stop,39.309556,-76.646267,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:154,154,Fulton Ave & Clifton Ave,0,stop,39.311792,-76.646395,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:156,156,REISTERSTOWN RD & OREM AVE,0,stop,39.315184,-76.648533,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1573,1573,GREENMOUNT AVE & 33RD ST sb,0,stop,39.328613,-76.60948,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1574,1574,GREENMOUNT AVE & 32ND ST sb,0,stop,39.327349,-76.60953,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1576,1576,GREENMOUNT AVE & 30TH ST sb,0,stop,39.324936,-76.609487,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1578,1578,GREENMOUNT AVE & 29TH ST sb,0,stop,39.323571,-76.609511,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1579,1579,GREENMOUNT AVE & WHITRIDGE AVE fs sb,0,stop,39.321368,-76.609551,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1582,1582,GREENMOUNT AVE & 22ND ST sb,0,stop,39.314259,-76.609586,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1584,1584,GREENMOUNT AVE & NORTH AVE sb,0,stop,39.311731,-76.609539,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1587,1587,GREENMOUNT AVE & PITMAN PL fs,0,stop,39.308111,-76.609082,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1589,1589,GREENMOUNT AVE & PRESTON ST sb,0,stop,39.304923,-76.608289,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:159,159,Gwynns Falls Pkwy & Reisterstown Rd,0,stop,39.316447,-76.651199,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1590,1590,GREENMOUNT & BIDDLE sb,0,stop,39.304022,-76.608052,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1591,1591,GREENMOUNT & CHASE sb,0,stop,39.302845,-76.607746,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1592,1592,GREENMOUNT AVE & EAGER ST sb,0,stop,39.301608,-76.607399,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:160,160,Gwynns Falls Pkwy & Pulaski St,0,stop,39.31579,-76.652489,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1601,1601,BALTIMORE ST & UNIVERSITY OF MD TRANSIT CENTER mid,0,stop,39.289097,-76.624174,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1604,1604,CALVERT ST between PRATT ST & LOMBARD ST nb,0,stop,39.287025,-76.611995,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1605,1605,CALVERT ST & REDWOOD ST nb,0,stop,39.288664,-76.612151,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1607,1607,FORREST ST & HILLEN ST nb,0,stop,39.296857,-76.605328,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1608,1608,GREENMOUNT AVE & MONUMENT ST nb,0,stop,39.297678,-76.606176,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1609,1609,MADISON ST & ENSOR ST fs wb,0,stop,39.299106,-76.604258,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:161,161,Gwynns Falls Pkwy & Warwick Ave,0,stop,39.316088,-76.656887,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1610,1610,MADISON ST & GREENMOUNT AVE wb,0,stop,39.299009,-76.606492,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1612,1612,GREENMOUNT AVE & BIDDLE ST nb,0,stop,39.303581,-76.607782,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1613,1613,GREENMOUNT AVE & PRESTON ST nb,0,stop,39.305086,-76.608187,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1616,1616,GREENMOUNT AVE & OLIVER ST opp nb,0,stop,39.30665,-76.608567,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1618,1618,GREENMOUNT AVE & NORTH AVE nb,0,stop,39.311143,-76.609383,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1620,1620,GREENMOUNT AVE & 22ND ST nb,0,stop,39.314869,-76.609385,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1624,1624,GREENMOUNT AVE & 27TH ST nb,0,stop,39.320538,-76.609379,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1626,1626,GREENMOUNT AVE & EXETER HALL AVE nb,0,stop,39.323149,-76.609359,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1627,1627,GREENMOUNT AVE & 30TH ST opp nb,0,stop,39.324884,-76.609314,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1629,1629,GREENMOUNT AVE & 32ND ST nb,0,stop,39.326962,-76.609335,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:163,163,Tioga Pkwy & Forest Park Ave,0,stop,39.318462,-76.657625,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1631,1631,GREENMOUNT AVE & GORSUCH AVE nb,0,stop,39.327702,-76.609382,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:164,164,Reisterstown Rd & Liberty Heights Ave,0,stop,39.318227,-76.652247,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:165,165,Reisterstown Rd & Ocala Ave,0,stop,39.320853,-76.654064,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:167,167,Reisterstown Rd & Chowan Ave,0,stop,39.323398,-76.655952,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:168,168,Reisterstown Rd & Druid Park Dr,0,stop,39.325295,-76.65735,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1864,1864,EUTAW ST & PRESTON ST fs sb,0,stop,39.30091,-76.622719,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1870,1870,EUTAW ST & MULBERRY ST sb,0,stop,39.293987,-76.621342,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1872,1872,EUTAW & LEXINGTON op sb,0,stop,39.291641,-76.621175,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1876,1876,EUTAW ST & REDWOOD ST sb,0,stop,39.288762,-76.621013,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1879,1879,Pratt St & South St,0,stop,39.286537,-76.610949,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1888,1888,Eastern Ave & Broadway,0,stop,39.285528,-76.593081,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1891,1891,Eastern Ave & Wolfe St,0,stop,39.285648,-76.59026,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1892,1892,Eastern Ave & Washington St,0,stop,39.285685,-76.588952,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1893,1893,Eastern Ave & Chester St,0,stop,39.285766,-76.587231,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1896,1896,Eastern Ave & Milton Ave,0,stop,39.285986,-76.5816,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:1897,1897,Eastern Ave & Lakewood Ave,0,stop,39.286088,-76.578804,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2039,2039,Eastern Ave & East Ave,0,stop,39.286539,-76.571312,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2042,2042,Eastern Ave & Linwood Ave,0,stop,39.286362,-76.575657,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2045,2045,Eastern Ave & Luzerne Ave,0,stop,39.286216,-76.579806,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2047,2047,Eastern Ave & Patterson Park Ave,0,stop,39.286044,-76.58411,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2049,2049,Eastern Ave & Washington St,0,stop,39.285869,-76.588624,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2050,2050,Eastern Ave & Wolfe St,0,stop,39.285811,-76.589945,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2053,2053,Eastern Ave & Broadway,0,stop,39.28567,-76.593203,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2067,2067,HOWARD ST & REDWOOD ST opp nb,0,stop,39.288224,-76.61924,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2069,2069,HOWARD ST & FAYETTE ST nb,0,stop,39.290282,-76.619339,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2072,2072,HOWARD ST & SARATOGA ST mid nb,0,stop,39.293665,-76.619606,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2073,2073,HOWARD ST & FRANKLIN ST nb,0,stop,39.294816,-76.619683,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2074,2074,HOWARD ST & CENTRE ST nb,0,stop,39.29597,-76.619751,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2155,2155,CHARLES ST & 33RD ST sb,0,stop,39.328255,-76.617878,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2156,2156,CHARLES ST & 31ST ST opp sb,0,stop,39.325816,-76.617734,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2157,2157,CHARLES ST & WYMAN PARK sb,0,stop,39.323832,-76.617609,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2160,2160,MARYLAND AVE & 27TH ST sb,0,stop,39.320697,-76.618621,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2162,2162,MARYLAND AVE & 25TH ST sb,0,stop,39.317971,-76.618467,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2165,2165,MARYLAND AVE & 23RD ST sb,0,stop,39.315357,-76.618331,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2167,2167,MARYLAND AVE & 21ST ST sb,0,stop,39.313293,-76.618152,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2169,2169,MARYLAND AVE & NORTH AVE sb,0,stop,39.311253,-76.618024,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2172,2172,MARYLAND AVE & OLIVER ST sb,0,stop,39.306725,-76.617724,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2173,2173,MARYLAND AVE & MT. ROYAL,0,stop,39.305475,-76.617651,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2174,2174,MARYLAND AVE & PRESTON ST sb,0,stop,39.304563,-76.617567,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2175,2175,MARYLAND AVE & BIDDLE ST sb,0,stop,39.303515,-76.617513,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2185,2185,Lombard St & MLK Blvd,0,stop,39.287332,-76.627704,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2186,2186,MLK BLVD & PRATT ST fs sb,0,stop,39.285829,-76.62782,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2187,2187,WASHINGTON BLVD & BARRE ST wb,0,stop,39.283204,-76.627347,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2191,2191,WASHINGTON BLVD & CROSS ST sb,0,stop,39.282919,-76.632187,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2193,2193,WASHINGTON BLVD & CAREY ST sb,0,stop,39.28087,-76.635214,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2198,2198,WASHINGTON BLVD & BUSH ST sb,0,stop,39.278785,-76.637868,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2202,2202,WASHINGTON BLVD & ELK opp sb,0,stop,39.276601,-76.640653,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2205,2205,WASHINGTON BLVD & MONROE ST wb,0,stop,39.275745,-76.641738,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2206,2206,WASHINGTON BLVD & RR TRACKS wb,0,stop,39.274614,-76.643165,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2209,2209,WASHINGTON BLVD & HOLLINS FERRY RD wb,0,stop,39.270424,-76.648352,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2297,2297,WASHINGTON BLVD & HOLLINS FERRY RD fs nb,0,stop,39.270401,-76.648065,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:23,23,Reisterstown Rd & Druid Park Dr,0,stop,39.324981,-76.657527,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2302,2302,WASHINGTON BLVD & MONROE ST nb,0,stop,39.275087,-76.642357,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2303,2303,WASHINGTON BLVD & ELK fs nb,0,stop,39.27666,-76.640357,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2307,2307,WASHINGTON BLVD & BUSH ST nb,0,stop,39.278192,-76.638446,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2311,2311,WASHINGTON BLVD & CAREY ST nb,0,stop,39.280515,-76.635452,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2312,2312,WASHINGTON BLVD & CROSS ST fs eb,0,stop,39.282802,-76.632019,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2315,2315,WASHINGTON BLVD & BARRE ST fs eb,0,stop,39.283156,-76.626959,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2319,2319,MLK BLVD & LOMBARD ST fs nb,0,stop,39.287514,-76.627969,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2323,2323,BALTIMORE ST & EUTAW ST fs eb,0,stop,39.289268,-76.62036,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2329,2329,CHARLES ST & EAGER ST nb,0,stop,39.300748,-76.615781,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:24,24,Reisterstown Rd & Wichita Ave,0,stop,39.322682,-76.655801,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2420,2420,EAST AVE & BOSTON ST nb,0,stop,39.27759,-76.570848,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2422,2422,EAST AVE & O'DONNELL ST nb,0,stop,39.28025,-76.571029,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2425,2425,EAST AVE & EASTERN AVE nb,0,stop,39.286329,-76.571405,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2427,2427,EAST AVE & GOUGH ST nb,0,stop,39.288354,-76.571546,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2435,2435,WASHINGTON ST & EASTERN AVE nb,0,stop,39.285657,-76.588684,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2439,2439,SINCLAIR & COLLINGTON wb,0,stop,39.31434,-76.587614,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2440,2440,NORTH AVE & WOLFE ST wb,0,stop,39.312382,-76.591479,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2444,2444,LINWOOD AVE & PULASKI HWY nb,0,stop,39.294973,-76.576266,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2445,2445,LINWOOD AVE & JEFFERSON ST nb,0,stop,39.296699,-76.576402,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2450,2450,MILTON AVE & MONUMENT ST nb,0,stop,39.298725,-76.582203,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2457,2457,MILTON & FEDERAL fs nb,0,stop,39.309345,-76.582785,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2459,2459,MILTON AVE & NORTH AVE nb ns,0,stop,39.312286,-76.582972,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2461,2461,NORTH AVE & PATTERSON PARK wb,0,stop,39.312629,-76.585838,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2462,2462,NORTH AVE & COLLINGTON wb,0,stop,39.312555,-76.587807,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2464,2464,WASHINGTON ST & GOUGH nb,0,stop,39.287741,-76.58884,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2465,2465,WASHINGTON ST & PRATT ST nb,0,stop,39.289314,-76.588926,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2468,2468,WASHINGTON ST & ORLEANS ST nb,0,stop,39.295464,-76.589307,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2470,2470,WASHINGTON ST & MADISON ST nb,0,stop,39.299324,-76.589534,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2472,2472,WASHINGTON ST & EAGER ST nb,0,stop,39.301909,-76.589696,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2473,2473,WASHINGTON ST & CHASE ST nb,0,stop,39.303279,-76.589794,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2474,2474,WASHINGTON ST & PRESTON ST nb,0,stop,39.304924,-76.589883,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2475,2475,WASHINGTON ST & GAY ST nb,0,stop,39.307368,-76.590047,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2476,2476,WASHINGTON ST & FEDERAL ST nb,0,stop,39.308572,-76.590093,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2478,2478,WASHINGTON ST & LAFAYETTE AVE nb,0,stop,39.31113,-76.590261,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2481,2481,NORTH AVE & BROADWAY fs wb,0,stop,39.312196,-76.59538,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2485,2485,NORTH AVE & AISQUITH ST fs wb,0,stop,39.311843,-76.603054,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2488,2488,NORTH AVE & HOMEWOOD AVE wb,0,stop,39.311642,-76.60727,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2489,2489,NORTH AVE & GREENMOUNT AVE eb,0,stop,39.311403,-76.608618,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2492,2492,NORTH AVE & GUILFORD AVE wb,0,stop,39.311416,-76.612238,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2494,2494,NORTH AVE & SAINT PAUL ST fs wb,0,stop,39.311289,-76.615361,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2496,2496,NORTH AVE & MARYLAND AVE wb,0,stop,39.311203,-76.617692,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2499,2499,NORTH AVE & NORTH AVE LIGHT RAIL STATION wb,0,stop,39.311028,-76.622631,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:25,25,Reisterstown Rd & Ocala Ave,0,stop,39.321251,-76.654724,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2500,2500,NORTH AVE & MT ROYAL AVE wb,0,stop,39.310893,-76.625727,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2501,2501,NORTH AVE & PARK AVE ns wb,0,stop,39.310793,-76.628172,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2503,2503,NORTH AVE & DRUID HILL AVE wb,0,stop,39.3103,-76.638577,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2506,2506,NORTH AVE & PENNSYLVANIA AVE wb,0,stop,39.310195,-76.642274,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2509,2509,NORTH AVE & FULTON AVE wb,0,stop,39.310009,-76.646057,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2511,2511,NORTH AVE & PAYSON ST wb,0,stop,39.309831,-76.649538,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2513,2513,NORTH AVE & SMALLWOOD wb,0,stop,39.309713,-76.652479,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2514,2514,NORTH AVE & BENTALOU ST wb,0,stop,39.309617,-76.654306,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2615,2615,NORTH AVE & BENTALOU ST eb,0,stop,39.30948,-76.653913,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2618,2618,NORTH AVE & PAYSON ST eb,0,stop,39.309611,-76.650313,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2620,2620,NORTH AVE & FULTON AVE eb,0,stop,39.309779,-76.646838,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2623,2623,NORTH AVE & PENNSYLVANIA AVE eb,0,stop,39.309946,-76.642864,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2625,2625,NORTH AVE & DRUID HILL AVE eb,0,stop,39.310154,-76.638207,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2627,2627,NORTH AVE & PARK AVE eb,0,stop,39.310541,-76.627654,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2628,2628,NORTH AVE & MOUNT ROYAL AVE eb,0,stop,39.310683,-76.625185,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2629,2629,NORTH AVE & NORTH AVE LIGHT RAIL STATION opp eb,0,stop,39.310804,-76.622423,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2633,2633,NORTH AVE & CHARLES ST eb,0,stop,39.310954,-76.616734,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2637,2637,NORTH AVE & GUILFORD AVE fs eb,0,stop,39.311124,-76.612037,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2639,2639,NORTH AVE & GREENMOUNT AVE fs wb,0,stop,39.311484,-76.609857,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:264,264,FREDERICK AVE & FRANKLINTOWN RD opp eb,0,stop,39.282354,-76.657366,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2641,2641,NORTH AVE & HOMEWOOD AVE opp eb,0,stop,39.311499,-76.60685,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2643,2643,NORTH AVE & AISQUITH ST eb,0,stop,39.311687,-76.602794,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2647,2647,NORTH AVE & BROADWAY fs eb,0,stop,39.312049,-76.594629,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2649,2649,NORTH AVE & WOLFE ST eb,0,stop,39.312167,-76.59185,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:265,265,FREDERICK AVE & CATHERINE ST eb,0,stop,39.283557,-76.655535,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2653,2653,WOLFE ST & FEDERAL ST sb,0,stop,39.308794,-76.591596,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2655,2655,WOLFE ST & GAY ST fs sb,0,stop,39.306036,-76.591432,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2656,2656,WOLFE ST & BIDDLE ST sb,0,stop,39.304552,-76.591336,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2658,2658,WOLFE ST & EAGER ST sb,0,stop,39.302106,-76.591206,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2659,2659,WOLFE ST & ASHLAND AVE sb,0,stop,39.30084,-76.591087,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2661,2661,SINCLAIR & COLLINGTON nb,0,stop,39.314316,-76.587574,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2662,2662,WOLFE ST & MONUMENT ST fs sb,0,stop,39.298163,-76.590952,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2664,2664,WOLFE ST & MCELDERRY ST fs,0,stop,39.297262,-76.590803,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2666,2666,WOLFE ST & ORLEANS sb,0,stop,39.295445,-76.59072,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2669,2669,WOLFE ST & BALTIMORE sb,0,stop,39.29181,-76.590536,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:267,267,FREDERICK AVE & BENTALOU ST eb,0,stop,39.28472,-76.652805,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2670,2670,WOLFE ST & LOMBARD ST sb,0,stop,39.290633,-76.590451,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2671,2671,WOLFE ST & PRATT ST sb,0,stop,39.289499,-76.590392,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2672,2672,WOLFE ST & GOUGH sb,0,stop,39.287948,-76.59029,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2674,2674,WOLFE ST & EASTERN AVE sb,0,stop,39.285857,-76.590164,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2676,2676,NORTH AVE & CHESTER eb,0,stop,39.312325,-76.588434,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2678,2678,NORTH AVE & PATTERSON PARK eb,0,stop,39.312416,-76.586238,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:269,269,PRATT ST & PULASKI ST eb,0,stop,39.284952,-76.650009,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2693,2693,MCELDERRY ST & MILTON AVE fs eb,0,stop,39.297701,-76.581939,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2695,2695,MCELDERRY ST & LAKEWOOD AVE eb,0,stop,39.297787,-76.579538,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2697,2697,LINWOOD AVE & JEFFERSON ST sb,0,stop,39.297178,-76.576584,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2706,2706,EAST AVE & GOUGH ST sb,0,stop,39.288608,-76.571743,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2708,2708,EAST AVE & EASTERN AVE sb,0,stop,39.286581,-76.571602,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2714,2714,EAST AVE & O'DONNELL ST sb,0,stop,39.280481,-76.571225,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2715,2715,TOONE ST & EAST AVE fs eb,0,stop,39.278284,-76.570687,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:272,272,PRATT ST & FULTON AVE eb,0,stop,39.285181,-76.645146,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:273,273,PRATT ST & MOUNT ST eb,0,stop,39.285251,-76.64373,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:277,277,BALTIMORE ST & CAREYST eb,0,stop,39.288487,-76.638489,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:282,282,SARATOGA EXT LEX mid eb 1 2011,0,stop,39.291524,-76.60794,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:283,283,FAYETTE ST & GAY ST wb,0,stop,39.290742,-76.608511,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:285,285,FAYETTE ST & SAINT PAUL ST wb,0,stop,39.290537,-76.613594,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:2936,2936,HOWARD ST & LEXINGTON ST nb,0,stop,39.29135,-76.619449,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:294,294,LOMBARD ST & MOUNT ST wb,0,stop,39.28639,-76.643163,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:295,295,LOMBARD ST & FULTON fs wb,0,stop,39.286291,-76.64538,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:297,297,LOMBARD ST & PAYSON ST wb,0,stop,39.286181,-76.647743,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:298,298,FREDERICK AVE & PULASKI ST wb,0,stop,39.285934,-76.649641,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:300,300,FREDERICK AVE & BENTALOU ST wb,0,stop,39.284838,-76.652901,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3007,3007,EDMONDSON AVE & EVERGREEN ST,0,stop,39.29453,-76.65957,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3009,3009,EDMONDSON AVE & WARWICK AVE eb,0,stop,39.294627,-76.656706,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3010,3010,EDMONDSON AVE & BENTALOU ST eb,0,stop,39.294741,-76.653656,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3011,3011,EDMONDSON AVE & PULASKI ST eb,0,stop,39.294968,-76.650783,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3014,3014,EDMONDSON AVE & MONROE ST eb,0,stop,39.295081,-76.647713,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3016,3016,EDMONDSON AVE & FULTON AVE eb,0,stop,39.295145,-76.645984,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3019,3019,EDMONDSON AVE & STRICKER ST,0,stop,39.29529,-76.64148,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:302,302,FREDERICK AVE & CATHERINE ST wb,0,stop,39.283652,-76.655668,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3020,3020,EDMONDSON AVE & CAREY ST eb,0,stop,39.295383,-76.638642,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3021,3021,EDMONDSON AVE & ARLINGTON AVE eb,0,stop,39.295471,-76.635977,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3023,3023,ARLINGTON AVE & MULBERRY ST,0,stop,39.2934,-76.63567,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3029,3029,SARATOGA ST & GREENE ST eb,0,stop,39.292667,-76.624017,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:303,303,FREDERICK AVE & FRANKLINTOWN RD wb,0,stop,39.28275,-76.657057,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3031,3031,SARATOGA ST & PACA ST eb,0,stop,39.292705,-76.622656,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3034,3034,SARATOGA ST & HOWARD ST eb,0,stop,39.292823,-76.619865,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3035,3035,SARATOGA ST & PARK AVE eb,0,stop,39.292888,-76.618443,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3036,3036,SARATOGA ST & LIBERTYST eb,0,stop,39.292921,-76.616947,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3038,3038,SARATOGA ST & CHARLES ST eb,0,stop,39.292247,-76.61546,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3040,3040,LEXINGTON ST & CALVERT ST eb,0,stop,39.291141,-76.612693,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3048,3048,LEXINGTON ST & HOLLIDAY ST eb,0,stop,39.291221,-76.610525,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3052,3052,ENSOR ST & MADISON ST fs nb,0,stop,39.299644,-76.603561,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3053,3053,ENSOR ST & EAGER ST mb nb,0,stop,39.301102,-76.603432,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3059,3059,BROADWAY & EAGER ST eb,0,stop,39.302202,-76.594399,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3061,3061,GAY & BIDDLE nb,0,stop,39.304222,-76.593911,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3062,3062,GAY ST & RUTLAND AVE nb,0,stop,39.305065,-76.592866,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3063,3063,GAY ST & WASHINGTON ST nb,0,stop,39.307189,-76.590303,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3064,3064,GAY ST & CHESTER ST nb,0,stop,39.308541,-76.588681,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3065,3065,GAY ST & LANVALE ST nb,0,stop,39.309928,-76.587041,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3066,3066,GAY ST & PATTERSON PARK AVE nb,0,stop,39.310761,-76.586036,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3069,3069,BELAIR RD & SINCLAIR LN nb,0,stop,39.314115,-76.582134,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3071,3071,BELAIR RD & RAVENWOOD AVE nb,0,stop,39.315141,-76.580956,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3073,3073,BELAIR RD & ELMLEY AVE nb,0,stop,39.316932,-76.578908,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3074,3074,BELAIR RD & BELAIR-EDISON CROSSING nb,0,stop,39.31813,-76.577542,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3075,3075,BELAIR RD & CLIFTMONT AVE nb,0,stop,39.319541,-76.57594,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3078,3078,BELAIR RD & ERDMAN AVE nb,0,stop,39.321395,-76.573813,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3080,3080,BELAIR RD & BRENDAN AVE nb,0,stop,39.323246,-76.571277,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:31,31,Reisterstown Rd & Elgin Ave,0,stop,39.314786,-76.64833,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3176,3176,BELAIR RD & BRENDAN AVE sb,0,stop,39.323549,-76.571217,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3179,3179,BELAIR RD & ERDMAN AVE sb,0,stop,39.321809,-76.573535,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3181,3181,BELAIR RD & SHOPPING CENTER opp sb,0,stop,39.318726,-76.57716,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3182,3182,BELAIR & ELMLEY opp sb,0,stop,39.317377,-76.578701,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3186,3186,BELAIR RD & SINCLAIR LN sb,0,stop,39.314398,-76.582105,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3188,3188,BELAIR RD & NORTH AVE sb,0,stop,39.312884,-76.583845,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3189,3189,GAY ST & PATTERSON PARK AVE sb,0,stop,39.311187,-76.585717,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3190,3190,GAY & COLLINGTON sb,0,stop,39.310196,-76.586894,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3191,3191,GAY ST & CHESTER ST sb,0,stop,39.309068,-76.588239,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3192,3192,GAY ST & OLIVER ST sb,0,stop,39.307838,-76.589717,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3194,3194,GAY ST & N WOLFE ST sb,0,stop,39.306561,-76.591294,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3196,3196,BROADWAY & BIDDLE ST fs sb,0,stop,39.304054,-76.594813,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3197,3197,BROADWAY & CHASE fs sb,0,stop,39.302923,-76.594742,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:32,32,PENNSYLVANIA AVE & CLIFTON AVE,0,stop,39.312533,-76.645526,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3204,3204,ENSOR ST & EAGER ST fs sb,0,stop,39.301195,-76.60367,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3205,3205,ENSOR ST & MADISON ST sb,0,stop,39.299183,-76.603853,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3208,3208,SARATOGA ST & GUILFORD AVE wb,0,stop,39.292523,-76.611032,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3210,3210,SARATOGA ST & CALVERT ST wb,0,stop,39.29245,-76.612261,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3211,3211,SARATOGA ST & SAINT PAUL ST mb wb,0,stop,39.292436,-76.613191,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3213,3213,SARATOGA ST & CATHEDRAL ST wb,0,stop,39.29311,-76.616521,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3215,3215,SARATOGA ST & HOWARD ST wb,0,stop,39.29297,-76.619492,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3218,3218,SARATOGA ST & PACA ST wb,0,stop,39.292876,-76.622226,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3220,3220,SARATOGA ST & GREENE ST wb,0,stop,39.292878,-76.623722,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3222,3222,SARATOGA ST & MLK BLVD fs wb,0,stop,39.292745,-76.628249,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3223,3223,SARATOGA ST & FREMONT AVE wb,0,stop,39.292655,-76.63051,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3224,3224,SARATOGA ST & SCHRODER ST wb,0,stop,39.292527,-76.633766,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3225,3225,ARLINGTON AVE & MULBERRY ST nb,0,stop,39.293127,-76.63546,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3227,3227,EDMONDSON AVE & ARLINGTON AVE fs nb,0,stop,39.295585,-76.636175,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3229,3229,EDMONDSON AVE & STRICKER ST wb,0,stop,39.295432,-76.640924,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3231,3231,EDMONDSON AVE & FULTON AVE wb,0,stop,39.295315,-76.645166,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3233,3233,EDMONDSON AVE & MONROE ST,0,stop,39.295199,-76.647679,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3235,3235,EDMONDSON AVE & PULASKI ST fs wb,0,stop,39.295088,-76.650768,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3238,3238,EDMONDSON AVE & WARWICK AVE wb,0,stop,39.294827,-76.656006,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3240,3240,EDMONDSON AVE & BRADDISH AVE,0,stop,39.2947,-76.65923,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:327,327,DRUID PARK & PARK HGHTS wb,0,stop,39.325624,-76.657459,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3366,3366,CALVERT ST & BALTIMORE ST fs nb,0,stop,39.290101,-76.612237,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3368,3368,CALVERT ST & PLEASANT ST nb,0,stop,39.293495,-76.612536,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3369,3369,CALVERT ST & CENTRE ST nb,0,stop,39.296083,-76.612678,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3393,3393,GAY ST & LOMBARD ST nb,0,stop,39.287204,-76.608618,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3395,3395,GAY ST & FAYETTE ST nb,0,stop,39.290335,-76.608865,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3399,3399,HARFORD AVE & BIDDLE ST fs nb,0,stop,39.304138,-76.601991,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3400,3400,HARFORD AVE & PRESTON ST fs nb,0,stop,39.305357,-76.601574,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3402,3402,HARFORD AVE & FEDERAL ST fs nb,0,stop,39.308737,-76.600329,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3406,3406,HARFORD RD & NORTH AVE fs nb,0,stop,39.312528,-76.599037,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3409,3409,HARFORD RD & BROADWAY nb,0,stop,39.314009,-76.598004,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3411,3411,HARFORD RD & 25TH ST nb,0,stop,39.316516,-76.595421,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3412,3412,REACH PARTNERSHIP SCHOOL mid nb,0,stop,39.318027,-76.593709,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3413,3413,HARFORD RD & HOMESTEAD ST nb,0,stop,39.318978,-76.592742,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3418,3418,HARFORD RD & HILLEN RD opp nb,0,stop,39.322643,-76.588583,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:35,35,Fulton Ave & Clifton Ave,0,stop,39.312102,-76.646698,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:36,36,Fulton Ave & North Ave,0,stop,39.310126,-76.646581,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3618,3618,HARFORD RD & 32ND ST sb,0,stop,39.327254,-76.584503,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3621,3621,HARFORD RD & HILLEN RD sb,0,stop,39.32315,-76.58825,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3623,3623,HARFORD RD & THE ALAMEDA sb,0,stop,39.321477,-76.590574,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3625,3625,HARFORD RD & HOMESTEAD ST sb,0,stop,39.319308,-76.592794,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3627,3627,HARFORD RD & 25TH ST sb,0,stop,39.316952,-76.595282,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3628,3628,HARFORD RD & BONAPARTE AVE sb,0,stop,39.314381,-76.597928,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3630,3630,20TH ST & CURTAIN AVE fs wb,0,stop,39.313022,-76.599732,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3633,3633,AISQUITH ST & NORTH AVE sb,0,stop,39.31202,-76.602693,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3636,3636,AISQUITH ST & FEDERAL ST fs sb,0,stop,39.307968,-76.602458,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3638,3638,AISQUITH ST & PRESTON ST sb,0,stop,39.305151,-76.602294,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3641,3641,GUILFORD AVE & SARATOGA ST fs sb,0,stop,39.292087,-76.611252,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3645,3645,SOUTH ST & WATER ST sb,0,stop,39.288455,-76.610935,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3661,3661,Lombard St & Charles St,0,stop,39.287766,-76.615621,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:37,37,Fulton Ave & Presbury St,0,stop,39.308182,-76.646467,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3724,3724,BALTIMORE ST & CATHERINE ST eb,0,stop,39.28768,-76.656551,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3725,3725,BALTIMORE ST & CALVERTON RD eb,0,stop,39.287792,-76.654047,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3726,3726,BALTIMORE ST & SMALLWOOD ST eb,0,stop,39.287887,-76.651828,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3728,3728,BALTIMORE ST & PULASKI ST eb,0,stop,39.287955,-76.650421,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3731,3731,BALTIMORE ST & FULTON AVE eb,0,stop,39.288169,-76.645582,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3733,3733,BALTIMORE ST & GILMOR ST fs eb,0,stop,39.288324,-76.641986,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3734,3734,BALTIMORE ST & CALHOUN ST eb,0,stop,39.288422,-76.639763,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3735,3735,BALTIMORE ST & PINE ST fs eb,0,stop,39.289013,-76.626443,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3740,3740,Baltimore St & Aisquith St,0,stop,39.290931,-76.601064,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3757,3757,BIDDLE ST & GREENMOUNT AVE eb,0,stop,39.303715,-76.608098,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:38,38,Fulton Ave & Baker St,0,stop,39.306984,-76.646394,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3894,3894,Fayette St & Aisquith St,0,stop,39.292049,-76.601946,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3897,3897,Fayette St & Front St,0,stop,39.291085,-76.605431,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3903,3903,MLK BLVD & FAYETTE ST fs wb,0,stop,39.289937,-76.62786,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3904,3904,BALTIMORE ST & FREMONT AVE fs wb,0,stop,39.289015,-76.629344,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3905,3905,BALTIMORE ST & POPPLETON ST wb,0,stop,39.288919,-76.631597,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3910,3910,BALTIMORE ST & CALHOUN ST wb,0,stop,39.288579,-76.639171,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3912,3912,BALTIMORE ST & GILMOR ST wb,0,stop,39.288455,-76.641999,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3918,3918,BALTIMORE & PULASKIwb,0,stop,39.288089,-76.649954,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3919,3919,BALTIMORE ST & SMALLWOOD ST wb,0,stop,39.288041,-76.651089,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3921,3921,BALTIMORE ST & GORMAN AVE wb,0,stop,39.287937,-76.65334,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3922,3922,BALTIMORE ST & CATHERINE ST wb,0,stop,39.287814,-76.656155,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3923,3923,BALTIMORE ST & FRANKLINTOWN RD wb,0,stop,39.287711,-76.658505,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3990,3990,Gilmor St & Lorman Ct,0,stop,39.303954,-76.643215,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3991,3991,GILMOR ST & LAURENS ST sb,0,stop,39.303225,-76.643175,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3992,3992,GILMOR ST & WINCHESTER ST sb,0,stop,39.302324,-76.643125,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3993,3993,RIGGS AVE & N PARRISH ST,0,stop,39.300988,-76.642242,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3996,3996,LAFAYETTE AVE & GILMOR ST fs eb,0,stop,39.29886,-76.64249,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:3998,3998,LAFAYETTE AVE & CAREY ST ns eb,0,stop,39.298968,-76.639032,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4000,4000,LAFAYETTE AVE & ARLINGTON AVE eb,0,stop,39.299066,-76.636251,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4005,4005,DOLPHIN ST & MYRTLE AVE fs eb,0,stop,39.298361,-76.631085,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4006,4006,DOLPHIN ST & PENNSYLVANIA AVE fs eb,0,stop,39.299785,-76.629184,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4007,4007,DOLPHIN ST & DRUID HILL AVE eb,0,stop,39.301074,-76.627588,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4013,4013,MLK BLVD & LINDEN AVE ns,0,stop,39.300811,-76.621278,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4014,4014,MLK BLVD & CHASE ST nb fs,0,stop,39.302656,-76.6185,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4016,4016,BIDDLE ST & CHARLES ST eb,0,stop,39.303372,-76.616296,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4017,4017,BIDDLE ST & SAINT PAUL ST eb,0,stop,39.303434,-76.614597,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4018,4018,BIDDLE ST & CALVERT ST fs eb,0,stop,39.303431,-76.613074,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4021,4021,BIDDLE ST & VALLEY ST eb,0,stop,39.303813,-76.60539,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4028,4028,CAROLINE ST & MADISON ST sb,0,stop,39.299502,-76.597768,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4029,4029,CAROLINE ST & MONUMENT ST,0,stop,39.297998,-76.597665,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4034,4034,CAROLINE ST & LOMBARD ST,0,stop,39.290364,-76.597187,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4035,4035,CAROLINE ST & PRATT ST sb,0,stop,39.289253,-76.597117,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4040,4040,CAROLINE ST & PRATT ST nb,0,stop,39.288986,-76.596883,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4044,4044,CAROLINE ST & BALTIMORE ST nb,0,stop,39.291313,-76.597066,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4048,4048,CAROLINE ST & MONUMENT ST fs nb,0,stop,39.298083,-76.597488,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4050,4050,CAROLINE ST & MADISON ST,0,stop,39.29964,-76.59758,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4053,4053,CAROLINE ST & BIDDLE ST nb,0,stop,39.303978,-76.597851,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4057,4057,PRESTON ST & HARFORD RD fs wb,0,stop,39.305155,-76.601193,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4060,4060,PRESTON ST & VALLEY ST wb,0,stop,39.305022,-76.604842,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4062,4062,PRESTON ST & GREENMOUNT AVE fs wb,0,stop,39.304878,-76.608376,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4064,4064,PRESTON ST & SAINT PAUL ST wb,0,stop,39.304634,-76.614389,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4065,4065,PRESTON ST & CHARLES ST wb,0,stop,39.304614,-76.61598,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4070,4070,DOLPHIN ST & HOWARD ST fs wb,0,stop,39.304667,-76.620629,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4072,4072,DOLPHIN & EUTAW fs wb,0,stop,39.302956,-76.625494,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4075,4075,DOLPHIN ST & DRUID HILL AVE sb,0,stop,39.301323,-76.627511,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4077,4077,DOLPHIN ST & PENNSYLVANIA AVE sb,0,stop,39.299636,-76.629603,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4079,4079,DOLPHIN ST & MYRTLE AVE sb,0,stop,39.298433,-76.631299,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4086,4086,LAFAYETTE AVE & CAREY ST,0,stop,39.299088,-76.639106,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4089,4089,LAFAYETTE AVE & PARRISH ST wb,0,stop,39.29898,-76.64258,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4093,4093,Gilmor St & Winchester St,0,stop,39.30208,-76.643011,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4094,4094,Gilmor St & Lauren St,0,stop,39.30335,-76.643081,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4096,4096,PRESSMAN ST & GILMOR ST FS,0,stop,39.30543,-76.643987,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4125,4125,EDISON HWY & BIDDLE ST nb,0,stop,39.304986,-76.572706,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4129,4129,EDISON HWY & SINCLAIR LN fs nb,0,stop,39.315012,-76.572841,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4131,4131,EDISON HWY & CLIFTMONT AVE nb,0,stop,39.318158,-76.572348,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4134,4134,ERDMAN AVE & BELAIR RD wb,0,stop,39.321553,-76.57335,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4138,4138,ERDMAN AVE & CROSSLAND AVE eb,0,stop,39.325001,-76.579086,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4142,4142,THE ALAMEDA & KENNEDY AVE fs nb,0,stop,39.323318,-76.592834,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4144,4144,THE ALAMEDA & 32ND ST fs nb,0,stop,39.32696,-76.594268,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4148,4148,33RD ST & LOCH RAVEN BLVD wb,0,stop,39.32854,-76.59761,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4181,4181,WARWICK AVE & WINDSOR AVE opp sb,0,stop,39.312434,-76.656621,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4182,4182,WARWICK AVE & COPPIN STATE UNIVERSITY mid sb,0,stop,39.310796,-76.657363,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4277,4277,BENTALOU ST & MOSHER ST nb,0,stop,39.299336,-76.65341,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4279,4279,BENTALOU ST & WINCHESTER ST nb,0,stop,39.301479,-76.653534,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4287,4287,WARWICK AVE & NORTH AVE fs nb,0,stop,39.31051,-76.657147,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4288,4288,WARWICK AVE & WINDSOR AVE nb,0,stop,39.312252,-76.65658,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4299,4299,DRUID PARK DR & REISTERSTOWN RD fs wb,0,stop,39.325125,-76.658047,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4300,4300,DRUID PARK DR & REISTERSTOWN RD eb,0,stop,39.325129,-76.657744,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4321,4321,UNIVERSITY PKWY & GUILFORD AVE eb,0,stop,39.329915,-76.613787,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4322,4322,UNIVERSITY PKWY & 33RD ST eb,0,stop,39.328523,-76.611439,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4327,4327,THE ALAMEDA & 32ND ST sb,0,stop,39.327077,-76.594703,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4329,4329,THE ALAMEDA & KENNEDY AVE fs sb,0,stop,39.323021,-76.593045,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4330,4330,HARFORD RD & THE ALAMEDA fs nb,0,stop,39.32129,-76.590298,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4332,4332,HARFORD RD & 32ND ST opp fs nb,0,stop,39.327402,-76.584028,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4333,4333,ERDMAN AVE & CLARENCE AVE eb,0,stop,39.322768,-76.575663,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4334,4334,ERDMAN AVE & BELAIR RD fs eb,0,stop,39.321337,-76.573457,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4336,4336,EDISON HWY & CLIFTMONT AVE sb,0,stop,39.3188,-76.572455,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4337,4337,EDISON HWY & ELMLEY AVE sb,0,stop,39.317211,-76.572997,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4339,4339,EDISON HWY & SINCLAIR LA sb,0,stop,39.314936,-76.57324,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4343,4343,EDISON HWY & BIDDLE ST sb,0,stop,39.304553,-76.572972,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4344,4344,EDISON HWY & MADISON ST sb,0,stop,39.300047,-76.572904,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4442,4442,MULBERRY ST & CALHOUN ST eb,0,stop,39.293104,-76.640032,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4443,4443,MULBERRY ST & CAREY ST eb,0,stop,39.293133,-76.639072,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4463,4463,Central Ave & Fayette St,0,stop,39.29242,-76.599495,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4467,4467,Fayette St & Broadway,0,stop,39.293911,-76.593445,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4470,4470,Fayette St & Wolfe St,0,stop,39.294005,-76.590755,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4471,4471,Fayette St & Washington St,0,stop,39.294053,-76.589458,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4474,4474,Fayette St & Patterson Park Ave,0,stop,39.294224,-76.585002,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4475,4475,Fayette St & Montford Ave,0,stop,39.294279,-76.583583,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4476,4476,Fayette St & Milton Ave,0,stop,39.294351,-76.58218,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4477,4477,FAYETTE ST & GLOVER ST eb,0,stop,39.29445,-76.579948,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4481,4481,FAYETTE ST & ELLWOOD AVE fs eb,0,stop,39.294696,-76.573227,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4641,4641,Fayette St & Ellwood Ave,0,stop,39.294807,-76.573813,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4643,4643,Fayette St & Linwood Ave,0,stop,39.294675,-76.576592,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4645,4645,Fayette St & Lakewood Ave,0,stop,39.294593,-76.579008,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4646,4646,Fayette St & Rose St,0,stop,39.294533,-76.581213,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4647,4647,Fayette St & Montford Ave,0,stop,39.294437,-76.583305,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4648,4648,Fayette St & Patterson Park Ave,0,stop,39.294373,-76.584696,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4650,4650,Fayette St & Washington St,0,stop,39.294213,-76.589144,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4652,4652,Fayette St & Wolfe St,0,stop,39.294152,-76.590415,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4655,4655,Fayette St & Caroline St,0,stop,39.293041,-76.597473,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4657,4657,Fayette St & Central Ave,0,stop,39.292493,-76.600423,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4676,4676,PULASKI ST & MULBERRY ST nb,0,stop,39.2927,-76.650247,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4681,4681,FRANKLIN ST & WARWICK AVE wb,0,stop,39.293534,-76.655867,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:470,470,THE ALAMEDA & 33RD ST sb,0,stop,39.328705,-76.595407,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:474,474,33RD ST & EDNOR RD fs wb,0,stop,39.328539,-76.599839,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:475,475,33RD ST & ELLERSLIE AVE wb,0,stop,39.328545,-76.603208,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:476,476,33RD ST & FRISBY ST fs wb,0,stop,39.32854,-76.606717,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:478,478,33RD ST & GREENMOUNT AVE fs wb,0,stop,39.328505,-76.610163,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:48,48,Calhoun St & Lanvale St,0,stop,39.297819,-76.64006,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:480,480,33RD ST & GUILFORD AVE,0,stop,39.328371,-76.614189,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:482,482,SAINT PAUL ST & 31ST ST sb,0,stop,39.326146,-76.616031,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:483,483,SAINT PAUL ST & 29TH ST sb,0,stop,39.323499,-76.615839,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:484,484,SAINT PAUL ST & 27TH ST sb,0,stop,39.320818,-76.615668,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:486,486,SAINT PAUL ST & 25TH ST sb,0,stop,39.318031,-76.615496,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:488,488,SAINT PAUL ST & 22ND ST sb,0,stop,39.314441,-76.615252,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4884,4884,CHESTNUT AVE & 34TH ST sb,0,stop,39.328652,-76.629275,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4885,4885,33RD ST & CHESTNUT AVE fs eb,0,stop,39.326978,-76.628734,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4886,4886,33RD ST & BEECH AVE eb,0,stop,39.327055,-76.626377,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4887,4887,REMINGTON AVE & WYMAN PARK DR sb,0,stop,39.325986,-76.625272,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4888,4888,REMINGTON AVE & 31ST ST sb,0,stop,39.324253,-76.623928,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:489,489,SAINT PAUL ST & NORTH AVE fs sb,0,stop,39.310769,-76.615019,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4890,4890,REMINGTON AVE & 28TH ST sb mid,0,stop,39.320671,-76.62094,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4893,4893,HOWARD ST & 26TH ST fs,0,stop,39.319068,-76.619883,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4894,4894,HOWARD ST & 25TH ST sb,0,stop,39.318078,-76.619825,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4896,4896,HOWARD ST & 23RD ST sb,0,stop,39.315278,-76.619642,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4898,4898,HOWARD ST & 21ST ST sb,0,stop,39.31326,-76.619534,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4899,4899,HOWARD ST & NORTH AVE sb,0,stop,39.311247,-76.619382,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4900,4900,HOWARD ST & JOHN ST sb,0,stop,39.306254,-76.621045,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4902,4902,HOWARD ST & PRESTON ST sb,0,stop,39.303472,-76.62073,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4903,4903,HOWARD ST & READ ST fs sb,0,stop,39.300638,-76.620252,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4904,4904,HOWARD ST & MADISON ST sb,0,stop,39.298554,-76.620124,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4909,4909,GREENE ST & WASHINGTON BLVD fs sb,0,stop,39.284621,-76.623538,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:493,493,SAINT PAUL ST & PENN STATION fs sb,0,stop,39.306995,-76.61479,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:494,494,SAINT PAUL ST & PRESTON ST sb,0,stop,39.304228,-76.614575,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:495,495,SAINT PAUL ST & BIDDLE ST fs sb,0,stop,39.303154,-76.614502,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:497,497,CATHEDRAL ST & EAGER ST sb,0,stop,39.300842,-76.617646,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:499,499,CATHEDRAL ST & MADISON sb,0,stop,39.29866,-76.617188,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:4996,4996,RUSSELL ST & BUSH ST nb,0,stop,39.2722,-76.630025,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:50,50,Calhoun St & Harlem Ave,0,stop,39.296686,-76.63994,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:500,500,CATHEDRAL ST & CENTRE opp sb,0,stop,39.296411,-76.617047,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5000,5000,RUSSELL ST & CAMDEN ST nb,0,stop,39.285086,-76.622599,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5003,5003,HOWARD ST & PRESTON ST fs nb,0,stop,39.303674,-76.620495,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5005,5005,HOWARD ST & NORTH AVE nb,0,stop,39.310764,-76.619295,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5006,5006,HOWARD ST & 20TH ST nb,0,stop,39.31201,-76.61924,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5009,5009,HOWARD ST & 23RD ST nb,0,stop,39.315066,-76.619441,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:501,501,CATHEDRAL ST & MULBERRY sb,0,stop,39.294254,-76.616919,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5011,5011,HOWARD ST & 25TH ST,0,stop,39.317604,-76.619616,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5012,5012,HOWARD ST & 26TH ST nb,0,stop,39.319161,-76.61972,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5013,5013,REMINGTON AVE & 27TH ST fs nb,0,stop,39.320773,-76.620928,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5019,5019,CHESTNUT AVE & 34TH ST nb,0,stop,39.328582,-76.629154,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:502,502,CATHEDRAL ST & SARATOGA ST sb,0,stop,39.293237,-76.616838,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:503,503,LIBERTY ST & LEXINGTON ST sb,0,stop,39.291706,-76.617185,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:504,504,HOPKINS PL & BALTIMORE ARENA mb sb,0,stop,39.288491,-76.617869,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:506,506,CHARLES ST & REDWOOD ST nb,0,stop,39.288552,-76.614964,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:507,507,SAINT PAUL ST between CHASE ST & EAGER ST sb,0,stop,39.301783,-76.614412,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:509,509,SAINT PAUL ST & MADISON ST sb,0,stop,39.2988,-76.614219,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:51,51,Calhoun St & Franklin St,0,stop,39.294392,-76.63995,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:511,511,SAINT PAUL ST between MONUMENT ST & CENTRE ST sb,0,stop,39.296783,-76.614086,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:512,512,SAINT PAUL PL & MULBERRY ST mb sb,0,stop,39.294341,-76.614324,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:514,514,SAINT PAUL PL & SARATOGA ST sb,0,stop,39.293035,-76.614271,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:515,515,SAINT PAUL PL & LEXINGTON ST sb,0,stop,39.291284,-76.614055,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:516,516,SAINT PAUL ST & FAYETTE ST fs sb,0,stop,39.290157,-76.613975,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5176,5176,LIBERTY HEIGHTS AVE & BURLEITH AVE sb,0,stop,39.320546,-76.659863,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:518,518,CHARLES ST & HYATT nb,0,stop,39.285012,-76.614727,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5182,5182,WHITELOCK ST & BROOKFIELD AVE eb,0,stop,39.314342,-76.63429,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5184,5184,EUTAW PL & PRESSTMAN ST sb,0,stop,39.309367,-76.633109,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5186,5186,EUTAW PL & MCMECHEN ST sb,0,stop,39.306325,-76.629397,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5188,5188,EUTAW PL & LAFAYETTE AVE sb,0,stop,39.304622,-76.627288,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:519,519,CHARLES ST & FAYETTE ST nb,0,stop,39.290244,-76.615125,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5190,5190,EUTAW PL & DOLPHIN ST sb,0,stop,39.3031,-76.625421,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5191,5191,EUTAW ST & 29TH DIVISION ST opp sb,0,stop,39.302048,-76.624142,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5193,5193,EUTAW ST & MADISON AVE sb,0,stop,39.299015,-76.621599,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5196,5196,Lombard St & Greene St,0,stop,39.287503,-76.623267,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:52,52,Calhoun St & Saratoga St,0,stop,39.292266,-76.64,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:520,520,CHARLES ST & LEXINGTON ST fs nb,0,stop,39.29152,-76.615167,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:521,521,CHARLES ST & PLEASANT ST nb,0,stop,39.293354,-76.61534,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:523,523,CHARLES ST & HAMILTON ST nb,0,stop,39.295475,-76.61545,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5232,5232,EUTAW ST & PRESTON ST nb,0,stop,39.301371,-76.622795,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5233,5233,EUTAW ST & 29TH DIVISION ST nb,0,stop,39.302229,-76.623853,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5234,5234,EUTAW ST & DOLPHIN ST nb,0,stop,39.303027,-76.624857,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5235,5235,EUTAW PL & LANVALE nb,0,stop,39.303988,-76.625774,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5238,5238,EUTAW PL & MCMECHEN ST nb,0,stop,39.30629,-76.628633,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5239,5239,EUTAW PL & WILSON ST nb,0,stop,39.307082,-76.629603,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:524,524,CHARLES ST & MT VERNON PL nb,0,stop,39.297617,-76.615291,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5245,5245,LIBERTY HEIGHTS AVE & TIOGA PKWY,0,stop,39.319497,-76.655821,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:525,525,CHARLES ST & READ ST nb,0,stop,39.299474,-76.615704,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:528,528,CHARLES ST & BIDDLE ST nb,0,stop,39.303294,-76.615945,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:529,529,CHARLES ST & PRESTON ST nb,0,stop,39.304372,-76.616022,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:531,531,CHARLES ST & PENN STATION nb,0,stop,39.307843,-76.616213,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:533,533,CHARLES ST & NORTH AVE nb,0,stop,39.310674,-76.616432,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:534,534,CHARLES ST & 20TH ST nb,0,stop,39.311996,-76.616524,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:536,536,CHARLES ST & 22ND ST nb,0,stop,39.313951,-76.616648,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:539,539,CHARLES ST & 25TH ST nb,0,stop,39.317561,-76.616882,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:54,54,Calhoun St & Fayette St,0,stop,39.289748,-76.639573,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:541,541,CHARLES ST & 27TH ST nb,0,stop,39.320466,-76.617038,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5416,5416,Lombard St & Poppleton St,0,stop,39.286923,-76.631888,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5417,5417,Lombard St & Schroeder St,0,stop,39.28683,-76.633993,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5419,5419,LOMBARD ST & CAREY ST wb,0,stop,39.286634,-76.637842,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:542,542,CHARLES ST & 29TH ST nb,0,stop,39.323045,-76.617207,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5421,5421,LOMBARD ST & STRICKER ST fs wb,0,stop,39.286464,-76.641136,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:543,543,CHARLES ST & 31ST ST nb,0,stop,39.325872,-76.617413,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:545,545,33RD ST & SAINT PAUL ST eb,0,stop,39.327942,-76.616162,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:546,546,33RD ST & CALVERT ST,0,stop,39.328055,-76.614999,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:547,547,33RD ST & ABELL AVE eb,0,stop,39.328154,-76.612299,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:548,548,33RD ST & OLD YORK RD fs eb,0,stop,39.32829,-76.608551,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:55,55,Baltimore St & Carey St,0,stop,39.288637,-76.637886,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:550,550,33RD ST & FRISBY ST eb,0,stop,39.328289,-76.606656,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:551,551,33RD ST & ELLERSLIE AVE fs eb,0,stop,39.32828,-76.603037,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:554,554,33RD ST & EDNOR RD eb,0,stop,39.328287,-76.599852,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:555,555,33RD ST & LOCH RAVEN BLVD fs eb,0,stop,39.328274,-76.597182,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5563,5563,WILKENS AVE & PAYSON ST eb,0,stop,39.281494,-76.64797,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5571,5571,PRATT ST & CAREY ST fs eb,0,stop,39.285563,-76.637751,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:558,558,THE ALAMEDA & 33RD ST fs nb,0,stop,39.328881,-76.595071,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:56,56,Baltimore St & Arlington Ave,0,stop,39.288614,-76.635548,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5729,5729,MADISON ST & LINWOOD AVE fs wb,0,stop,39.300203,-76.576386,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5732,5732,MADISON ST & WOLFE ST wb,0,stop,39.299631,-76.590696,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5743,5743,MONUMENT ST & LAKEWOOD AVE eb,0,stop,39.298894,-76.579829,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:58,58,Baltimore St & Poppleton St,0,stop,39.288756,-76.632517,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5835,5835,KIRK AVE & 29TH ST,0,stop,39.324726,-76.595548,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5837,5837,KIRK AVE & GORSUCH AVE fs sb,0,stop,39.322698,-76.597616,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5840,5840,KIRK AVE & EXETER HALL AVE sb,0,stop,39.319914,-76.600435,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5841,5841,KIRK AVE & 25TH ST sb,0,stop,39.318449,-76.601919,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5845,5845,KIRK AVE & 22ND ST sb,0,stop,39.314427,-76.606038,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5847,5847,HOMEWOOD AVE & NORTH AVE nb,0,stop,39.311931,-76.607058,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5848,5848,GUILFORD AVE & FEDERAL ST sb,0,stop,39.307784,-76.612273,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5851,5851,GUILFORD AVE & PRESTON ST sb,0,stop,39.304786,-76.612092,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5853,5853,GUILFORD AVE & EAGER ST sb,0,stop,39.301606,-76.611872,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5854,5854,GUILFORD AVE & MADISON ST fs sb,0,stop,39.298499,-76.611607,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5855,5855,GUILFORD AVE & CENTRE ST fs sb,0,stop,39.296425,-76.611585,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5856,5856,GUILFORD AVE & PLEASANT ST sb,0,stop,39.293828,-76.611342,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5861,5861,FALLSWAY & HIGH ST nb,0,stop,39.296046,-76.609811,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5862,5862,FALLSWAY & MADISON ST nb,0,stop,39.29866,-76.610572,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5863,5863,FALLSWAY & EAGER ST fs nb,0,stop,39.301486,-76.610826,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5864,5864,FALLSWAY & CHASE ST fs nb,0,stop,39.303079,-76.611235,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5866,5866,GUILFORD AVE & PRESTON STnb,0,stop,39.304514,-76.611795,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5868,5868,GUILFORD AVE & FEDERAL ST nb,0,stop,39.307703,-76.612169,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5872,5872,KIRK AVE & 22ND ST nb,0,stop,39.314231,-76.606029,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5873,5873,KIRK AVE & CURTAIN ST nb,0,stop,39.315868,-76.604307,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5875,5875,KIRK AVE & 25TH ST nb,0,stop,39.317922,-76.602268,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5876,5876,KIRK AVE & EXETER HALL AVE nb,0,stop,39.319421,-76.600753,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5878,5878,KIRK AVE & HOMESTEAD ST,0,stop,39.322265,-76.597885,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:5881,5881,KIRK AVE & 29TH ST nb,0,stop,39.324626,-76.595471,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:59,59,Baltimore St & MLK Blvd,0,stop,39.28895,-76.628363,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:62,62,Baltimore St & Paca St,0,stop,39.289199,-76.622481,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6246,6246,COVINGTON ST & CROSS ST mid sb,0,stop,39.276833,-76.607041,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6326,6326,Fayette St & Broadway,0,stop,39.294048,-76.594671,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6393,6393,Liberty Heights Ave & Mondawmin Mall,0,stop,39.318906,-76.654846,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6395,6395,PULASKI ST & BRYANT AVE mb sb,0,stop,39.315288,-76.651716,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6396,6396,PULASKI ST & WINDSOR AVE sb,0,stop,39.312997,-76.651597,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6397,6397,WINDSOR AVE & BENTALOU ST wb,0,stop,39.312708,-76.654203,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6400,6400,BENTALOU ST & NORTH AVE sb,0,stop,39.309919,-76.654197,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6402,6402,BENTALOU ST & PRESBURY ST sb,0,stop,39.307909,-76.654076,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6406,6406,BENTALOU ST & WINCHESTER ST sb,0,stop,39.302023,-76.653725,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6408,6408,BENTALOU ST & MOSHER ST sb,0,stop,39.299917,-76.653603,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6409,6409,BENTALOU ST & PRESSTMAN ST sb,0,stop,39.305204,-76.653913,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6412,6412,BENTALOU ST & LAFAYETTE AVE sb,0,stop,39.298579,-76.653532,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6414,6414,BENTALOU ST & ARUNAH AVE fs sb,0,stop,39.295331,-76.653348,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6418,6418,PULASKI ST & SARATOGA ST sb,0,stop,39.291248,-76.650338,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6420,6420,PULASKI ST & FAYETTE ST fs sb,0,stop,39.289286,-76.650212,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6422,6422,PULASKI ST & BALTIMORE ST,0,stop,39.287751,-76.649976,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6423,6423,PULASKI ST & HOLLINS ST fs sb,0,stop,39.286731,-76.650061,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6425,6425,PULASKI ST & FREDERICK AVE sb,0,stop,39.285843,-76.650021,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6426,6426,PULASKI ST & PRATT ST sb,0,stop,39.285403,-76.649992,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6427,6427,PULASKI ST & MCHENRY ST fs sb,0,stop,39.283881,-76.649906,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6429,6429,PULASKI ST & CHRISTIAN ST sb,0,stop,39.281873,-76.649603,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6433,6433,MONROE ST & MONTGOMERY PARK fs sb,0,stop,39.277228,-76.644758,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6438,6438,MONROE ST & CARROLL ST opp sb,0,stop,39.274252,-76.640866,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6452,6452,MONROE ST & WICOMICO ST fs nb,0,stop,39.27275,-76.638718,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6455,6455,MONROE ST & CARROLL ST nb,0,stop,39.274136,-76.64045,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6456,6456,MONROE ST & WASHINGTON BLVD fs nb,0,stop,39.275784,-76.642581,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6458,6458,MONROE ST & CARROLL PARK nb,0,stop,39.278855,-76.64624,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6459,6459,EAGLE ST & PAYSON ST wb,0,stop,39.281045,-76.647174,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6461,6461,PULASKI ST & WILKENS AVE ns nb,0,stop,39.28111,-76.64903,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6463,6463,PULASKI ST & MCHENRY ST nb,0,stop,39.283862,-76.649744,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6464,6464,PULASKI ST & PRATT ST nb,0,stop,39.284753,-76.649804,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6465,6465,PULASKI ST & FREDERICK AVE nb,0,stop,39.285679,-76.649846,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6466,6466,PULASKI ST & HOLLINS ST nb,0,stop,39.286728,-76.649907,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6469,6469,PULASKI ST & FAYETTE ST mb nb,0,stop,39.289137,-76.65005,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6472,6472,PULASKI ST & SARATOGA ST nb,0,stop,39.291621,-76.650184,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6476,6476,EDMONDSON AVE & BENTALOU ST wb,0,stop,39.294943,-76.652911,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6481,6481,BENTALOU ST & PRESBURY ST nb,0,stop,39.3074,-76.653892,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6484,6484,BENTALOU ST & NORTH AVE fs,0,stop,39.30989,-76.65404,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6486,6486,BENTALOU ST & WINDSOR AVE nb,0,stop,39.312497,-76.654191,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6488,6488,PULASKI ST & WINDSOR AVE fs nb,0,stop,39.313004,-76.651414,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6489,6489,PULASKI ST & WHITTIER AVE nb,0,stop,39.314479,-76.651511,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:66,66,Baltimore St & Charles St,0,stop,39.289415,-76.615426,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6759,6759,CALVERT ST & SARATOGA ST nb,0,stop,39.292314,-76.612456,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6768,6768,MONUMENT ST & MILTONAVE eb,0,stop,39.298778,-76.582533,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:68,68,Light St & Redwood St,0,stop,39.288717,-76.613857,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6811,6811,LIGHT ST & CONWAY ST mb sb,0,stop,39.28366,-76.613351,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6813,6813,LIGHT ST & MONGOMERY ST sb,0,stop,39.280089,-76.612797,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6817,6817,LIGHT ST & OSTEND ST fs sb,0,stop,39.27459,-76.612084,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6818,6818,LIGHT ST & FORT AVE sb,0,stop,39.272895,-76.611838,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:6820,6820,LIGHT ST & HEATH ST sb,0,stop,39.270844,-76.611578,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:70,70,LIGHT ST & PRATT ST,0,stop,39.286474,-76.613624,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:7192,7192,SARATOGA ST & LEXINGTON ST,0,stop,39.291234,-76.607902,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:7198,7198,EUTAW ST & LEXINGTON ST fs nb,0,stop,39.291667,-76.620931,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:7200,7200,EUTAW ST & FRANKLIN ST fs nb,0,stop,39.294911,-76.62129,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:7201,7201,EUTAW ST & MADISON ST nb,0,stop,39.297863,-76.621471,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:7206,7206,EUTAW PL & PRESSTMAN ST nb,0,stop,39.309596,-76.632699,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:7274,7274,LIBERTY HEIGHTS AVE & TIOGA PKWY sb,0,stop,39.319382,-76.656111,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:7277,7277,LIBERTY HEIGHTS AVE & BURLEITH AVE fs nb,0,stop,39.320504,-76.658982,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:7308,7308,MCCULLOH ST & GREENSPRING AVE nb,0,stop,39.320498,-76.651164,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:74,74,Charles St & Hill St,0,stop,39.281157,-76.614771,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:75,75,Hanover St & Henrietta St,0,stop,39.279015,-76.615764,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:750,750,PARK HEIGHTS AVE & HILLDALE AVE sb,0,stop,39.328364,-76.658272,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:7524,7524,HOWARD ST & PRATT ST fs nb,0,stop,39.286607,-76.619129,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:7529,7529,HOWARD ST & CAMDEN ST sb,0,stop,39.285398,-76.619294,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:7540,7540,SARATOGA ST & EUTAW ST eb,0,stop,39.292761,-76.621468,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:755,755,REISTERSTOWN RD & LIBERTY HEIGHTS AVE fs sb,0,stop,39.317621,-76.651787,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:758,758,FREDERICK DOUGLASS HIGH SCHOOL,0,stop,39.315399,-76.654035,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:764,764,CLOVERDALE RD & MCCULLOH ST,0,stop,39.314457,-76.64108,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:7648,7648,NORTH AVE LIGHT RAIL STATION nb,0,stop,39.311472,-76.622241,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:767,767,WHITELOCK ST & MADISON AVE fs eb,0,stop,39.312644,-76.637505,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:768,768,WHITELOCK ST & EUTAW PL fs eb,0,stop,39.313305,-76.636374,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:77,77,Hanover St & Cross St,0,stop,39.276832,-76.615602,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:772,772,DRUID PARK LAKE DR & CALLOW AVE,0,stop,39.316624,-76.63165,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:781,781,NORTH AVE & LINDEN wb,0,stop,39.310635,-76.631881,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:783,783,NORTH AVE & MADISON AVE wb,0,stop,39.310384,-76.635805,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:79,79,Hanover St & Ostend St,0,stop,39.274806,-76.615482,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:80,80,Hanover St & Clement St,0,stop,39.273758,-76.615407,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:801,801,DRUID HILL AVE & PRESTON ST sb,0,stop,39.299661,-76.625768,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:803,803,DRUID HILL AVE & ORCHARD ST sb,0,stop,39.29785,-76.623527,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:805,805,EUTAW ST & DRUID HILL AVE fs sb,0,stop,39.296878,-76.621473,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:806,806,EUTAW ST & GEORGE ST mid sb,0,stop,39.295373,-76.621362,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:809,809,EUTAW ST & SARATOGA ST sb,0,stop,39.29302,-76.621263,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:81,81,Fort Ave & Charles St,0,stop,39.272577,-76.613885,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:814,814,Baltimore St & Calvert St,0,stop,39.289581,-76.612053,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:815,815,Baltimore St & Frederick St,0,stop,39.289735,-76.608251,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:816,816,GAY ST & LEXINGTON ST fs nb,0,stop,39.292025,-76.608873,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:82,82,Fort Ave & Light St,0,stop,39.272634,-76.611869,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:820,820,GAY ST & EXETER ST eb,0,stop,39.294428,-76.606356,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:821,821,ENSOR ST & FORREST ST fs nb,0,stop,39.296573,-76.604906,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:827,827,MONUMENT ST & CAROLINE ST eb,0,stop,39.298179,-76.597958,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:832,832,MONUMENT ST & CHESTER ST eb,0,stop,39.298566,-76.588009,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:834,834,PATTERSON PARK & MADISON nb,0,stop,39.299641,-76.585079,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:8355,8355,MADISON ST & PATTERSON PARK AVE wb,0,stop,39.299825,-76.585675,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:836,836,PATTERSON PARK & EAGER nb,0,stop,39.301721,-76.585219,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:839,839,PATTERSON PARK & BIDDLE,0,stop,39.304523,-76.585403,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:8395,8395,MYRTLE AVE & LAFAYETTE AVE,0,stop,39.299583,-76.633187,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:84,84,Fort Ave & Riverside Ave,0,stop,39.272771,-76.608436,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:8408,8408,MADISON ST & BROADWAY fs wb,0,stop,39.299491,-76.594661,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:8420,8420,GUILFORD AVE & FAYETTE ST fs sb,0,stop,39.290202,-76.611097,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:8422,8422,MONUMENT ST & BROADWAY eb,0,stop,39.298308,-76.594802,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:8431,8431,FREDERICK AVE & EASTLYNNE AVE wb,0,stop,39.281177,-76.659472,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:8444,8444,SARATOGA ST & EUTAW ST wb,0,stop,39.292903,-76.620942,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:8553,8553,Reisterstown Rd & Gwynns Falls Pkwy,0,stop,39.317005,-76.651037,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:8554,8554,FULTON AVE & REISTERSTOWN RD fs nb,0,stop,39.31352,-76.64585,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:8562,8562,MONUMENT ST & AISQUITH ST fs eb,0,stop,39.298025,-76.601551,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:8564,8564,BIDDLE ST & CAROLINE AVE eb,0,stop,39.304099,-76.598133,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:8566,8566,MADISON ST & CHESTER,0,stop,39.299733,-76.588313,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:8576,8576,NORTH AVE & MADISON AVE fs eb,0,stop,39.310204,-76.635026,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:86,86,Fort Ave & Jackson St,0,stop,39.272904,-76.605228,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:8601,8601,BALTIMORE ST & LINWOOD AVE wb,0,stop,39.292313,-76.576006,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:8602,8602,NORTH AVE & BELAIR fs wb,0,stop,39.312696,-76.583768,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:8603,8603,NORTH AVE & WASHINGTON ST wb,0,stop,39.312444,-76.590234,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:8624,8624,NORTH AVE & HARFORD RD fs eb,0,stop,39.311859,-76.59898,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:8625,8625,NORTH AVE & WASHINGTON ST eb,0,stop,39.312239,-76.590059,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:866,866,FEDERAL & MONTFORD eb,0,stop,39.308785,-76.584524,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:8685,8685,GREENMOUNT AVE & MADISON ST nb,0,stop,39.298663,-76.606446,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:873,873,PRESTON & MILTON eb,0,stop,39.305761,-76.582889,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:874,874,PRESTON ST & LAKEWOOD AVE eb,0,stop,39.30586,-76.580079,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:876,876,PRESTON & LINWOOD eb,0,stop,39.305969,-76.577247,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:879,879,EDISON HWY & PRESTON ST fs nb,0,stop,39.306519,-76.572745,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:880,880,EDISON HWY & DUNCANWOOD LN nb,0,stop,39.308665,-76.572774,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:8801,8801,LAFAYETTE AVE & MYRTLE AVE eb,0,stop,39.299633,-76.633701,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:89,89,Fort Ave & Lawrence St,0,stop,39.27174,-76.601826,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:891,891,SAINT LO DR & INDIAN DR,0,stop,39.318679,-76.587143,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:8924,8924,BALTIMORE ST & ELLWOOD AVE eb,0,stop,39.292254,-76.573473,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:8928,8928,FAYETTE ST & HOLLIDAY ST wb,0,stop,39.290658,-76.609946,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:8959,8959,BENTALOU ST & LAFAYETTE AVE nb,0,stop,39.298221,-76.653347,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:9004,9004,PULASKI ST & BALTIMORE ST sb,0,stop,39.288332,-76.650163,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:91,91,Fort Ave & Woodall St,0,stop,39.270646,-76.598696,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:9326,9326,Calhoun St & Lafayette Ave,0,stop,39.299233,-76.640215,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:948,948,EDISON HWY & OLIVER ST sb,0,stop,39.308483,-76.573064,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:9480,9480,BIDDLE ST & HARFORD RD eb,0,stop,39.303918,-76.602568,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:9486,9486,CAROLINE ST & EASTERN AVE fs sb,0,stop,39.285098,-76.59684,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:952,952,PRESTON & LINWOOD wb,0,stop,39.306113,-76.577006,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:955,955,PRESTON ST & LAKEWOOD AVE,0,stop,39.305989,-76.580268,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:9571,9571,MONUMENT ST & PATTERSON PARK AVE,0,stop,39.298666,-76.585263,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:9576,9576,PATTERSON PARK AVE & LANVALE sb,0,stop,39.309394,-76.585896,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:962,962,PATTERSON PARK & BIDDLE,0,stop,39.304384,-76.58555,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:964,964,PATTERSON PARK & EAGER,0,stop,39.301678,-76.585387,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:973,973,MADISON ST & CAROLINE ST fs wb,0,stop,39.299371,-76.597931,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:976,976,EDISON HWY & PRESTON ST sb,0,stop,39.306328,-76.573029,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:977,977,PRESTON ST & MILTON AVE,0,stop,39.305884,-76.583104,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+LOCAL_BUS:998,998,Fayette St & Caroline St,0,stop,39.293437,-76.596794,LOCAL_BUS,https://feeds.mta.maryland.gov/gtfs/local-bus
+MARC:11980,11980,PENN STATION MARC sb,0,stop,39.307198,-76.615715,MARC,https://feeds.mta.maryland.gov/gtfs/marc
+MARC:11981,11981,WEST BALTIMORE MARC sb,0,stop,39.293351,-76.653375,MARC,https://feeds.mta.maryland.gov/gtfs/marc
+MARC:11995,11995,WEST BALTIMORE MARC nb,0,stop,39.293319,-76.653064,MARC,https://feeds.mta.maryland.gov/gtfs/marc
+MARC:12002,12002,PENN STATION MARC nb,0,stop,39.307223,-76.615769,MARC,https://feeds.mta.maryland.gov/gtfs/marc
+METRO:7503,7503,MONDAWMIN STATION (METRO) sb,0,stop,39.318333,-76.653735,METRO,https://feeds.mta.maryland.gov/gtfs/metro
+METRO:7504,7504,PENN NORTH STATION (METRO) sb,0,stop,39.309921,-76.642229,METRO,https://feeds.mta.maryland.gov/gtfs/metro
+METRO:7505,7505,UPTON STATION (METRO) sb,0,stop,39.304106,-76.634812,METRO,https://feeds.mta.maryland.gov/gtfs/metro
+METRO:7506,7506,STATE CENTER (METRO) sb,0,stop,39.300234,-76.621616,METRO,https://feeds.mta.maryland.gov/gtfs/metro
+METRO:7507,7507,LEXINGTON MARKET (METRO) sb,0,stop,39.290968,-76.620923,METRO,https://feeds.mta.maryland.gov/gtfs/metro
+METRO:7508,7508,CHARLES CENTER (METRO) sb,0,stop,39.289603,-76.613089,METRO,https://feeds.mta.maryland.gov/gtfs/metro
+METRO:7509,7509,SHOT TOWER STATION (METRO) sb,0,stop,39.290029,-76.604697,METRO,https://feeds.mta.maryland.gov/gtfs/metro
+METRO:7510,7510,JOHNS HOPKINS STATION (METRO),0,stop,39.296583,-76.594166,METRO,https://feeds.mta.maryland.gov/gtfs/metro
+METRO:7511,7511,SHOT TOWER STATION (METRO) nb,0,stop,39.289808,-76.60631,METRO,https://feeds.mta.maryland.gov/gtfs/metro
+METRO:7512,7512,CHARLES CENTER (METRO) nb,0,stop,39.289456,-76.61476,METRO,https://feeds.mta.maryland.gov/gtfs/metro
+METRO:7513,7513,LEXINGTON MARKET (METRO) nb,0,stop,39.292228,-76.621099,METRO,https://feeds.mta.maryland.gov/gtfs/metro
+METRO:7514,7514,STATE CENTER (METRO) nb,0,stop,39.301157,-76.622734,METRO,https://feeds.mta.maryland.gov/gtfs/metro
+METRO:7515,7515,UPTON STATION (METRO) nb,0,stop,39.304754,-76.636118,METRO,https://feeds.mta.maryland.gov/gtfs/metro
+METRO:7516,7516,PENN NORTH STATION (METRO) nb,0,stop,39.310792,-76.643398,METRO,https://feeds.mta.maryland.gov/gtfs/metro
+METRO:7517,7517,MONDAWMIN STATION (METRO) nb,0,stop,39.318323,-76.653595,METRO,https://feeds.mta.maryland.gov/gtfs/metro
