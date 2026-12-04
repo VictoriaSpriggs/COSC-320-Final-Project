@@ -1,13 +1,11 @@
                                                   COSC 320 — FALL 2026 FINAL PROJECT
-
+https://github.com/VictoriaSpriggs/COSC-320-Final-Project
 
            Independent Baltimore Transportation Network
                              Analysis
                                       Graph theory, scheduled transit data, routing, and resilience
 
-                       Student: Victoria Spriggs | Individual project | Submission date: December 3, 2026
-
-                                  GitHub: https://github.com/VictoriaSpriggs/COSC-320-Final-Project
+                      Victoria Spriggs 
 
  1. Introduction and study area
  This project constructs a directed weighted graph from four Maryland Department of Transportation Maryland Transit Administration
@@ -97,9 +95,9 @@ COSC 320 · Independent Baltimore Transportation Network Analysis               
 
 COSC 320 · Independent Baltimore Transportation Network Analysis                                                                                         Page 2
  3. Algorithm implementations and mathematical reasoning
- The graph algorithms are implemented directly in src/transport_graph.py. No graph-library algorithm is used for BFS, DFS, Dijkstra,
- bridges, articulation points, or constrained shortest paths. The graph constructor rejects non-finite and negative edge weights, while
- zero-weight edges are allowed.
+ All graded graph algorithms are implemented directly in src/transport_graph.py. No graph-library algorithm is used for BFS, DFS,
+ Dijkstra, bridges, articulation points, or constrained shortest paths. The graph constructor rejects non-finite and negative edge weights,
+ while zero-weight edges are allowed.
 
  BFS and DFS
  Breadth-first search uses a FIFO queue and a visited set. It visits each reachable vertex once and explores vertices in nondecreasing
@@ -113,7 +111,7 @@ COSC 320 · Independent Baltimore Transportation Network Analysis               
  cost of any discovered path to v. Since all weights are nonnegative, any alternative path reaching u later must have cost at least the
  extracted distance, so settling u is safe. Relaxing outgoing edges preserves the invariant. The implementation ignores stale heap entries
  and only replaces a predecessor on a strictly lower cost, making equal-cost tie resolution deterministic under sorted adjacency and heap
- ordering. Complexity is O(|V| + |A| log(1+|A|)) with lazy heap entries; for a simple graph this is commonly written O((|V|+|A|) log |V|).
+ ordering. Complexity is O((|V|+|A|) log |V|).
 
  Negative weights invalidate the settling argument. Counterexample: s→a has weight 2, s→b has weight 5, and b→a has weight −10.
  Dijkstra can settle a at 2 before discovering the true path s→b→a of cost −5. The implementation therefore raises ValueError for
@@ -123,9 +121,8 @@ COSC 320 · Independent Baltimore Transportation Network Analysis               
  Bridge and articulation detection runs on a simple undirected projection: directions, modes, and duplicate service records are collapsed
  into one unordered endpoint pair. In DFS, tin[u] is the discovery time and low[u] is the earliest discovery time reachable from u's subtree
  using tree edges and at most one back edge. For a DFS tree edge (u,v), the edge is a bridge iff low[v] > tin[u]. A non-root u is an
- articulation point if a child v has low[v] ≥ tin[u]. A DFS root is an articulation point iff it has more than one DFS-tree child. The recurrence
- is low[u] = min(tin[u], tin[b] for back-edge neighbors b, low[v] for DFS children v). The strict versus non-strict comparisons distinguish
- whether a subtree can reconnect to the parent itself or an ancestor.
+ articulation point if a child v has low[v] ≥ tin[u]. A DFS root is an articulation point iff it has more than one DFS-tree child. The strict
+ versus non-strict comparisons distinguish whether a subtree can reconnect to the parent itself or an ancestor.
 
  The projection contains no parallel undirected edges, preventing duplicate bus services or opposite-direction arcs from hiding a true
  bridge or creating a false one. Tarjan low-link detection is O(|V|+|E_p|), where E_p is the unique undirected endpoint set.
@@ -140,7 +137,7 @@ COSC 320 · Independent Baltimore Transportation Network Analysis               
 
 
 
-COSC 320 · Independent Baltimore Transportation Network Analysis                                                                            Page 3
+COSC 320 · Independent Baltimore Transportation Network Analysis                                                                        Page 3
  4. Validation and verification
  The test suite is in tests/test_algorithms.py. It includes eight hand-checked edge-case graphs: an isolated vertex, a single edge,
  disconnected components, a zero-weight edge, competing routes, parallel services, an articulation point, and a negative-weight rejection
@@ -176,10 +173,9 @@ COSC 320 · Independent Baltimore Transportation Network Analysis               
   Automated test run                                11 tests passed
 
 
- The recorded local test command is python -m pytest -q. The student’s local run reported 11 passed in 0.12 seconds; a separate
- review run also passed all 11 tests. Test output is saved in tests/TEST_RESULTS.txt. The tests validate algorithm behavior on synthetic
- graphs; they do not prove that the source GTFS schedule is accurate or that inferred stop-level edges represent all real-world travel
- conditions.
+ The recorded local test command is python -m pytest -q. The latest run completed with exit code 0 and 11 passed in 0.07 seconds.
+ Test output is saved in tests/TEST_RESULTS.txt. The tests validate algorithm behavior on synthetic graphs; they do not prove that the
+ source GTFS schedule is accurate or that inferred stop-level edges represent all real-world travel conditions.
 
  Independent route-cost verification
  For each real OD result, the route's total is independently recomputed by summing the minimum raw edge-row weight for each
@@ -335,14 +331,13 @@ COSC 320 · Independent Baltimore Transportation Network Analysis               
 
  Fifth, feed-specific stop IDs are kept separate. No intermodal transfer edges are inferred from coordinate proximity or similar names.
  The graph therefore has disconnected mode-specific components and the constrained transfer algorithm counts route_id changes within
- a feed only. Sixth, baseline weights omit waiting, walking, transfer time, and operational disruption; constrained scenarios add only an
- assumed route-change penalty. Seventh, the bridge/articulation results describe a simple undirected projection that discards direction,
- mode, and service multiplicity.
+ a feed only. Sixth, the weights omit waiting, walking, transfer time, and operational disruption. Seventh, the bridge/articulation results
+ describe a simple undirected projection that discards direction, mode, and service multiplicity.
 
  Conclusion
  The supplied MTA GTFS snapshots produce a real, reproducible network exceeding the assignment's minimum dataset size: 1,087
  vertices, 1,296 physical endpoint pairs, and four modes. The project provides canonical vertex and edge tables, source hashes,
- adjacency representations, direct graph-algorithm implementations, seeded validation, four mode-specific routing investigations,
+ adjacency representations, independent graph-algorithm implementations, seeded validation, four mode-specific routing investigations,
  constrained routing, resilience interventions, and sensitivity experiments. The main robust findings are the structural cut results for the
  declared projection and the algorithm validation on synthetic test graphs. Route costs and transfer conclusions remain dependent on
  scheduled data, boundary choice, and explicit modeling assumptions.
@@ -357,7 +352,7 @@ COSC 320 · Independent Baltimore Transportation Network Analysis               
 
 
 
-COSC 320 · Independent Baltimore Transportation Network Analysis                                                                         Page 7
+COSC 320 · Independent Baltimore Transportation Network Analysis                                                                        Page 7
  References and machine-readable provenance
  Maryland Department of Transportation Maryland Transit Administration. Developer Resources and GTFS static feeds.
  https://www.mta.maryland.gov/developer-resources
@@ -389,8 +384,8 @@ COSC 320 · Independent Baltimore Transportation Network Analysis               
  The machine-readable source_manifest.json records feed URLs, filenames, hashes, byte sizes, acquisition method, upload date, and
  the unknown original retrieval timestamp. build_summary.json records the study boundary, service date, counts, density, storage
  measures, feed filtering statistics, and limitations. analysis_results.json contains route paths and costs, independently recomputed
- totals, constrained-routing outputs, sensitivity scenarios, interventions, and cut results. The canonical CSVs and JSON results are
- indexed by results_manifest.json, which records artifact hashes.
+ totals, constrained-routing outputs, sensitivity scenarios, interventions, and cut results. These JSON files and the canonical CSVs are
+ the authoritative result manifest.
 
  No real-time GTFS-RT feed or live vehicle position is used. No stop-to-stop link, transfer, travel time, route output, or disruption is
  invented. Synthetic graphs are used only for algorithm tests and the explicitly labeled cut demonstration.
