@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T03:05:54.299697+00:00",
+  "generated_at_utc": "2026-12-04T03:46:42.318279+00:00",
   "service_date": "2026-12-03",
   "study_area_bbox": {
     "min_lat": 39.27,
@@ -53,16 +53,16 @@
       "sha256": "728078e4580a7f8056ff5da030169d56b5636e1b591f1fa986c0996bd82ed583"
     },
     "app.py": {
-      "bytes": 9067,
-      "sha256": "cde16556a420a89f3e2bd1f466f4f743e1ca72807b724adaaeadd7ddf01bd7d7"
+      "bytes": 8878,
+      "sha256": "bbe41087069e157ccde9b9ec2642f5d6542783e9fae790fef861cd550e959275"
     },
     "src/transport_graph.py": {
-      "bytes": 8930,
-      "sha256": "99eb9c1cd6a6e2d09e9310f6bf746c46acc9a1c2b8f4cdf76201d720651f3481"
+      "bytes": 8917,
+      "sha256": "774c8301d47a3f19caa3eb150f055ca4dd1c5b24529a829e43b4da254023ad46"
     },
     "src/build_dataset.py": {
-      "bytes": 14952,
-      "sha256": "f3649b0273cbe131da4e9cd88543418a8938d3849c028f743539ea2ef4a975e5"
+      "bytes": 14866,
+      "sha256": "997666b288757aa6af22782c41072ea08dda15141e3834cb0ee964fdf139611f"
     },
     "src/experiments.py": {
       "bytes": 16830,
@@ -93,8 +93,8 @@
       "sha256": "2db039cf3dc01ea9b21bc2b7ac5e90b0e4a63061d8279718b2fa5304e4afa528"
     },
     "AI_USAGE.md": {
-      "bytes": 2236,
-      "sha256": "1ffc4eba09741b2f1cd1b0d823abd75b72d51c24745f1f5622ae65908b6ef7ed"
+      "bytes": 2435,
+      "sha256": "049de053fdb6b1476e0a240fafbe2d95e5eb87983c42b2bf22c0d1a1bbca7f2d"
     }
   },
   "tests": {

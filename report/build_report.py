@@ -2,7 +2,7 @@
 from pathlib import Path
 import json, pandas as pd
 from reportlab.lib import colors
-from reportlab.lib.enums import TA_CENTER, TA_LEFT
+from reportlab.lib.enums import TA_CENTER
 from reportlab.lib.pagesizes import letter
 from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
 from reportlab.lib.units import inch
@@ -53,7 +53,6 @@ def page_footer(canvas, doc):
     canvas.drawRightString(7.85*inch,0.42*inch,f"Page {doc.page}")
     canvas.restoreState()
 
-# PAGE 1
 P("COSC 320 — FALL 2026 FINAL PROJECT", "SubTitle")
 P("Independent Baltimore Transportation Network Analysis", "CoverTitle")
 P("Graph theory, scheduled transit data, routing, and resilience", "SubTitle")
@@ -73,7 +72,6 @@ P("The dataset exceeds the stated numeric minimums. The four feed subgraphs are 
 P("The project uses scheduled in-vehicle segment times rather than observed vehicle telemetry. Results are not door-to-door travel times and should not be interpreted as passenger itineraries.")
 story.append(PageBreak())
 
-# PAGE 2
 H("2. Data provenance and graph formulation")
 P("Source feeds were supplied as ZIP files by the student and copied unchanged into data/raw. The exact original download time was not embedded in the ZIPs; the manifest records the student upload date (December 3, 2026) separately and explicitly marks the original retrieval timestamp as unknown. SHA-256 hashes identify the exact local snapshots used. The source manifest and edge rows preserve the official feed URL, source filename, route_id, trip IDs, service date, and weight derivation method.")
 mode_rows=[["Mode","Stops","Edge records","Routes in selected service"]]
@@ -90,7 +88,6 @@ P("The matrix is generated from the same canonical vertices.csv and edges.csv as
 P("Weights are published schedule-derived values, not measured real-time durations. The median reduces sensitivity to individual trip records but does not remove schedule interpolation, dwell, traffic, or timetable anomalies. The minimum bus segment is 1 second; 211 bus edge records are under 0.5 minute and 1,052 are under 1 minute. Very short published segments are retained and flagged as a data-quality limitation rather than silently corrected.","Captionx")
 story.append(PageBreak())
 
-# PAGE 3
 H("3. Algorithm implementations and mathematical reasoning")
 P("All graded graph algorithms are implemented directly in src/transport_graph.py. No graph-library algorithm is used for BFS, DFS, Dijkstra, bridges, articulation points, or constrained shortest paths. The graph constructor rejects non-finite and negative edge weights, while zero-weight edges are allowed.")
 H2("BFS and DFS")
@@ -105,7 +102,6 @@ H2("Constrained routing")
 P("The expanded-state algorithm stores (stop, last_route_id, transfers_used). Changing route_id between consecutive edge records adds one transfer; the first boarding does not. Transitions exceeding the selected transfer limit are discarded. A nonnegative assumed wait penalty may be added at each route change. Dijkstra is run on this expanded state graph. Ordinary Dijkstra on stops alone cannot enforce a transfer cap because the best arrival at a stop may have a different previous route or transfer count. This transfer model covers route changes within a feed; cross-feed transfers are not represented.")
 story.append(PageBreak())
 
-# PAGE 4
 H("4. Validation and verification")
 P("The test suite is in tests/test_algorithms.py. It includes eight hand-checked edge-case graphs: an isolated vertex, a single edge, disconnected components, a zero-weight edge, competing routes, parallel services, an articulation point, and a negative-weight rejection case. Additional tests verify BFS/DFS reachability, deterministic equal-cost tie handling, route-change transfer counting, and transfer-wait penalties.")
 P("Twenty-five seeded random directed graphs (seed 3202026; 2–8 vertices) are tested for all source/destination pairs. Dijkstra costs are compared with a separately implemented exhaustive simple-path oracle. Because the test graphs have nonnegative weights, a shortest walk has a simple-path representative; exhaustive enumeration is feasible at this small size and provides an independent check rather than reusing Dijkstra's logic.")
@@ -124,7 +120,6 @@ H2("Independent route-cost verification")
 P("For each real OD result, the route's total is independently recomputed by summing the minimum raw edge-row weight for each consecutive ordered endpoint pair. The recomputed totals match Dijkstra's result to floating-point precision. This is separate from the shortest-path search and catches path-sum or reporting mistakes.")
 story.append(PageBreak())
 
-# PAGE 5
 H("5. Routing investigations")
 P("Four deterministic OD investigations were selected, one per feed/mode. Within each mode, the origin is the stop with the largest number of outgoing service records; the destination is the reachable, distinct normalized stop name with the greatest shortest scheduled travel time from that origin. This rule creates reproducible coverage examples. It is not a measure of passenger demand, importance, or typical travel behavior.")
 route_rows=[["Mode","Origin","Destination","Shortest time (min)","Path vertices"]]
@@ -142,7 +137,6 @@ H2("Interpretation")
 P("These costs are sums of scheduled segment durations along the graph path. They omit headway-based waiting, transfer walking, fare gates, service frequency, traffic variability, and real-time delays. They should be described as scheduled in-vehicle segment-time path costs—not door-to-door journey estimates. The graph does not include intermodal transfer edges, so the four investigations are mode-specific.")
 story.append(PageBreak())
 
-# PAGE 6
 H("6. Structural and operational resilience")
 P(f"On the simple undirected projection, Tarjan's algorithm identifies {results['bridge_count']} bridges and {results['articulation_point_count']} articulation points. These are structural properties of the projection only. They are not guarantees about directed reachability, service availability, or failure of a specific mode. The graph has {results['weak_component_count']} weak components before intervention, with sizes {', '.join(map(str,results['weak_component_sizes_descending']))}.")
 intervention_rows=[["Intervention","Weak components","Reachable ordered pairs lost"]]
@@ -161,7 +155,6 @@ P("The three magnitudes (1.25×, 1.50×, 2.00×) are applied to the same real di
 P("A separate four-vertex synthetic graph is included to explain cut behavior: S0—S1, S1—S2, S1—S3. Its three edges are bridges and S1 is an articulation point. It is clearly labeled synthetic and is not included in the Baltimore dataset.")
 story.append(PageBreak())
 
-# PAGE 7
 H("7. Uncertainty, limitations, and conclusion")
 H2("Travel-time sensitivity")
 base=results['weight_scenarios']['baseline']; plus10=results['weight_scenarios']['scheduled_plus_10_percent']; plus25=results['weight_scenarios']['scheduled_plus_25_percent']
@@ -179,7 +172,6 @@ H2("Reproduction")
 P("From the project root, install dependencies with <b>python -m pip install -r requirements.txt</b>. Rebuild the dataset with <b>python -m src.build_dataset --date 2026-12-03</b>; rerun analysis with <b>python -m src.experiments</b>; run tests with <b>python -m pytest -q</b>; launch the application with <b>streamlit run app.py</b>. The raw feed ZIPs are included in data/raw, so a live feed download is not required to reproduce this snapshot. The interactive application lets a user select an OD pair, inspect BFS/DFS, run unconstrained and transfer-limited routing, visualize modes and scheduled weights, remove vertices/edges, edit weights, and recompute routes.")
 story.append(PageBreak())
 
-# PAGE 8: References and manifest (excluded from main report page count)
 H("References and machine-readable provenance")
 P("Maryland Department of Transportation Maryland Transit Administration. Developer Resources and GTFS static feeds. https://www.mta.maryland.gov/developer-resources", "Bodyx")
 for mode, url in [("Local Bus", "https://feeds.mta.maryland.gov/gtfs/local-bus"),
@@ -196,7 +188,6 @@ T(hash_rows,[1.4*inch,5.0*inch],font=6.4)
 P("The machine-readable source_manifest.json records feed URLs, filenames, hashes, byte sizes, acquisition method, upload date, and the unknown original retrieval timestamp. build_summary.json records the study boundary, service date, counts, density, storage measures, feed filtering statistics, and limitations. analysis_results.json contains route paths and costs, independently recomputed totals, constrained-routing outputs, sensitivity scenarios, interventions, and cut results. These JSON files and the canonical CSVs are the authoritative result manifest.")
 P("No real-time GTFS-RT feed or live vehicle position is used. No stop-to-stop link, transfer, travel time, route output, or disruption is invented. Synthetic graphs are used only for algorithm tests and the explicitly labeled cut demonstration.")
 
-# Exact page count is controlled by the seven main sections plus references page.
 doc=SimpleDocTemplate(str(OUT),pagesize=letter,rightMargin=.62*inch,leftMargin=.62*inch,topMargin=.58*inch,bottomMargin=.68*inch,title="COSC 320 Baltimore Transportation Network Analysis")
 doc.build(story,onFirstPage=page_footer,onLaterPages=page_footer)
 print(OUT)

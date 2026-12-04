@@ -1,10 +1,11 @@
 """Interactive Streamlit interface for the derived MTA graph."""
+import json
 import math
 from pathlib import Path
 import pandas as pd
 import streamlit as st
 import plotly.graph_objects as go
-from src.transport_graph import Graph
+from src.transport_graph import Graph, component_count
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data" / "processed"
@@ -19,7 +20,7 @@ if not (DATA / "vertices.csv").exists() or not (DATA / "edges.csv").exists():
 vdf = pd.read_csv(DATA / "vertices.csv").fillna("")
 edf = pd.read_csv(DATA / "edges.csv").fillna("")
 summary_path = DATA / "build_summary.json"
-summary = __import__("json").loads(summary_path.read_text()) if summary_path.exists() else {}
+summary = json.loads(summary_path.read_text()) if summary_path.exists() else {}
 st.info("Weights are scheduled in-vehicle segment times. Waiting, walking, and transfer penalties are not included.")
 
 c1, c2, c3, c4 = st.columns(4)
@@ -136,15 +137,12 @@ with tab3:
         altered_vertices.remove(remove_vertex)
         altered = [e for e in altered if e["from_stop_id"] != remove_vertex and e["to_stop_id"] != remove_vertex]
     if remove_kind == "Keep graph":
-        # Apply the user's weight edit to every record for the selected directed
-        # endpoint pair and mode, leaving all other records unchanged.
         for e in altered:
             if (e["from_stop_id"] == chosen["from_stop_id"] and
                 e["to_stop_id"] == chosen["to_stop_id"] and e["mode"] == chosen["mode"] and
                 e.get("route_id", "") == chosen.get("route_id", "")):
                 e["travel_time_min"] = edit_weight
     altered_graph = Graph(altered_vertices, altered)
-    from src.transport_graph import component_count
     st.write("Weak components after the selected modification:",
              component_count(altered_vertices, altered_graph.simple_undirected_projection()))
     mod_cost, mod_path = altered_graph.dijkstra(origin, destination) if origin in altered_vertices and destination in altered_vertices else (math.inf, [])

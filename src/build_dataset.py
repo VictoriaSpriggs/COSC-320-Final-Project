@@ -5,7 +5,7 @@ scheduled trip active on the selected service date. Its weight is the median of
 observed scheduled segment durations for that directed stop pair and mode.
 """
 from __future__ import annotations
-import argparse, csv, hashlib, json, statistics, urllib.request, zipfile
+import argparse, hashlib, json, statistics, urllib.request, zipfile
 from collections import defaultdict
 from datetime import datetime, date, timezone
 from pathlib import Path
@@ -206,7 +206,6 @@ def derive(service_date):
     vertex_df.to_csv(OUT / "vertices.csv", index=False)
     edge_df.to_csv(OUT / "edges.csv", index=False)
 
-    # Derived representations are generated from the canonical vertex/edge CSVs.
     vertex_ids = [x["stop_id"] for x in vertices]
     adjacency = {sid: [] for sid in vertex_ids}
     matrix = pd.DataFrame(float("inf"), index=vertex_ids, columns=vertex_ids)

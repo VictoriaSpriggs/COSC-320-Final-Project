@@ -4,7 +4,7 @@ No graph-library algorithms are used. All graded graph procedures are implemente
 directly in this module.
 """
 from __future__ import annotations
-from collections import defaultdict, deque
+from collections import deque
 import heapq
 import math
 
