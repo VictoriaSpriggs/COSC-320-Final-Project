@@ -1,22 +1,27 @@
-# Individual contribution record — solo project
+# Individual contribution record — COSC 320 Fall 2026
 
-The assignment requires a truthful record of work actually completed by the student, supporting evidence, and the student's signature. Do not sign this document until every entry is accurate. This project package was AI-assisted; the generated code, report, and analyses are not automatically evidence of independent student authorship.
+Student: Victoria Spriggs  
+Project: Independent Baltimore Transportation Network Analysis  
+Team arrangement: Individual
+Repository: https://github.com/VictoriaSpriggs/COSC-320-Final-Project
 
-| Task | Student work to record truthfully | Evidence to attach/update |
+| Task | Work completed by student | Evidence |
 |---|---|---|
-| Data acquisition | Student supplied four MTA GTFS ZIP files in this conversation. Add whether you personally downloaded them, from which official URLs, and the original download date if known. | Original ZIP files; `data/processed/source_manifest.json` |
-| Data verification | Complete your own checks of feed dates, active service IDs, selected stops, and edge derivation. | Notes, inspected GTFS rows, updated manifest |
-| Graph construction | Review and independently reproduce the CSV and adjacency outputs. | `data/processed/` and Git commits |
-| Algorithms | Independently implement/rewrite and explain BFS, DFS, Dijkstra, constrained routing, bridges, and articulation points as required by the assignment. | Your commits to `src/transport_graph.py` and `tests/` |
-| Mathematical analysis | Independently verify the invariant, low-link conditions, complexity, counterexample, and worked trace. | Your reviewed `docs/PROOFS.md` / report edits |
-| Validation | Run the tests yourself and investigate failures. | `tests/TEST_RESULTS.txt`, terminal output, Git commits |
-| Application | Run the app, change a weight, remove an edge/vertex, and verify recomputation. | Screen recording and Git commits |
-| Report and presentation | Review/edit the report and record your own narration. | `report/FINAL_REPORT.pdf`, MP4 |
+| Data acquisition | Supplied four MTA GTFS ZIP snapshots for processing. Original download date not confirmed. | `data/raw/`, source manifest |
+| Repository management | Set up the approved repository, organized files, configured Git exclusions, committed and uploaded project files. | Git history and terminal screenshots |
+| Environment setup | Created a Python virtual environment and installed project dependencies on macOS. | Local terminal session |
+| Validation | Executed the automated test suite locally; 11 tests passed in 0.12 seconds. | pytest terminal screenshot, December 3, 2026 |
+| Application | Launched the Streamlit application locally and reported completing route, graph exploration, resilience and provenance checks. | Application launch screenshot; detailed feature results to be recorded in demonstration |
+| Report | Requested individual report revisions and repository identification; worked on updating report files in Git. | Report files and local Git history |
 
-**Student statement:** I certify that the completed entries accurately describe my own work and that I can explain the submitted code and mathematical reasoning.
+## Work requiring student confirmation
 
-Student name: ______________________________
 
-Signature: __________________________________  Date: _______________
 
-**Instructor confirmation:** Because this is a solo project, confirm which Canvas group and private GitHub repository should be assigned before attempting registration or repository setup.
+## Certification
+
+I certify that this record, including any additions I make before signing, accurately describes my own completed work.
+
+Victoria Spriggs
+
+

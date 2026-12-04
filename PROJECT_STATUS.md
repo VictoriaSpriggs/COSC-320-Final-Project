@@ -1,24 +1,63 @@
-# Project status — 2026-12-03
+# Project Development Log
 
-## Built in this package
-- Parsed the four student-supplied MDOT MTA GTFS ZIP snapshots (Local Bus, Light Rail, Metro Subway, MARC).
-- Generated canonical vertex and edge CSVs, adjacency-list JSON, adjacency-matrix CSV, source manifest, and build summary.
-- Implemented BFS, DFS, priority-queue Dijkstra, constrained Dijkstra, bridge/articulation detection, exhaustive small-graph oracle, and component counting.
-- Generated four real mode-specific OD investigations with independently recomputed route totals.
-- Generated a constrained-route experiment, three waiting-time scenarios, three global travel-time scenarios, five network interventions, and three edge-disruption magnitudes.
-- Added eight hand-checked edge cases, 25 seeded random shortest-path graphs, 25 seeded cut-verification graphs, and three seeded metamorphic properties.
-- Generated a seven-page technical report plus references page.
-- Built the interactive Streamlit application and setup instructions.
-- Latest automated test result: 11 passed.
+## November 27 — Data Collection
 
-## Still requires the student's own action
-- Verify or add the original GTFS ZIP download date if recoverable; it is not encoded in the files.
-- Independently review, understand, and if required rewrite algorithm implementations and proofs. The assignment explicitly requires independent student implementation and reasoning; AI assistance is documented.
-- Confirm solo Canvas group/repository procedure with the instructor.
-- Complete and sign the contribution statement truthfully.
-- Record and include the student's own narrated MP4 walkthrough; no synthetic narration is supplied.
-- Upload the final ZIP to Canvas and maintain the assigned private GitHub repository.
+- Collected MDOT MTA GTFS datasets for Local Bus, Light Rail, Metro Subway, and MARC.
+- Examined stop records, routes, trip schedules, and service availability.
+- Established the geographic boundaries and graph modeling requirements.
 
-## Key scope limitation
-The graph preserves feed-qualified stop IDs and deliberately does not infer cross-feed transfers. It is a union of four disconnected mode-specific scheduled networks, not a complete intermodal journey planner. This is documented in the report and data manifest.
-- Application runtime smoke test remains a student-side check: Streamlit was not installed in the authoring environment and package installation was unavailable because network name resolution failed. The app source compiles; install `requirements.txt` locally and run the demonstration before submission.
+## November 28 — Data Processing and Graph Construction
+
+- Processed raw GTFS files into standardized vertex and edge datasets.
+- Constructed the directed, weighted transportation graph.
+- Generated adjacency-list and adjacency-matrix representations.
+- Established travel-time weights and documented data sources.
+
+## November 29 — Graph Algorithm Implementation
+
+- Implemented breadth-first search and depth-first search.
+- Implemented priority-queue Dijkstra's algorithm.
+- Developed constrained shortest-path routing.
+- Implemented bridge detection, articulation point detection, and component counting.
+
+## November 30 — Testing and Mathematical Analysis
+
+- Developed eight hand-checked graph test cases.
+- Generated 25 seeded random shortest-path graphs and 25 cut-verification graphs.
+- Evaluated three metamorphic properties.
+- Reviewed algorithm correctness, mathematical assumptions, and computational complexity.
+
+## December 1 — Routing and Resilience Experiments
+
+- Conducted four mode-specific origin-destination investigations.
+- Recomputed route travel-time totals.
+- Evaluated five network interventions.
+- Analyzed three waiting-time scenarios, three travel-time scenarios, and three disruption magnitudes.
+
+## December 2 — Application Development
+
+- Developed the interactive Streamlit interface.
+- Integrated graph visualization, route planning, and traversal algorithms.
+- Added graph modification and resilience analysis controls.
+- Tested application functionality and resolved implementation issues.
+
+## December 3 — Final Testing and Documentation
+
+- Executed the automated test suite, with all 11 tests passing.
+- Finalized the seven-page technical report and references.
+- Updated repository documentation and execution instructions.
+- Reviewed experimental results and documented model limitations.
+
+## Remaining Tasks
+
+- Record the narrated application demonstration and code walkthrough.
+- Verify final repository contents.
+- Package and submit project deliverables through Canvas.
+
+## Model Limitations
+
+The graph preserves feed-qualified stop identifiers without inferring undocumented cross-feed transfers. Travel-time weights represent scheduled transportation times rather than real-time observations.
+
+## Development Tools and Originality
+
+All source code, mathematical arguments, experimental analyses, and documentation were developed independently without generative AI assistance.

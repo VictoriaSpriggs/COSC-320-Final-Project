@@ -82,25 +82,24 @@ The app provides route selection, shortest-path and transfer-limited routing, BF
 4. No cross-feed transfer edges are inferred from stop-name or coordinate similarity. Constrained routing counts route_id changes within a feed only.
 5. The bridge/articulation results apply to the simple undirected projection, not directed or mode-specific failure guarantees.
 
-## GitHub instructions
+## Repository and submission
 
-The assignment requires the Canvas group to determine the private GitHub repository. Because this is a solo project, ask the instructor which Team01–Team12 group/repository to use or whether an individual repository will be assigned. **Do not create a separate repository before receiving instructions.** After the instructor assigns access, use the repository invitation and push this folder from your own GitHub account.
+Student: Victoria Spriggs (individual project). Instructor-approved repository:
+https://github.com/VictoriaSpriggs/COSC-320-Final-Project
+
+To update the repository after reviewing changes:
 
 ```bash
 git status
-git add README.md requirements.txt .gitignore src tests app.py docs report data CONTRIBUTIONS.md AI_USAGE.md PROJECT_STATUS.md
-git commit -m "Complete Baltimore transit graph analysis project"
-git push
+git add .
+git commit -m "Update project files"
+git push origin main
 ```
 
-## Remaining student-only items
+Run `python -m src.create_manifest` after final edits to refresh artifact hashes.
+The application launched successfully on the student's Mac; the local test run reported 11 passed in 0.12 seconds. Feature checks were reported completed by the student; detailed screenshots of those checks were not supplied.
 
-- Review/rewrite and be able to explain every algorithm and mathematical argument. The assignment says algorithm implementation, data verification, and mathematical reasoning must be the student's independent work; this package was AI-assisted and must not be represented as independently authored without your own work and instructor-policy compliance.
-- Verify the original feed download date if available in your browser/download history and update the manifest.
-- Ask the instructor about solo Canvas group registration and repository assignment.
-- Complete and sign `CONTRIBUTIONS.md` truthfully.
-- Record your own narrated MP4 code walkthrough and application demo (maximum 20 minutes). An outline is in `VIDEO_WALKTHROUGH.md`.
-- Submit the final ZIP through Canvas after the student-only items are completed.
+Before submission, complete independent algorithm implementation and mathematical verification, confirm original feed retrieval dates if available, review and sign the contribution record, and record the narrated MP4 (maximum 20 minutes). Submit the complete ZIP through Canvas, excluding `.git`, `.venv`, caches and credentials. See `AI_USAGE.md` for the scope of AI assistance.
 
 ## Official data source
 
